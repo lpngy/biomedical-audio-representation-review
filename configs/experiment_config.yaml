@@ -1,0 +1,250 @@
+# ============================================================
+# Biomedical Audio Deep Learning Experiment Configuration
+# 7 Representations x 3 Technical Routes
+# ============================================================
+
+# --- Dataset Settings ---
+data:
+  # PhysioNet CirCor 2016 (Heart Sound)
+  circor:
+    name: "PhysioNet_CirCor_2016"
+    path: "./data/physionet_circor_2016"
+    sample_rate: 4000
+    duration: 10.0
+    n_classes: 2
+    class_names: ["Normal", "Abnormal"]
+    # Task: Heart murmur detection from PCG recordings
+    
+  # ICBHI 2017 (Respiratory Sound)
+  icbhi:
+    name: "ICBHI_2017"
+    path: "./data/icbhi_2017"
+    sample_rate: 4000
+    duration: 6.0
+    n_classes: 4
+    class_names: ["Normal", "Wheeze", "Crackle", "Wheeze+Crackle"]
+    # Task: Respiratory anomaly classification
+    
+  # Cross-dataset unified settings
+  unified:
+    target_sr: 4000
+    target_duration: 6.0
+    pad_mode: "repeat"
+
+# --- Audio Representation Configurations ---
+representations:
+  # Route 1: Traditional Hand-crafted / Spectrogram-based
+  
+  raw_waveform:
+    name: "RawWaveform"
+    route: 1
+    params:
+      input_length: 24000  # 6s @ 4kHz
+      normalize: true
+    description: "Direct 1D waveform input for end-to-end learning"
+    
+  mel_spectrogram:
+    name: "MelSpectrogram"
+    route: 1
+    params:
+      n_fft: 256
+      hop_length: 64
+      n_mels: 64
+      f_min: 20
+      f_max: 2000
+      power: 1.0
+    description: "Log-scaled Mel-frequency spectrogram (baseline)"
+    
+  mfcc:
+    name: "MFCC"
+    route: 1
+    params:
+      n_fft: 256
+      hop_length: 64
+      n_mels: 64
+      n_mfcc: 13
+      f_min: 20
+      f_max: 2000
+    description: "Mel-Frequency Cepstral Coefficients (classical feature)"
+    
+  cqt:
+    name: "CQT"
+    route: 1
+    params:
+      hop_length: 64
+      n_bins: 84
+      bins_per_octave: 12
+      f_min: 20
+      f_max: 2000
+    description: "Constant-Q Transform (music-adaptive frequency resolution)"
+
+  # Route 2: SSL Foundation Model Features
+  
+  wav2vec2:
+    name: "wav2vec2"
+    route: 2
+    params:
+      model_name: "facebook/wav2vec2-base-960h"
+      feature_layer: "hidden_states"
+      aggregation: "mean"  # mean, max, attn
+      freeze_encoder: true
+      fine_tune_layers: 2
+    description: "wav2vec 2.0 SSL features with fine-tuning"
+    
+  hubert:
+    name: "HuBERT"
+    route: 2
+    params:
+      model_name: "facebook/hubert-base-ls960"
+      feature_layer: "hidden_states"
+      aggregation: "mean"
+      freeze_encoder: true
+      fine_tune_layers: 2
+    description: "HuBERT SSL features with fine-tuning"
+
+  # Route 3: Neural Codec Discrete Tokens (OUR KEY CONTRIBUTION)
+  
+  encodec_token:
+    name: "EnCodec_Token"
+    route: 3
+    params:
+      model_name: "facebook/encodec_24khz"
+      bandwidth: 6.0  # 6kbps - moderate compression
+      n_quantizers: 8  # RVQ depth
+      codebook_size: 1024
+      return_type: "indices"  # indices or embeddings
+      max_frames: 1500
+    description: "EnCodec RVQ discrete tokens (compression ~20x)"
+
+# --- Model Architectures ---
+models:
+  # Route 1: CNN-based classifiers for spectrogram inputs
+  cnn_spectrogram:
+    name: "CNN_SpectrogramClassifier"
+    architecture: "2D-CNN"
+    conv_layers:
+      - {out_channels: 32, kernel_size: [3,3], stride: [1,1], pool: [2,2]}
+      - {out_channels: 64, kernel_size: [3,3], stride: [1,1], pool: [2,2]}
+      - {out_channels: 128, kernel_size: [3,3], stride: [1,1], pool: [2,2]}
+      - {out_channels: 256, kernel_size: [3,3], stride: [1,1], pool: [2,2]}
+    classifier:
+      hidden_dims: [256, 128]
+      dropout: 0.3
+    input_shape: "auto"  # determined by representation
+    
+  # Route 1: 1D-CNN for raw waveform
+  cnn_1d:
+    name: "CNN1D_WaveformClassifier"
+    architecture: "1D-CNN"
+    conv_layers:
+      - {out_channels: 64, kernel_size: 64, stride: 2, pool: 4}
+      - {out_channels: 128, kernel_size: 32, stride: 2, pool: 4}
+      - {out_channels: 256, kernel_size: 16, stride: 2, pool: 4}
+      - {out_channels: 512, kernel_size: 8, stride: 2, pool: 2}
+    classifier:
+      hidden_dims: [512, 256]
+      dropout: 0.3
+
+  # Route 2: SSL + Classification Head
+  ssl_classifier:
+    name: "SSL_ClassifierHead"
+    architecture: "TransformerPool + MLP"
+    pool_type: "attention"
+    classifier:
+      hidden_dims: [768, 256]
+      dropout: 0.4
+    freeze_strategy: "gradual_unfreeze"
+
+  # Route 3: Neural Codec Token Classifier (NOVEL)
+  codec_token_classifier:
+    name: "CodecToken_SequenceClassifier"
+    architecture: "TokenEmbedding + Transformer"
+    token_embedding:
+      vocab_size: 1024  # codebook size
+      embedding_dim: 256
+      n_codebooks: 8    # RVQ depth
+      combine_strategy: "sum"  # sum, concat, or attention
+    encoder:
+      type: "transformer"
+      num_layers: 4
+      num_heads: 8
+      dim_feedforward: 1024
+      dropout: 0.1
+      max_seq_len: 1500
+    classifier:
+      hidden_dims: [256, 128]
+      dropout: 0.3
+    description: "Discrete token sequence classification - our main contribution"
+
+# --- Training Configuration ---
+training:
+  batch_size: 16
+  num_epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  scheduler:
+    type: "ReduceLROnPlateau"
+    patience: 10
+    factor: 0.5
+  early_stopping:
+    patience: 20
+    metric: "val_f1"
+  optimizer: "AdamW"
+  criterion: "CrossEntropyLoss"
+  label_smoothing: 0.1
+  
+  # Data Augmentation
+  augmentation:
+    time_mask: {param: 40, n_masks: 2}
+    freq_mask: {param: 10, n_masks: 2}
+    time_stretch: {rate: [0.9, 1.1]}
+    noise_injection: {snr_db: [15, 30]}
+    mixup: {alpha: 0.2}
+  
+  # Cross-validation
+  cv_folds: 5
+  stratified: true
+
+# --- EnCodec Specific Training ---
+encodec_special:
+  # For EnCodec token extraction and downstream training
+  token_extraction:
+    device: "cuda"
+    batch_size: 8  # smaller due to EnCodec memory
+    save_tokens: true
+    token_cache_dir: "./data/tokens"
+    
+  # Ablation studies
+  ablations:
+    bandwidths: [1.5, 3.0, 6.0, 12.0, 24.0]
+    n_quantizers: [1, 2, 4, 8, 16, 32]
+    codebook_sizes: [256, 512, 1024, 2048]
+
+# --- Evaluation Metrics ---
+evaluation:
+  metrics:
+    - "accuracy"
+    - "f1_macro"
+    - "f1_weighted"
+    - "precision"
+    - "recall"
+    - "auc_roc"
+    - "specificity"
+    - "sensitivity"
+  per_class: true
+  confusion_matrix: true
+
+# --- Hardware ---
+hardware:
+  device: "cuda"
+  gpu_memory: "12GB"
+  mixed_precision: true
+  num_workers: 4
+
+# --- Logging ---
+logging:
+  experiment_name: "biomedical_audio_repr_comparison"
+  log_dir: "./logs"
+  checkpoint_dir: "./checkpoints"
+  save_best_only: true
+  tensorboard: true

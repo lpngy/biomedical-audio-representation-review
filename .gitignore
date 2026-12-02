@@ -1,0 +1,33 @@
+# Data (raw audio, downloads, generated folds/features)
+data/**/audio/
+data/**/*.wav
+data/**/*.webm
+data/**/*.ogg
+data/**/*.tsv
+data/**/*.hea
+data/**/*.txt
+data/**/*.json
+data/**/*.csv
+data/*.csv
+data/circor_raw/
+data/training_data/
+data/training_data.csv
+data/RECORDS
+data/*.txt
+
+# Experiment outputs
+checkpoints/
+logs/
+exp/
+features/
+predictions/
+result/
+results/
+__pycache__/
+*.pyc
+*.ckpt
+*.pt
+*.pth
+
+# EnCodec token caches
+data/*/tokens*/
