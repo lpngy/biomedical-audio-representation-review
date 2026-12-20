@@ -153,7 +153,7 @@ def get_stft_params(sr: int, target_duration: float = 10.0):
 def get_data_config(dataset_name: str, sample_rate_override: int = None):
     configs = {
         'circor': {
-            'data_dir': './data/physionet_circor_2016',
+            'data_dir': './data/circor_2022',
             'target_sr': sample_rate_override or 8000,
             'target_duration': 10.0,
             'n_classes': 2,

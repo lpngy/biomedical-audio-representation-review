@@ -16,7 +16,7 @@ from sklearn.model_selection import StratifiedGroupKFold
 
 BASE = r'F:\biaudioexp'
 DATASETS = {
-    'circor': 'data/physionet_circor_2016',
+    'circor': 'data/circor_2022',
     'icbhi': 'data/icbhi_2017',
     'coughvid': 'data/coughvid',
 }

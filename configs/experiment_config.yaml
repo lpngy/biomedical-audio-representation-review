@@ -5,10 +5,10 @@
 
 # --- Dataset Settings ---
 data:
-  # PhysioNet CirCor 2016 (Heart Sound)
+  # PhysioNet CirCor 2022 (Heart Sound)
   circor:
-    name: "PhysioNet_CirCor_2016"
-    path: "./data/physionet_circor_2016"
+    name: "CirCor_2022"
+    path: "./data/circor_2022"
     sample_rate: 4000
     duration: 10.0
     n_classes: 2

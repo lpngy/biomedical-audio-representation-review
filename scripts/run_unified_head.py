@@ -7,7 +7,7 @@ from sklearn.model_selection import StratifiedGroupKFold
 
 BASE = r'F:\biaudioexp'
 REPS = ['raw_waveform', 'mel_spectrogram', 'mfcc', 'cqt', 'wavelet', 'wav2vec2', 'hubert', 'encodec_token']
-DATASETS = {'circor': 'data/physionet_circor_2016', 'icbhi': 'data/icbhi_2017'}
+DATASETS = {'circor': 'data/circor_2022', 'icbhi': 'data/icbhi_2017'}
 
 
 def build_fold_labels(ddir, fold, seed):

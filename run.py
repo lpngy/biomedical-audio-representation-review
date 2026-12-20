@@ -79,7 +79,7 @@ def check_datasets(data_dir='./data'):
     print("=" * 60)
 
     datasets = {
-        'circor': os.path.join(data_dir, 'physionet_circor_2016', 'labels.csv'),
+        'circor': os.path.join(data_dir, 'circor_2022', 'labels.csv'),
         'icbhi': os.path.join(data_dir, 'icbhi_2017', 'labels.csv'),
     }
 

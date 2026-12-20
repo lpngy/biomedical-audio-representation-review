@@ -4,7 +4,7 @@ This repository contains the code for the controlled comparison experiments repo
 *"Audio Representation Methods for Biomedical Audio: A Scoping Review and Controlled Benchmark"*.
 
 It trains and evaluates eight audio representation methods — Raw waveform, Mel-spectrogram, MFCC, CQT,
-wavelet scalogram, wav2vec 2.0, HuBERT, and EnCodec discrete tokens — under a unified protocol on three
+wavelet scalogram, wav2vec 2.0, HuBERT, and EnCodec discrete tokens — under a common protocol on three
 public biomedical audio benchmarks (CirCor 2022, ICBHI 2017, COUGHVID).
 
 ## Installation
@@ -21,7 +21,7 @@ Download the three public benchmarks and place them under `data/` as described b
 
 | Dataset | Source | Target directory |
 |---|---|---|
-| CirCor 2022 (heart sounds) | https://physionet.org/content/circor-heart-sound/ | `data/physionet_circor_2016/` |
+| CirCor 2022 (heart sounds) | https://physionet.org/content/circor-heart-sound/ | `data/circor_2022/` |
 | ICBHI 2017 (respiratory sounds) | https://bhichallenge.med.auth.gr/ | `data/icbhi_2017/` |
 | COUGHVID (cough sounds) | https://coughvid.epfl.ch/ | `data/coughvid/` |
 
@@ -49,10 +49,10 @@ python train.py --dataset coughvid --representation mel_spectrogram --exp_name c
 ## Reproducing the reported results
 
 ```bash
-# Table 5 (main results) and Table S2 (balanced accuracy / AUC): patient-level 5-fold CV
+# Table 6 (main results) and Table S2 (balanced accuracy / AUC): patient-level 5-fold CV
 python scripts/run_patient_cv.py
 
-# Table 6 / Table S3 (shared lightweight Transformer head)
+# Table 7 / Table S3 (shared lightweight Transformer head)
 python scripts/run_unified_head.py
 
 # COUGHVID multi-seed validation (Section 4.2)

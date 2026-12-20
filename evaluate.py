@@ -33,7 +33,7 @@ def parse_args():
 
 def get_data_config(dataset_name):
     configs = {
-        'circor': {'data_dir': './data/physionet_circor_2016', 'target_sr': 4000, 'target_duration': 10.0, 'n_classes': 2, 'class_names': ['Normal', 'Abnormal']},
+        'circor': {'data_dir': './data/circor_2022', 'target_sr': 4000, 'target_duration': 10.0, 'n_classes': 2, 'class_names': ['Normal', 'Abnormal']},
         'icbhi': {'data_dir': './data/icbhi_2017', 'target_sr': 4000, 'target_duration': 6.0, 'n_classes': 4, 'class_names': ['Normal', 'Wheeze', 'Crackle', 'Wheeze+Crackle']},
     }
     return configs[dataset_name]

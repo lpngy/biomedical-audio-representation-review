@@ -45,7 +45,7 @@ CHECKPOINT_MAP = {
 
 DS_CONFIG = {
     'circor': {
-        'data_dir': './data/physionet_circor_2016',
+        'data_dir': './data/circor_2022',
         'target_sr': 8000, 'target_duration': 10.0, 'n_classes': 2,
     },
     'icbhi': {

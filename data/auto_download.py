@@ -5,7 +5,7 @@ Dataset Auto-Download Module for Biomedical Audio Experiments
 This module handles downloading and preparing datasets for experiments.
 
 Supported datasets:
-  - PhysioNet CirCor 2016 (Heart Sound) - CREDENTIALED access required
+  - PhysioNet CirCor 2022 (Heart Sound) - CREDENTIALED access required
   - ICBHI 2017 (Respiratory Sound) - Manual download required
 
 Usage:
@@ -36,12 +36,12 @@ class DatasetDownloader:
 
     DATASET_INFO = {
         'circor': {
-            'name': 'PhysioNet CirCor 2016 (Heart Sound)',
+            'name': 'PhysioNet CirCor 2022 (Heart Sound)',
             'url': 'https://physionet.org/content/circor-heart-sound/1.0.1/',
             'size': '~2.5 GB',
             'method': 'physionet_wget',  # Requires credentialed access
-            'output_dir': 'physionet_circor_2016',
-            'description': 'The 2016 PhysioNet/CinC Challenge dataset for heart sound classification',
+            'output_dir': 'circor_2022',
+            'description': 'The CirCor DigiScope phonocardiogram dataset (heart sounds) used in the 2022 PhysioNet/CinC Challenge',
         },
         'icbhi': {
             'name': 'ICBHI 2017 (Respiratory Sound)',
@@ -68,7 +68,7 @@ class DatasetDownloader:
 
     def download_circor(self) -> bool:
         """
-        Download PhysioNet CirCor 2016 dataset.
+        Download PhysioNet CirCor 2022 dataset.
         NOTE: Requires PhysioNet credentialed access (free account).
         """
         self.print_dataset_info('circor')

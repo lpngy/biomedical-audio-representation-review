@@ -3,7 +3,7 @@
 Dataset Preparation Script for Biomedical Audio Experiments
 ================================================================================
 Downloads and prepares:
-  1. PhysioNet CirCor 2016 (Heart Sound)
+  1. PhysioNet CirCor 2022 (Heart Sound)
   2. ICBHI 2017 (Respiratory Sound)
 
 Usage:
@@ -26,7 +26,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
 def prepare_circor(data_dir: str):
     """
-    Prepare PhysioNet CirCor 2016 dataset.
+    Prepare PhysioNet CirCor 2022 dataset.
     
     Expected raw data structure (after manual download):
         circor_raw/
@@ -38,11 +38,11 @@ def prepare_circor(data_dir: str):
     Requires PhysioNet account and credentialed access.
     """
     raw_dir = os.path.join(data_dir, "circor_raw")
-    output_dir = os.path.join(data_dir, "physionet_circor_2016")
+    output_dir = os.path.join(data_dir, "circor_2022")
     
     if not os.path.exists(raw_dir):
         print(f"ERROR: Raw data not found at {raw_dir}")
-        print("Please download CirCor 2016 from:")
+        print("Please download CirCor 2022 from:")
         print("  https://physionet.org/content/circor-heart-sound/1.0.1/")
         print("  Use: wget -r -N -c -np --user YOUR_USER --ask-password \\")
         print("       https://physionet.org/files/circor-heart-sound/1.0.1/")
@@ -144,7 +144,7 @@ def prepare_circor(data_dir: str):
         os.path.join(output_dir, "labels.csv"), index=False
     )
     
-    print(f"CirCor 2016 prepared: {len(train_df)} train, {len(val_df)} val, {len(test_df)} test")
+    print(f"CirCor 2022 prepared: {len(train_df)} train, {len(val_df)} val, {len(test_df)} test")
     return True
 
 
@@ -284,7 +284,7 @@ def main():
     
     if args.dataset in ['circor', 'all']:
         print("\n" + "="*60)
-        print("Preparing PhysioNet CirCor 2016 (Heart Sound)")
+        print("Preparing PhysioNet CirCor 2022 (Heart Sound)")
         print("="*60)
         prepare_circor(args.output_dir)
     

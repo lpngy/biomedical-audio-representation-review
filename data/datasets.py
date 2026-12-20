@@ -3,7 +3,7 @@
 Dataset Loaders for Biomedical Audio Classification
 ================================================================================
 Supports:
-  - PhysioNet CirCor 2016 (Heart Sound / PCG)
+  - PhysioNet CirCor 2022 (Heart Sound / PCG)
   - ICBHI 2017 (Respiratory Sound / Lung Sound)
 
 Unified interface for consistent data loading across datasets.
@@ -138,9 +138,9 @@ class BiomedicalAudioDataset(Dataset):
         }
 
 
-class CirCor2016Dataset(BiomedicalAudioDataset):
+class CirCor2022Dataset(BiomedicalAudioDataset):
     """
-    PhysioNet CirCor 2016 Dataset - Heart Sound Classification.
+    PhysioNet CirCor 2022 Dataset - Heart Sound Classification.
     
     Task: Detect heart murmurs from phonocardiogram (PCG) recordings.
     Classes: Normal, Murmur
@@ -148,7 +148,7 @@ class CirCor2016Dataset(BiomedicalAudioDataset):
     Download: https://physionet.org/content/circor-heart-sound/1.0.1/
     """
     def __init__(self,
-                 data_dir: str = "./data/physionet_circor_2016",
+                 data_dir: str = "./data/circor_2022",
                  split: str = "train",
                  target_sr: int = 4000,
                  target_duration: float = 10.0,
@@ -377,7 +377,7 @@ if __name__ == "__main__":
     print("Dataset Module - Test (requires downloaded data)")
     print("=" * 60)
     print("\nExpected data structure:")
-    print("  ./data/physionet_circor_2016/")
+    print("  ./data/circor_2022/")
     print("    audio/      - .wav files")
     print("    labels.csv  - columns: filename, label, split")
     print("\n  ./data/icbhi_2017/")
