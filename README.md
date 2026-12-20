@@ -1,7 +1,7 @@
-# A Review of Audio Representation Methods for Biomedical Audio — Reproduction Code
+# Audio Representation Methods for Biomedical Audio: A Scoping Review and Controlled Benchmark — Reproduction Code
 
 This repository contains the code for the controlled comparison experiments reported in the manuscript
-*"A Review of Audio Representation Methods for Biomedical Audio: From Traditional Time-Frequency Features to Neural Codecs"*.
+*"Audio Representation Methods for Biomedical Audio: A Scoping Review and Controlled Benchmark"*.
 
 It trains and evaluates eight audio representation methods — Raw waveform, Mel-spectrogram, MFCC, CQT,
 wavelet scalogram, wav2vec 2.0, HuBERT, and EnCodec discrete tokens — under a unified protocol on three
@@ -67,6 +67,10 @@ Per-run metrics (accuracy, macro-F1, balanced accuracy, AUC) are written to the 
 - ICBHI uses the four-class label (normal / crackle / wheeze / both) with class-balanced weighting.
 - COUGHVID uses the cough/non-cough label derived from the dataset's built-in cough detector (`cough_detected` thresholded at 0.5).
 - SSL backbones (wav2vec 2.0, HuBERT) and EnCodec are downloaded automatically from the HuggingFace Hub on first use.
+
+## Review materials
+
+Materials for the scoping review (search log, records, screening sheet, S4 evidence table, PRISMA-ScR checklist) are in [`review_materials/`](review_materials/).
 
 ## Citation
 
