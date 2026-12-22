@@ -1,0 +1,116 @@
+﻿Stage,Source,Title,DOI,Decision,Exclusion reason,Included as ref.
+full text,database search,A Position-Aware Deep Learning Pipeline With Adaptive Respiratory-Cycle Segmentation for Respiratory Sound Anomaly Detection,10.1109/ACCESS.2026.3732112,Include,,52
+full text,database search,Multimodal Deep Learning Approaches for Lung Disease Detection: A Review,10.3390/medicina62071223,Exclude,review without quantitative results,
+full text,database search,Advances and Challenges in Respiratory Sound Analysis: A Technique Review Based on the ICBHI2017 Database,10.3390/electronics14142794,Exclude,review without quantitative results,
+full text,database search,Person Identification Using Bronchial Breath Sounds Recorded by Mobile Devices,10.1109/ACCESS.2023.3279502,Exclude,non-disease task (person identification),
+full text,database search,Leveraging unlabeled data for lung sound classification through self-supervised contrastive learning,10.1016/j.bspc.2025.108477,Include,,94
+full text,database search,SWaRaA: A multi-modal deep learning framework for the diagnosis and classification of respiratory diseases using medical acoustic representations,10.1016/j.dsp.2025.105861,Include,,53
+full text,database search,DA-HFN: A domain-adversarial hierarchical time-frequency fusion network for robust respiratory sound recognition,10.1016/j.eswa.2026.134671,Include,,54
+full text,database search,Enhancing Respiratory Sound Classification Based on Open-Set Semi-Supervised Learning,10.32604/cmc.2025.066373,Include,,55
+full text,database search,Heart Sound Classification for Early Detection of Cardiovascular Diseases Using XGBoost and Engineered Acoustic Features,10.3390/s26020630,Include,,56
+full text,database search,SIDA: Self-Supervised Imbalanced Domain Adaptation for Sound Enhancement and Cross-Domain WiFi Sensing,10.1145/3610919,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Exposing Patient-Level Data Leakage in Respiratory Sound Classification: A Leakage-Free Benchmark Leveraging Transformer-Based TabPFN-3 and Knowledge Distillation,10.3390/diagnostics16223834,Include,,57
+full text,database search,Scaling to Multimodal and Multichannel Heart Sound Classification with Synthetic and Augmented Biosignals,10.3390/s26227355,Include,,58
+full text,database search,A Curvature-Controlled Contextual-Perceptual Feature Fusion Framework for ILD Detection From Respiratory Sounds,10.1109/LSP.2026.3722466,Include,,59
+full text,database search,Benchmarking machine learning for bowel sound pattern classification - From tabular features to pretrained models,10.1371/journal.pone.0338911,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Enhancing bowel sound recognition with self-attention and self-supervised pre-training,10.1371/journal.pone.0311503,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Which Augmentation Should I Use? An Empirical Investigation of Augmentations for Self-Supervised Phonocardiogram Representation Learning,10.1109/ACCESS.2024.3519297,Include,,101
+full text,database search,A multi-stage ensemble framework for classifying pig vocalizations under noisy animal farm environments,10.1038/s41598-025-17205-9,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Improving respiratory disease detection through SSL-enhanced acoustic analysis and exercise-rest measurements,10.3389/fmed.2026.1864436,Include,,60
+full text,database search,Machine learning based heart murmur detection and classification,10.1088/2057-1976/ad9aab,Include,,61
+full text,database search,Decoding Gender in Cough Sounds: A Transformer-Based Analysis,10.1002/lary.70393,Exclude,non-disease task (gender decoding),
+full text,database search,Coughprint: Distilled Cough Representations From Speech Foundation Model Embeddings,10.1109/TIM.2025.3568985,Include,,102
+full text,database search,CALM: Cycle-Aware Latent Modeling for Arteriovenous Fistula Assessment Using Audio Foundation Models and Low-Level Descriptors,10.1109/JTEHM.2026.3715843,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Language Models as Semantic Teachers: Post-Training Alignment for Medical Audio Understanding,10.1109/TASLPRO.2026.3685879,Include,,62
+full text,database search,Time-Domain Heart Sound Classification Using Neural Audio Codecs,10.1109/ICAICTA63815.2024.10763239,Include,,138
+full text,database search,WiMT-Net++: Cross-Dataset Wavelet-Infused Multi-Scale Transformer with Self-Supervised Feature Alignment for Robust Heart Sound Classification,10.1109/CMSS69636.2026.11689171,Include,,103
+full text,database search,Exploring Pre-trained General-purpose Audio Representations for Heart Murmur Detection,10.1109/EMBC53108.2024.10782479,Include,,63
+full text,database search,COVID-19 Detection Exploiting Self-Supervised Learning Representations of Respiratory Sounds,10.1109/BHI56158.2022.9926967,Include,,104
+full text,database search,Exploring Wav2vec 2.0 Model for Heart Sound Analysis,10.1109/EMBC53108.2024.10782058,Include,,105
+full text,database search,Recent Advances in Deep Learning for Phonocardiogram Signal Analysis,10.1109/CSIS-IAC70275.2026.11584950,Exclude,review without quantitative results,
+full text,database search,Zero-Shot Multi-Task Cough Sound Analysis with Speech Foundation Model Embeddings,10.1109/MeMeA60663.2024.10596816,Include,,106
+full text,database search,Modeling Quasi-Periodic Dependency via Self-Supervised Pre-Training for Respiratory Sound Classification,10.1109/ICASSP48485.2024.10447972,Include,,107
+full text,database search,Exploring Wav2vec 2.0 Model for Heart Murmur Detection,10.23919/EUSIPCO58844.2023.10289947,Include,,108
+full text,database search,Robust Audio Representation Learning with Differential Privacy via Self-Supervised Contrastive Pre-Training,10.1109/ICCIT68739.2025.11491133,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Masked Modeling Duo: Towards a Universal Audio Pre-Training Framework,10.1109/TASLP.2024.3389636,Exclude,out-of-scope audio (general audio pre-training),
+full text,database search,Silence-Aware Acoustic Modeling for Infected Health Classification from Speech,10.1109/ETFI68128.2026.11484933,Exclude,speech-only audio,
+full text,database search,Early Detection of Pediatric Pneumonia Using Google’s HeAR Model: A Respiratory Sound Embedding Approach,10.1109/AIIoT65859.2025.11105317,Include,,64
+full text,database search,Fine-Tuning of Wav2Vec 2.0 for Multimodal Classification of Abnormal Heart Sounds,10.1109/EMBC58623.2025.11251626,Include,,109
+full text,database search,Towards Robust Cardiac Diagnosis: Cross-Modal Self-Supervised Learning with Latent Masking for ECG and PCG,10.1109/ISPP69262.2026.11543110,Include,,110
+full text,database search,Classify Respiratory Abnormality in Lung Sounds Using STFT and a Fine-Tuned ResNet18 Network,10.1109/BioCAS54905.2022.9948614,Include,,65
+full text,database search,Supervised and Self-Supervised Pretraining Based Covid-19 Detection Using Acoustic Breathing/Cough/Speech Signals,10.1109/ICASSP43922.2022.9746205,Include,,111
+full text,database search,Listen2YourHeart: A Self-Supervised Approach for Detecting Murmur in Heart-Beat Sounds,10.22489/CinC.2022.298,Include,,112
+full text,database search,Unmasking COVID-19 symptoms from Speech with Masked Autoencoders,10.1109/ICCCNT56998.2023.10307278,Exclude,speech-only audio,
+full text,database search,Self-Supervised Audio Encoder with Contrastive Pretraining for Respiratory Anomaly Detection,10.1109/ICASSPW59220.2023.10193030,Include,,113
+full text,database search,Positive-Pair Redundancy Reduction Regularisation for Speech-Based Asthma Diagnosis Prediction,10.1109/ICASSP49357.2023.10097087,Exclude,speech-only audio,
+full text,database search,Pediatric Asthma Detection with Google’s HeAR Model: An AI-Driven Respiratory Sound Classifier,10.1109/AIIoT65859.2025.11105281,Include,,66
+full text,database search,Multimodal Emotion Recognition in Doctor-Patient Communication: Development and Validation of a Feature Fusion Method Using Speech and Text Pretrained Models.,10.2196/94694,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Interpretable MEG decoding of perceived speech: Source-space patterns and the stimulus features that drive retrieval.,10.1016/j.neuroimage.2026.122355,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,LF-NET: A Low-Frequency Self-Supervised Model for Coronary Artery Disease Detection From Phonocardiogram Signals.,10.1109/JBHI.2026.3747289,Include,,114
+full text,database search,Out of the Laboratory and Into the Clinic: Out-of-Domain Validation of Machine Learning Models for Velopharyngeal Dysfunction Detection.,10.1177/10556656251316084,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Respiratory Inhaler Sound Event Classification Using Self-Supervised Learning.,10.1109/EMBC58623.2025.11252671,Include,,115
+full text,database search,From Support Vector Machines to Neural Networks: Advancing Automated Velopharyngeal Dysfunction Detection in Patients With Cleft Palate.,10.1097/SAP.0000000000004460,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Hierarchical cross-modal attention and dual audio pathways for enhanced multimodal sentiment analysis.,10.18280/isi.300114,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Classifying Autism From Crowdsourced Semistructured Speech Recordings: Machine Learning Model Comparison Study.,10.1038/s41598-020-65384-4,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,CoughViT: A Self-Supervised Vision Transformer for Cough Audio Representation Learning,https://doi.org/10.1145/3715071.3750404,Include,,116
+full text,database search,From Waves to Vision: Transforming Heart Sound Classification with Wav2Vec 2.0 and Vision Transformers,https://doi.org/10.1007/978-981-95-0433-6_24,Include,,117
+full text,database search,Towards Detecting Neural Audio Codec Synthesized Heart Sounds,https://doi.org/10.21437/interspeech.2026-2116,Exclude,non-disease task (anti-spoofing),
+full text,database search,A self-Supervised ConvNeXt (SCONE) framework for robust and interpretable heart sound classification,https://doi.org/10.1016/j.ibmed.2026.100377,Include,,118
+full text,database search,Exploring Self-Supervised Representation Ensembles for COVID-19 Cough Classification,https://doi.org/10.1145/3447548.3467263,Include,,119
+full text,database search,Benchmarking SSL encoders and spectrogram masking for lung sound abnormality detection,https://doi.org/10.1183/13993003.congress-2026.oa2395,Include,,67
+full text,database search,Self-Supervised Audio Representation Learning for Pediatric Asthma Detection in Emergency Care Using Digital Stethoscope Recordings,https://doi.org/10.48550/arxiv.2607.25286,Include,,120
+full text,database search,Patient-Independent Evaluation Reveals Direction- and Architecture-Dependent Cross-Dataset Transfer in Respiratory Sound Classification,https://doi.org/10.3390/app162311776,Include,,68
+full text,database search,Detection of pharyngeal food residue aspiration from respiratory sounds recorded by a wireless electronic stethoscope,https://doi.org/10.1117/12.3115345,Include,,69
+full text,database search,Domain-Specific Self-Supervised Pretraining and Deep Quality-Aware Fusion for Cardiac Function Screening from Phonocardiograms,https://doi.org/10.21203/rs.3.rs-11812521/v1,Include,,121
+full text,database search,Performance Analysis of Spectrogram-Based Versus Raw Waveform-Based Deep Learning Models for Smoker Detection from Cough Audio,https://doi.org/10.14569/ijacsa.2025.0160948,Include,,70
+full text,database search,Leakage-Aware Self-Supervised Cross-Modal Representation Learning for Subject-Independent PCG-Based Physiological Stress Inference Under Strict LOSO Evaluation,https://doi.org/10.57647/ijm2c.2027.1703.17,Include,,122
+full text,database search,SS-DPPN: A self-supervised dual-path foundation model for the generalizable cardiac audio representation,https://doi.org/10.48550/arxiv.2510.10719,Include,,123
+full text,database search,Foundation Model Hidden Representations for Heart Rate Estimation from Auscultation,https://doi.org/10.21437/interspeech.2025-1376,Include,,124
+full text,database search,Deep Learning for Tuberculosis Screening in a High-burden Setting using Cough Analysis and Speech Foundation Models,https://doi.org/10.48550/arxiv.2509.09746,Include,,125
+full text,database search,Analysis of Cough Sound Classification Model based on Contrastive Learning,https://doi.org/10.5626/ktcp.2022.28.10.505,Include,,126
+full text,database search,Wireless Stethoscope System Based on Embedded Software,https://doi.org/10.23977/phpm.2025.050206,Exclude,hardware-only system,
+full text,database search,CoughPhase-CLR: Designing an acoustics-informed foundation model for coughing sound classification,https://doi.org/10.48550/arxiv.2606.21411,Include,,127
+full text,database search,Multi-Class Lung Disease Classification Using Google's HeAR Foundation Model and MFCC Features: A Comparative Study of Performance and Data Efficiency,https://doi.org/10.30574/wjarr.2026.30.2.1459,Include,,128
+full text,database search,Solicited versus spontaneous cough for TB screening: performance and cross-type generalisation,https://doi.org/10.1183/23120541.cc-2026.tp112,Include,,71
+full text,database search,Portable heart valve disease screening device using electronic stethoscope,https://doi.org/10.11591/ijeecs.v15.i1.pp122-132,Exclude,hardware-only system,
+full text,database search,MambaResp-KAN: A State Space Model withKolmogorov–Arnold Networks and DiffusionBased Augmentation for Explainable RespiratoryDisease Classification,https://doi.org/10.5815/ijigsp.2026.03.10,Include,,72
+full text,database search,"IronWall AI: A Chunk-Level, Explainable and Batched Architecture for Real-Time Audio Deepfake Detection",https://doi.org/10.5281/zenodo.23755055,Exclude,off-topic (unrelated to representation / non-biomedical audio),
+full text,database search,Deep learning based methods for tuberculosis cough classification,nan,Exclude,non-peer-reviewed thesis,
+full text,database search,"A comparative study of the spectrogram, scalogram, melspectrogram and gammatonegram time-frequency representations for the classification of lung sounds using the ICBHI database based on CNNs",10.1515/bmt-2022-0180,Include,,73
+full text,database search,Comparative study of respiratory sounds classification methods based on cepstral analysis and artificial neural networks,10.1016/j.compbiomed.2024.108190,Include,,74
+full text,database search,"A comparative analysis of Constant-Q Transform, gammatonegram, and Mel-spectrogram techniques for AI-aided cardiac diagnostics",10.1016/j.medengphy.2025.104302,Include,,75
+full text,database search,Can Information Representations Inspired by the Human Auditory Perception Benefit Computer Audition-Based Disease Detection? An Interpretable Comparative Study,10.1109/JBHI.2025.3638846,Exclude,out-of-scope audio (not heart/lung/cough),
+full text,database search,A Novel Graph Representation of Spectrograms: A Comparative Study of GNN-based Respiratory Sound Classification Methods,10.1109/IJCNN64981.2025.11227188,Include,,76
+full text,database search,Comparative Analysis of Time-Frequency Representations for Pediatric Respiratory Sound Classification Using Deep Learning,10.1109/ICBME68496.2025.11392275,Include,,77
+full text,database search,Gammatone Visualization based Cough Sound Classification: Performance Comparison with Delta and Delta-Delta Features,10.1109/ICSTSN57873.2023.10151529,Include,,78
+full text,database search,Bridging Spectral Specificity and Semantic Generalization for Respiratory Sound Classification: A Comparative Study of MFCCs and Augmented YAMNet Embeddings,10.1109/QPAIN69676.2026.11546080,Include,,79
+full text,database search,Time-Frequency Technique Comparison on Lung Sound-Based Pneumonia Classification Using Convolutional Neural Network,10.1109/ICITACEE71297.2026.11792457,Include,,80
+full text,database search,A Comparative Study of Features for Acoustic Cough Detection Using Deep Architectures,10.1109/EMBC.2019.8856412,Include,,81
+full text,database search,COVID-19 Detection System: A Comparative Analysis of System Performance Based on Acoustic Features of Cough Audio Signals,10.1109/TrustCom60117.2023.00377,Include,,82
+full text,database search,A comparison of different feature extraction methods for diagnosis of valvular heart diseases using PCG signals.,10.3109/03091902.2011.634946,Exclude,not deep learning (or pre-2015),
+full text,database search,Time-Frequency distributions of heart sound signals: A Comparative study using convolutional neural networks,https://doi.org/10.1016/j.bea.2023.100093,Include,,83
+full text,database search,Comparative Evaluation of MFCC and Mel-spectrogram Features for CNN-Based Respiratory Abnormality Detection,https://doi.org/10.30871/jaic.v10i2.12355,Include,,84
+full text,database search,Spectrogram Window Comparison: Cough Sound Recognition using Convolutional Neural Network,https://doi.org/10.22146/ijccs.75697,Include,,85
+full text,database search,Comparative Study of Phonocardiogram Classification Using Time–Frequency Transforms and Convolutional Neural Networks,https://doi.org/10.1007/978-3-032-37444-8_45,Include,,86
+full text,database search,Learning Optimal Time-Frequency Representations for Heart Sound: A Comparative Study,https://doi.org/10.1007/978-981-19-4703-2_8,Include,,87
+full text,database search,Comparison between analysing wavelets in continuous wavelet transform based on the fast Fourier transform: application to estimate pulmonary arterial hypertension by heart sound,https://doi.org/10.1504/ijbet.2021.116099,Include,,88
+full text,database search,A Comparative Study of Pre-trained Audio and Speech Models for Heart Sound Detection,https://doi.org/10.1007/978-981-97-0601-3_25,Include,,89
+full text,citation chasing,Heart sound classification using signal processing and machine learning algorithms,https://doi.org/10.1016/j.mlwa.2021.100206,Include,,6
+full text,citation chasing,Optimized DEC: an effective cough detection framework using optimal weighted features-aided deep ensemble classifier for COVID-19,https://doi.org/10.1016/j.bspc.2023.105026,Include,,8
+full text,citation chasing,Ensemble of feature-based and deep learning-based classifiers for detection of abnormal heart sounds,https://doi.org/10.22489/CinC.2016.182-399,Include,,26
+full text,citation chasing,Recognizing abnormal heart sounds using deep learning,nan,Include,,27
+full text,citation chasing,Deep neural network for respiratory sound classification in wearable devices enabled by patient specific model tuning,https://doi.org/10.1109/TBCAS.2020.2981172,Include,,29
+full text,citation chasing,AI4COVID-19: AI enabled preliminary diagnosis for COVID-19 from cough samples via an app,https://doi.org/10.1016/j.imu.2020.100378,Include,,31
+full text,citation chasing,COVID-19 cough classification using machine learning and global smartphone recordings,https://doi.org/10.1016/j.compbiomed.2021.104572,Include,,32
+full text,citation chasing,Classification of heart sound signal using multiple features,https://doi.org/10.3390/app8122344,Include,,34
+full text,citation chasing,Towards domain invariant heart sound abnormality detection using learnable filterbanks,https://doi.org/10.1109/JBHI.2020.2970252,Include,,35
+full text,citation chasing,Cough against COVID: evidence of COVID-19 signature in cough sounds,arXiv:2009.08790,Include,,39
+full text,citation chasing,End-to-end convolutional neural network enables COVID-19 detection from breath and cough audio,https://doi.org/10.1136/bmjinnov-2021-000668,Include,,40
+full text,citation chasing,Classification of heart sound recordings using convolution neural network,https://doi.org/10.22489/CinC.2016.329-134,Include,,43
+full text,citation chasing,Towards open respiratory acoustic foundation models: Pretraining and benchmarking,https://doi.org/10.52202/079017-0849,Include,,100
+full text,citation chasing,neural classification of lung sounds using wavelet coefficients,,Exclude,not deep learning (or pre-2015),
+full text,citation chasing,the automatic recognition and counting of cough,,Exclude,not deep learning (or pre-2015),
+full text,citation chasing,acoustic analysis of cough,,Exclude,not deep learning (or pre-2015),
+full text,citation chasing,comparison of envelope extraction algorithms for cardiac sound signal segmentation,,Exclude,not deep learning (or pre-2015),
+full text,citation chasing,hidden markov model based respiratory sound classification,,Exclude,not deep learning (or pre-2015),
+full text,citation chasing,time–frequency analysis of phonocardiogram signals using wavelet transform: a comparative study,,Exclude,not deep learning (or pre-2015),

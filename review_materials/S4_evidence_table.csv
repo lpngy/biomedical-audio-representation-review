@@ -1,86 +1,82 @@
-﻿No.,Year,RepFamily,Representation,Task,ReportedAcc,Title,DOI,核对/备注(黄色=需人工确认)
-1,2026,SSL+Traditional,Time-frequency (generic); wav2vec,Lung,99.46%,A Position-Aware Deep Learning Pipeline With Adaptive Respiratory-Cycle Segmentation for Respiratory Sound Anomaly Detection,10.1109/ACCESS.2026.3732112,
-2,2026,SSL+Traditional,Mel; Time-frequency (generic); wav2vec,Lung,NR,SWaRaA: A multi-modal deep learning framework for the diagnosis and classification of respiratory diseases using medical acoustic representations,10.1016/j.dsp.2025.105861,
-3,2027,SSL+Traditional,Mel; Time-frequency (generic); wav2vec; SSL generic,Lung,NR,DA-HFN: A domain-adversarial hierarchical time-frequency fusion network for robust respiratory sound recognition,10.1016/j.eswa.2026.134671,
-4,2025,SSL,SSL generic,Lung,NR,Enhancing Respiratory Sound Classification Based on Open-Set Semi-Supervised Learning,10.32604/cmc.2025.066373,
-5,2026,SSL+Traditional,MFCC; Mel; Wavelet; wav2vec,Heart,99%,Heart Sound Classification for Early Detection of Cardiovascular Diseases Using XGBoost and Engineered Acoustic Features,10.3390/s26020630,
-6,2026,SSL+Traditional,MFCC; SSL generic,Lung,NR,Exposing Patient-Level Data Leakage in Respiratory Sound Classification: A Leakage-Free Benchmark Leveraging Transformer-Based TabPFN-3 and Knowledge Distillation,10.3390/diagnostics16223834,
-7,2026,SSL,wav2vec; SSL generic,Heart,79.17%,Scaling to Multimodal and Multichannel Heart Sound Classification with Synthetic and Augmented Biosignals,10.3390/s26227355,
-8,2026,Codec+SSL,wav2vec; Codec; SSL generic,Lung,NR,A Curvature-Controlled Contextual-Perceptual Feature Fusion Framework for ILD Detection From Respiratory Sounds,10.1109/LSP.2026.3722466,
-9,2024,SSL,SSL generic,Heart,NR,Which Augmentation Should I Use? An Empirical Investigation of Augmentations for Self-Supervised Phonocardiogram Representation Learning,10.1109/ACCESS.2024.3519297,
-10,2026,SSL,wav2vec; HuBERT; WavLM; SSL generic,Lung,NR,Improving respiratory disease detection through SSL-enhanced acoustic analysis and exercise-rest measurements,10.3389/fmed.2026.1864436,
-11,2025,SSL+Traditional,Raw; Time-frequency (generic); wav2vec,Heart,NR,Machine learning based heart murmur detection and classification,10.1088/2057-1976/ad9aab,
-12,2025,SSL,SSL generic,Cough/COVID,NR,Coughprint: Distilled Cough Representations From Speech Foundation Model Embeddings,10.1109/TIM.2025.3568985,
-13,2026,SSL,SSL generic,Lung,NR,Language Models as Semantic Teachers: Post-Training Alignment for Medical Audio Understanding,10.1109/TASLPRO.2026.3685879,
-14,2024,Codec+Traditional,Raw; Codec,Heart,NR,Time-Domain Heart Sound Classification Using Neural Audio Codecs,10.1109/ICAICTA63815.2024.10763239,
-15,2026,SSL+Traditional,MFCC; Mel; Wavelet; Time-frequency (generic); SSL generic,Heart,99.38%,WiMT-Net++: Cross-Dataset Wavelet-Infused Multi-Scale Transformer with Self-Supervised Feature Alignment for Robust Heart Sound Classification,10.1109/CMSS69636.2026.11689171,
-16,2024,SSL,SSL generic,Heart,NR,Exploring Pre-trained General-purpose Audio Representations for Heart Murmur Detection,10.1109/EMBC53108.2024.10782479,
-17,2022,SSL+Traditional,Mel; Time-frequency (generic); wav2vec; SSL generic,Lung,NR,COVID-19 Detection Exploiting Self-Supervised Learning Representations of Respiratory Sounds,10.1109/BHI56158.2022.9926967,
-18,2024,SSL,wav2vec; SSL generic,Heart,81%,Exploring Wav2vec 2.0 Model for Heart Sound Analysis,10.1109/EMBC53108.2024.10782058,
-19,2024,SSL,SSL generic,Cough/COVID,NR,Zero-Shot Multi-Task Cough Sound Analysis with Speech Foundation Model Embeddings,10.1109/MeMeA60663.2024.10596816,
-20,2024,SSL,SSL generic,Lung,NR,Modeling Quasi-Periodic Dependency via Self-Supervised Pre-Training for Respiratory Sound Classification,10.1109/ICASSP48485.2024.10447972,
-21,2023,SSL,wav2vec; SSL generic,Heart,NR,Exploring Wav2vec 2.0 Model for Heart Murmur Detection,10.23919/EUSIPCO58844.2023.10289947,
-22,2024,SSL,SSL generic,Other,NR,Masked Modeling Duo: Towards a Universal Audio Pre-Training Framework,10.1109/TASLP.2024.3389636,
-23,2026,SSL+Traditional,MFCC; wav2vec; SSL generic,Lung,NR,Silence-Aware Acoustic Modeling for Infected Health Classification from Speech,10.1109/ETFI68128.2026.11484933,
-24,2025,SSL,SSL generic,Lung,NR,Early Detection of Pediatric Pneumonia Using Google’s HeAR Model: A Respiratory Sound Embedding Approach,10.1109/AIIoT65859.2025.11105317,
-25,2025,SSL,wav2vec; SSL generic,Heart,NR,Fine-Tuning of Wav2Vec 2.0 for Multimodal Classification of Abnormal Heart Sounds,10.1109/EMBC58623.2025.11251626,
-26,2026,SSL,SSL generic,Heart,NR,Towards Robust Cardiac Diagnosis: Cross-Modal Self-Supervised Learning with Latent Masking for ECG and PCG,10.1109/ISPP69262.2026.11543110,
-27,2022,SSL+Traditional,Mel; Time-frequency (generic); wav2vec; SSL generic,Lung,NR,Classify Respiratory Abnormality in Lung Sounds Using STFT and a Fine-Tuned ResNet18 Network,10.1109/BioCAS54905.2022.9948614,
-28,2022,SSL+Traditional,MFCC; Mel; Cepstral variants; Time-frequency (generic); wav2vec; SSL generic,Cough/COVID,NR,Supervised and Self-Supervised Pretraining Based Covid-19 Detection Using Acoustic Breathing/Cough/Speech Signals,10.1109/ICASSP43922.2022.9746205,
-29,2022,SSL,SSL generic,Heart,NR,Listen2YourHeart: A Self-Supervised Approach for Detecting Murmur in Heart-Beat Sounds,10.22489/CinC.2022.298,
-30,2023,SSL,SSL generic,Lung,NR,Unmasking COVID-19 symptoms from Speech with Masked Autoencoders,10.1109/ICCCNT56998.2023.10307278,
-31,2023,SSL+Traditional,MFCC; Mel; Cepstral variants; Time-frequency (generic); wav2vec; HuBERT; SSL generic,Lung,91%,Self-Supervised Audio Encoder with Contrastive Pretraining for Respiratory Anomaly Detection,10.1109/ICASSPW59220.2023.10193030,
-32,2025,SSL,SSL generic,Lung,91%,Pediatric Asthma Detection with Google’s HeAR Model: An AI-Driven Respiratory Sound Classifier,10.1109/AIIoT65859.2025.11105281,
-33,2026,Codec+SSL,wav2vec; HuBERT; Codec; SSL generic,Heart,80.88%,LF-NET: A Low-Frequency Self-Supervised Model for Coronary Artery Disease Detection From Phonocardiogram Signals.,10.1109/JBHI.2026.3747289,
-34,2025,SSL,wav2vec; SSL generic,Lung,98%,Respiratory Inhaler Sound Event Classification Using Self-Supervised Learning.,10.1109/EMBC58623.2025.11252671,
-35,2025,SSL,SSL generic,Lung,NR,CoughViT: A Self-Supervised Vision Transformer for Cough Audio Representation Learning,,
-36,2026,SSL,wav2vec,Heart,NR,From Waves to Vision: Transforming Heart Sound Classification with Wav2Vec 2.0 and Vision Transformers,,
-37,2026,SSL+Traditional,Mel; Time-frequency (generic); SSL generic,Heart,94%,A self-Supervised ConvNeXt (SCONE) framework for robust and interpretable heart sound classification,,
-38,2021,SSL,SSL generic,Lung,NR,Exploring Self-Supervised Representation Ensembles for COVID-19 Cough Classification,,
-39,2026,SSL+Traditional,Time-frequency (generic); SSL generic,Lung,74.8%,Benchmarking SSL encoders and spectrogram masking for lung sound abnormality detection,,
-40,2026,SSL,wav2vec; HuBERT; WavLM; SSL generic,Lung,NR,Self-Supervised Audio Representation Learning for Pediatric Asthma Detection in Emergency Care Using Digital Stethoscope Recordings,,
-41,2026,SSL,wav2vec,Lung,NR,Patient-Independent Evaluation Reveals Direction- and Architecture-Dependent Cross-Dataset Transfer in Respiratory Sound Classification,,
-42,2026,SSL+Traditional,Time-frequency (generic); HuBERT; SSL generic,Lung,NR,Detection of pharyngeal food residue aspiration from respiratory sounds recorded by a wireless electronic stethoscope,,
-43,2026,SSL+Traditional,Mel; Time-frequency (generic); SSL generic,Heart,NR,Domain-Specific Self-Supervised Pretraining and Deep Quality-Aware Fusion for Cardiac Function Screening from Phonocardiograms,,
-44,2025,SSL+Traditional,Raw; Time-frequency (generic); wav2vec,Cough/COVID,77%,Performance Analysis of Spectrogram-Based Versus Raw Waveform-Based Deep Learning Models for Smoker Detection from Cough Audio,,
-45,2026,SSL,SSL generic,Heart,88.7%,Leakage-Aware Self-Supervised Cross-Modal Representation Learning for Subject-Independent PCG-Based Physiological Stress Inference Under Strict LOSO Evaluation,,
-46,2025,SSL+Traditional,Time-frequency (generic); SSL generic,Heart,NR,SS-DPPN: A self-supervised dual-path foundation model for the generalizable cardiac audio representation,,
-47,2025,SSL,wav2vec; HuBERT; WavLM; SSL generic,Heart,NR,Foundation Model Hidden Representations for Heart Rate Estimation from Auscultation,,
-48,2025,SSL,SSL generic,Lung,NR,Deep Learning for Tuberculosis Screening in a High-burden Setting using Cough Analysis and Speech Foundation Models,,
-49,2022,SSL+Traditional,Mel; Time-frequency (generic); SSL generic,Lung,NR,Analysis of Cough Sound Classification Model based on Contrastive Learning,,
-50,2026,SSL,SSL generic,Lung,NR,CoughPhase-CLR: Designing an acoustics-informed foundation model for coughing sound classification,,
-51,2026,SSL+Traditional,MFCC; Mel; Cepstral variants; SSL generic,Lung,88%,Multi-Class Lung Disease Classification Using Google's HeAR Foundation Model and MFCC Features: A Comparative Study of Performance and Data Efficiency,,
-52,2026,SSL,wav2vec,Cough/COVID,NR,Solicited versus spontaneous cough for TB screening: performance and cross-type generalisation,,
-53,2026,SSL+Traditional,MFCC; WavLM; SSL generic,Lung,84.0%,MambaResp-KAN: A State Space Model withKolmogorov–Arnold Networks and DiffusionBased Augmentation for Explainable RespiratoryDisease Classification,,
-54,2022,Traditional,Wavelet; Time-frequency (generic),Lung,NR,"A comparative study of the spectrogram, scalogram, melspectrogram and gammatonegram time-frequency representations for the classification of lung sounds using the ICBHI database based on CNNs",10.1515/bmt-2022-0180,
-55,2024,Traditional,MFCC; Cepstral variants,Lung,99.8%,Comparative study of respiratory sounds classification methods based on cepstral analysis and artificial neural networks,10.1016/j.compbiomed.2024.108190,
-56,2025,SSL+Traditional,Mel; CQT; Time-frequency (generic); SSL generic,Heart,NR,"A comparative analysis of Constant-Q Transform, gammatonegram, and Mel-spectrogram techniques for AI-aided cardiac diagnostics",10.1016/j.medengphy.2025.104302,
-57,2026,Traditional,Mel; Cepstral variants,Other,NR,Can Information Representations Inspired by the Human Auditory Perception Benefit Computer Audition-Based Disease Detection? An Interpretable Comparative Study,10.1109/JBHI.2025.3638846,
-58,2025,Traditional,Time-frequency (generic),Lung,51.50%,A Novel Graph Representation of Spectrograms: A Comparative Study of GNN-based Respiratory Sound Classification Methods,10.1109/IJCNN64981.2025.11227188,
-59,2025,SSL+Traditional,MFCC; Mel; Cepstral variants; Time-frequency (generic); SSL generic,Lung,93.43%,Comparative Analysis of Time-Frequency Representations for Pediatric Respiratory Sound Classification Using Deep Learning,10.1109/ICBME68496.2025.11392275,
-60,2023,SSL+Traditional,Cepstral variants; Time-frequency (generic); SSL generic,Lung,98.02%,Gammatone Visualization based Cough Sound Classification: Performance Comparison with Delta and Delta-Delta Features,10.1109/ICSTSN57873.2023.10151529,
-61,2026,SSL+Traditional,MFCC; SSL generic,Lung,39.66%,Bridging Spectral Specificity and Semantic Generalization for Respiratory Sound Classification: A Comparative Study of MFCCs and Augmented YAMNet Embeddings,10.1109/QPAIN69676.2026.11546080,
-62,2026,Traditional,Time-frequency (generic),Lung,96.46%,Time-Frequency Technique Comparison on Lung Sound-Based Pneumonia Classification Using Convolutional Neural Network,10.1109/ICITACEE71297.2026.11792457,
-63,2019,Traditional,MFCC; Mel; Cepstral variants; Filterbank/envelope; Time-frequency (generic),Cough/COVID,NR,A Comparative Study of Features for Acoustic Cough Detection Using Deep Architectures,10.1109/EMBC.2019.8856412,
-64,2023,Traditional,MFCC; Mel; Cepstral variants,Lung,NR,COVID-19 Detection System: A Comparative Analysis of System Performance Based on Acoustic Features of Cough Audio Signals,10.1109/TrustCom60117.2023.00377,
-65,2023,Traditional,Wavelet; Time-frequency (generic),Heart,NR,Time-Frequency distributions of heart sound signals: A Comparative study using convolutional neural networks,,
-66,2026,Traditional,MFCC; Mel; Cepstral variants; Time-frequency (generic),Lung,83%,Comparative Evaluation of MFCC and Mel-spectrogram Features for CNN-Based Respiratory Abnormality Detection,,
-67,2022,Traditional,Time-frequency (generic),Lung,NR,Spectrogram Window Comparison: Cough Sound Recognition using Convolutional Neural Network,,
-68,2026,Traditional,Time-frequency,Heart,NR,Comparative Study of Phonocardiogram Classification Using Time–Frequency Transforms and Convolutional Neural Networks,,
-69,2022,Traditional,Time-frequency (generic),Heart,NR,Learning Optimal Time-Frequency Representations for Heart Sound: A Comparative Study,,
-70,2021,Traditional,Wavelet; Time-frequency (generic),Heart,NR,Comparison between analysing wavelets in continuous wavelet transform based on the fast Fourier transform: application to estimate pulmonary arterial hypertension by heart sound,,
-71,2024,SSL,SSL generic,Heart,NR,A Comparative Study of Pre-trained Audio and Speech Models for Heart Sound Detection,,
-72,2022,Traditional,MFCC / wavelet (multi-feature),Heart,NR,Heart sound classification using signal processing and machine learning algorithms,10.1016/j.mlwa.2021.100206,
-73,2023,Traditional,MFCC; Mel; Cepstral variants; Time-frequency,Cough/COVID,NR,Optimized DEC: an effective cough detection framework using optimal weighted features-aided deep ensemble classifier for COVID-19,10.1016/j.bspc.2023.105026,
-74,2016,Traditional,Time-frequency (generic),Heart,NR,Ensemble of feature-based and deep learning-based classifiers for detection of abnormal heart sounds,10.22489/CinC.2016.182-399,
-75,2017,Traditional,Time-frequency,Heart,NR,Recognizing abnormal heart sounds using deep learning,,
-76,2020,Traditional,Mel-spectrogram,Lung,NR,Deep neural network for respiratory sound classification in wearable devices enabled by patient specific model tuning,10.1109/TBCAS.2020.2981172,
-77,2020,Traditional,MFCC (Mel-spectrogram),Cough/COVID,NR,AI4COVID-19: AI enabled preliminary diagnosis for COVID-19 from cough samples via an app,10.1016/j.imu.2020.100378,
-78,2021,Traditional,"MFCC (+ log-energy, ZCR)",Cough/COVID,NR,COVID-19 cough classification using machine learning and global smartphone recordings,10.1016/j.compbiomed.2021.104572,
-79,2018,Traditional,MFCC; Mel; Wavelet; Cepstral variants,Heart,NR,Classification of heart sound signal using multiple features,10.3390/app8122344,
-80,2020,Traditional,Filterbank/envelope,Heart,NR,Towards domain invariant heart sound abnormality detection using learnable filterbanks,10.1109/JBHI.2020.2970252,
-81,2009,Traditional,Mel-spectrogram (log-mel),Cough/COVID,NR,Cough against COVID: evidence of COVID-19 signature in cough sounds,,
-82,2021,Traditional,Spectrogram,Cough/COVID,NR,End-to-end convolutional neural network enables COVID-19 detection from breath and cough audio,10.1136/bmjinnov-2021-000668,
-83,2016,Traditional,MFCC,Heart,NR,Classification of heart sound recordings using convolution neural network,10.22489/CinC.2016.329-134,
-84,2026,SSL,SSL generic,Lung,NR,Leveraging unlabeled data for lung sound classification through self-supervised contrastive learning,10.1016/j.bspc.2025.108477,
-85,2024,SSL,SSL generic,Lung,NR,Towards open respiratory acoustic foundation models: Pretraining and benchmarking,10.52202/079017-0849,
+﻿No.,Year,Representation family,Representation,Task,Reported accuracy,Title,DOI / link,Ref. in manuscript
+1,2022,Traditional,MFCC; Wavelet,Heart,NR,Heart sound classification using signal processing and machine learning algorithms,https://doi.org/10.1016/j.mlwa.2021.100206,6
+2,2023,Traditional,MFCC; Mel-spectrogram; Cepstral variants; Time-frequency (generic),Cough/COVID,NR,Optimized DEC: an effective cough detection framework using optimal weighted features-aided deep ensemble classifier for COVID-19,https://doi.org/10.1016/j.bspc.2023.105026,8
+3,2016,Traditional,Time-frequency (generic),Heart,NR,Ensemble of feature-based and deep learning-based classifiers for detection of abnormal heart sounds,https://doi.org/10.22489/CinC.2016.182-399,26
+4,2017,Traditional,Time-frequency (generic),Heart,NR,Recognizing abnormal heart sounds using deep learning,,27
+5,2020,Traditional,Mel-spectrogram,Lung,NR,Deep neural network for respiratory sound classification in wearable devices enabled by patient specific model tuning,https://doi.org/10.1109/TBCAS.2020.2981172,29
+6,2020,Traditional,MFCC,Cough/COVID,NR,AI4COVID-19: AI enabled preliminary diagnosis for COVID-19 from cough samples via an app,https://doi.org/10.1016/j.imu.2020.100378,31
+7,2021,Traditional,MFCC,Cough/COVID,NR,COVID-19 cough classification using machine learning and global smartphone recordings,https://doi.org/10.1016/j.compbiomed.2021.104572,32
+8,2018,Traditional,MFCC; Mel-spectrogram; Wavelet; Cepstral variants,Heart,NR,Classification of heart sound signal using multiple features,https://doi.org/10.3390/app8122344,34
+9,2020,Traditional,Filterbank/envelope,Heart,NR,Towards domain invariant heart sound abnormality detection using learnable filterbanks,https://doi.org/10.1109/JBHI.2020.2970252,35
+10,2020,Traditional,Mel-spectrogram,Cough/COVID,NR,Cough against COVID: evidence of COVID-19 signature in cough sounds,arXiv:2009.08790,39
+11,2021,Traditional,Time-frequency (generic),Cough/COVID,NR,End-to-end convolutional neural network enables COVID-19 detection from breath and cough audio,https://doi.org/10.1136/bmjinnov-2021-000668,40
+12,2016,Traditional,MFCC,Heart,NR,Classification of heart sound recordings using convolution neural network,https://doi.org/10.22489/CinC.2016.329-134,43
+13,2026,SSL+Traditional,Time-frequency (generic); wav2vec 2.0,Lung,99.46%,A Position-Aware Deep Learning Pipeline With Adaptive Respiratory-Cycle Segmentation for Respiratory Sound Anomaly Detection,https://doi.org/10.1109/ACCESS.2026.3732112,52
+14,2026,SSL+Traditional,Mel-spectrogram; Time-frequency (generic); wav2vec 2.0,Lung,NR,SWaRaA: A multi-modal deep learning framework for the diagnosis and classification of respiratory diseases using medical acoustic representations,https://doi.org/10.1016/j.dsp.2025.105861,53
+15,2026,SSL+Traditional,Mel-spectrogram; Time-frequency (generic); wav2vec 2.0; Other SSL,Lung,NR,DA-HFN: A domain-adversarial hierarchical time-frequency fusion network for robust respiratory sound recognition,https://doi.org/10.1016/j.eswa.2026.134671,54
+16,2025,SSL,Other SSL,Lung,NR,Enhancing Respiratory Sound Classification Based on Open-Set Semi-Supervised Learning,https://doi.org/10.32604/cmc.2025.066373,55
+17,2026,SSL+Traditional,MFCC; Mel-spectrogram; Wavelet; wav2vec 2.0,Heart,99%,Heart Sound Classification for Early Detection of Cardiovascular Diseases Using XGBoost and Engineered Acoustic Features,https://doi.org/10.3390/s26020630,56
+18,2026,SSL+Traditional,MFCC; Other SSL,Lung,NR,Exposing Patient-Level Data Leakage in Respiratory Sound Classification: A Leakage-Free Benchmark Leveraging Transformer-Based TabPFN-3 and Knowledge Distillation,https://doi.org/10.3390/diagnostics16223834,57
+19,2026,SSL,wav2vec 2.0; Other SSL,Heart,79.17%,Scaling to Multimodal and Multichannel Heart Sound Classification with Synthetic and Augmented Biosignals,https://doi.org/10.3390/s26227355,58
+20,2026,Codec+SSL,wav2vec 2.0; Neural codec; Other SSL,Lung,NR,A Curvature-Controlled Contextual-Perceptual Feature Fusion Framework for ILD Detection From Respiratory Sounds,https://doi.org/10.1109/LSP.2026.3722466,59
+21,2026,SSL,wav2vec 2.0; HuBERT; WavLM; Other SSL,Lung,NR,Improving respiratory disease detection through SSL-enhanced acoustic analysis and exercise-rest measurements,https://doi.org/10.3389/fmed.2026.1864436,60
+22,2025,SSL+Traditional,Raw waveform; Time-frequency (generic); wav2vec 2.0,Heart,NR,Machine learning based heart murmur detection and classification,https://doi.org/10.1088/2057-1976/ad9aab,61
+23,2026,SSL,Other SSL,Lung,NR,Language Models as Semantic Teachers: Post-Training Alignment for Medical Audio Understanding,https://doi.org/10.1109/TASLPRO.2026.3685879,62
+24,2024,SSL,Other SSL,Heart,NR,Exploring Pre-trained General-purpose Audio Representations for Heart Murmur Detection,https://doi.org/10.1109/embc53108.2024.10782479,63
+25,2025,SSL,Other SSL,Lung,NR,Early Detection of Pediatric Pneumonia Using Google’s HeAR Model: A Respiratory Sound Embedding Approach,https://doi.org/10.1109/aiiot65859.2025.11105317,64
+26,2022,SSL+Traditional,Mel-spectrogram; Time-frequency (generic); wav2vec 2.0; Other SSL,Lung,NR,Classify Respiratory Abnormality in Lung Sounds Using STFT and a Fine-Tuned ResNet18 Network,https://doi.org/10.1109/biocas54905.2022.9948614,65
+27,2025,SSL,Other SSL,Lung,91%,Pediatric Asthma Detection with Google’s HeAR Model: An AI-Driven Respiratory Sound Classifier,https://doi.org/10.1109/aiiot65859.2025.11105281,66
+28,2026,SSL+Traditional,Time-frequency (generic); Other SSL,Lung,74.8%,Benchmarking SSL encoders and spectrogram masking for lung sound abnormality detection,https://doi.org/10.1183/13993003.congress-2026.oa2395,67
+29,2026,SSL,wav2vec 2.0,Lung,NR,Patient-Independent Evaluation Reveals Direction- and Architecture-Dependent Cross-Dataset Transfer in Respiratory Sound Classification,https://doi.org/10.3390/app162311776,68
+30,2026,SSL+Traditional,Time-frequency (generic); HuBERT; Other SSL,Lung,NR,Detection of pharyngeal food residue aspiration from respiratory sounds recorded by a wireless electronic stethoscope,https://doi.org/10.1117/12.3115345,69
+31,2025,SSL+Traditional,Raw waveform; Time-frequency (generic); wav2vec 2.0,Cough/COVID,77%,Performance Analysis of Spectrogram-Based Versus Raw Waveform-Based Deep Learning Models for Smoker Detection from Cough Audio,https://doi.org/10.14569/ijacsa.2025.0160948,70
+32,2026,SSL,wav2vec 2.0,Cough/COVID,NR,Solicited versus spontaneous cough for TB screening: performance and cross-type generalisation,https://doi.org/10.1183/23120541.cc-2026.tp112,71
+33,2026,SSL+Traditional,MFCC; WavLM; Other SSL,Lung,84.0%,MambaResp-KAN: A State Space Model withKolmogorov–Arnold Networks and DiffusionBased Augmentation for Explainable RespiratoryDisease Classification,https://doi.org/10.5815/ijigsp.2026.03.10,72
+34,2022,Traditional,Wavelet; Time-frequency (generic),Lung,NR,"A comparative study of the spectrogram, scalogram, melspectrogram and gammatonegram time-frequency representations for the classification of lung sounds using the ICBHI database based on CNNs",https://doi.org/10.1515/bmt-2022-0180,73
+35,2024,Traditional,MFCC; Cepstral variants,Lung,99.8%,Comparative study of respiratory sounds classification methods based on cepstral analysis and artificial neural networks,https://doi.org/10.1016/j.compbiomed.2024.108190,74
+36,2025,SSL+Traditional,Mel-spectrogram; CQT; Time-frequency (generic); Other SSL,Heart,NR,"A comparative analysis of Constant-Q Transform, gammatonegram, and Mel-spectrogram techniques for AI-aided cardiac diagnostics",https://doi.org/10.1016/j.medengphy.2025.104302,75
+37,2025,Traditional,Time-frequency (generic),Lung,51.50%,A Novel Graph Representation of Spectrograms: A Comparative Study of GNN-based Respiratory Sound Classification Methods,https://doi.org/10.1109/ijcnn64981.2025.11227188,76
+38,2025,SSL+Traditional,MFCC; Mel-spectrogram; Cepstral variants; Time-frequency (generic); Other SSL,Lung,93.43%,Comparative Analysis of Time-Frequency Representations for Pediatric Respiratory Sound Classification Using Deep Learning,https://doi.org/10.1109/icbme68496.2025.11392275,77
+39,2023,SSL+Traditional,Cepstral variants; Time-frequency (generic); Other SSL,Lung,98.02%,Gammatone Visualization based Cough Sound Classification: Performance Comparison with Delta and Delta-Delta Features,https://doi.org/10.1109/icstsn57873.2023.10151529,78
+40,2026,SSL+Traditional,MFCC; Other SSL,Lung,39.66%,Bridging Spectral Specificity and Semantic Generalization for Respiratory Sound Classification: A Comparative Study of MFCCs and Augmented YAMNet Embeddings,https://doi.org/10.1109/qpain69676.2026.11546080,79
+41,2026,Traditional,Time-frequency (generic),Lung,96.46%,Time-Frequency Technique Comparison on Lung Sound-Based Pneumonia Classification Using Convolutional Neural Network,https://doi.org/10.1109/icitacee71297.2026.11792457,80
+42,2019,Traditional,MFCC; Mel-spectrogram; Cepstral variants; Filterbank/envelope; Time-frequency (generic),Cough/COVID,NR,A Comparative Study of Features for Acoustic Cough Detection Using Deep Architectures,https://doi.org/10.1109/embc.2019.8856412,81
+43,2023,Traditional,MFCC; Mel-spectrogram; Cepstral variants,Lung,NR,COVID-19 Detection System: A Comparative Analysis of System Performance Based on Acoustic Features of Cough Audio Signals,https://doi.org/10.1109/trustcom60117.2023.00377,82
+44,2023,Traditional,Wavelet; Time-frequency (generic),Heart,NR,Time-Frequency distributions of heart sound signals: A Comparative study using convolutional neural networks,https://doi.org/10.2139/ssrn.4360064,83
+45,2026,Traditional,MFCC; Mel-spectrogram; Cepstral variants; Time-frequency (generic),Lung,83%,Comparative Evaluation of MFCC and Mel-spectrogram Features for CNN-Based Respiratory Abnormality Detection,https://doi.org/10.30871/jaic.v10i2.12355,84
+46,2022,Traditional,Time-frequency (generic),Lung,NR,Spectrogram Window Comparison: Cough Sound Recognition using Convolutional Neural Network,https://doi.org/10.22146/ijccs.75697,85
+47,2026,Traditional,Time-frequency (generic),Heart,NR,Comparative Study of Phonocardiogram Classification Using Time–Frequency Transforms and Convolutional Neural Networks,https://doi.org/10.1007/978-3-032-37444-8_45,86
+48,2022,Traditional,Time-frequency (generic),Heart,NR,Learning Optimal Time-Frequency Representations for Heart Sound: A Comparative Study,https://doi.org/10.1007/978-981-19-4703-2_8,87
+49,2021,Traditional,Wavelet; Time-frequency (generic),Heart,NR,Comparison between analysing wavelets in continuous wavelet transform based on the fast Fourier transform: application to estimate pulmonary arterial hypertension by heart sound,https://doi.org/10.1504/ijbet.2021.116099,88
+50,2024,SSL,Other SSL,Heart,NR,A Comparative Study of Pre-trained Audio and Speech Models for Heart Sound Detection,https://doi.org/10.1007/978-981-97-0601-3_25,89
+51,2026,SSL,Other SSL,Lung,NR,Leveraging unlabeled data for lung sound classification through self-supervised contrastive learning,https://doi.org/10.1016/j.bspc.2025.108477,94
+52,2024,SSL,Other SSL,Lung,NR,Towards open respiratory acoustic foundation models: Pretraining and benchmarking,https://doi.org/10.52202/079017-0849,100
+53,2024,SSL,Other SSL,Heart,NR,Which Augmentation Should I Use? An Empirical Investigation of Augmentations for Self-Supervised Phonocardiogram Representation Learning,https://doi.org/10.1109/ACCESS.2024.3519297,101
+54,2025,SSL,Other SSL,Cough/COVID,NR,Coughprint: Distilled Cough Representations From Speech Foundation Model Embeddings,https://doi.org/10.1109/TIM.2025.3568985,102
+55,2026,SSL+Traditional,MFCC; Mel-spectrogram; Wavelet; Time-frequency (generic); Other SSL,Heart,99.38%,WiMT-Net++: Cross-Dataset Wavelet-Infused Multi-Scale Transformer with Self-Supervised Feature Alignment for Robust Heart Sound Classification,https://doi.org/10.1109/CMSS69636.2026.11689171,103
+56,2022,SSL+Traditional,Mel-spectrogram; Time-frequency (generic); wav2vec 2.0; Other SSL,Lung,NR,COVID-19 Detection Exploiting Self-Supervised Learning Representations of Respiratory Sounds,https://doi.org/10.1109/bhi56158.2022.9926967,104
+57,2024,SSL,wav2vec 2.0; Other SSL,Heart,81%,Exploring Wav2vec 2.0 Model for Heart Sound Analysis,https://doi.org/10.1109/embc53108.2024.10782058,105
+58,2024,SSL,Other SSL,Cough/COVID,NR,Zero-Shot Multi-Task Cough Sound Analysis with Speech Foundation Model Embeddings,https://doi.org/10.1109/memea60663.2024.10596816,106
+59,2024,SSL,Other SSL,Lung,NR,Modeling Quasi-Periodic Dependency via Self-Supervised Pre-Training for Respiratory Sound Classification,https://doi.org/10.1109/icassp48485.2024.10447972,107
+60,2023,SSL,wav2vec 2.0; Other SSL,Heart,NR,Exploring Wav2vec 2.0 Model for Heart Murmur Detection,https://doi.org/10.23919/eusipco58844.2023.10289947,108
+61,2025,SSL,wav2vec 2.0; Other SSL,Heart,NR,Fine-Tuning of Wav2Vec 2.0 for Multimodal Classification of Abnormal Heart Sounds,https://doi.org/10.1109/embc58623.2025.11251626,109
+62,2026,SSL,Other SSL,Heart,NR,Towards Robust Cardiac Diagnosis: Cross-Modal Self-Supervised Learning with Latent Masking for ECG and PCG,https://doi.org/10.1109/ispp69262.2026.11543110,110
+63,2022,SSL+Traditional,MFCC; Mel-spectrogram; Cepstral variants; Time-frequency (generic); wav2vec 2.0; Other SSL,Cough/COVID,NR,Supervised and Self-Supervised Pretraining Based Covid-19 Detection Using Acoustic Breathing/Cough/Speech Signals,https://doi.org/10.1109/ICASSP43922.2022.9746205,111
+64,2022,SSL,Other SSL,Heart,NR,Listen2YourHeart: A Self-Supervised Approach for Detecting Murmur in Heart-Beat Sounds,https://doi.org/10.22489/cinc.2022.298,112
+65,2023,SSL+Traditional,MFCC; Mel-spectrogram; Cepstral variants; Time-frequency (generic); wav2vec 2.0; HuBERT; Other SSL,Lung,91%,Self-Supervised Audio Encoder with Contrastive Pretraining for Respiratory Anomaly Detection,https://doi.org/10.1109/icasspw59220.2023.10193030,113
+66,2026,Codec+SSL,wav2vec 2.0; HuBERT; Neural codec; Other SSL,Heart,80.88%,LF-NET: A Low-Frequency Self-Supervised Model for Coronary Artery Disease Detection From Phonocardiogram Signals.,https://doi.org/10.1109/jbhi.2026.3747289,114
+67,2025,SSL,wav2vec 2.0; Other SSL,Lung,98%,Respiratory Inhaler Sound Event Classification Using Self-Supervised Learning.,https://doi.org/10.1109/embc58623.2025.11252671,115
+68,2025,SSL,Other SSL,Lung,NR,CoughViT: A Self-Supervised Vision Transformer for Cough Audio Representation Learning,https://doi.org/10.1145/3715071.3750404,116
+69,2026,SSL,wav2vec 2.0,Heart,NR,From Waves to Vision: Transforming Heart Sound Classification with Wav2Vec 2.0 and Vision Transformers,https://doi.org/10.1007/978-981-95-0433-6_24,117
+70,2026,SSL+Traditional,Mel-spectrogram; Time-frequency (generic); Other SSL,Heart,94%,A self-Supervised ConvNeXt (SCONE) framework for robust and interpretable heart sound classification,https://doi.org/10.1016/j.ibmed.2026.100377,118
+71,2021,SSL,Other SSL,Lung,NR,Exploring Self-Supervised Representation Ensembles for COVID-19 Cough Classification,https://doi.org/10.1145/3447548.3467263,119
+72,2026,SSL,wav2vec 2.0; HuBERT; WavLM; Other SSL,Lung,NR,Self-Supervised Audio Representation Learning for Pediatric Asthma Detection in Emergency Care Using Digital Stethoscope Recordings,arXiv:2607.25286,120
+73,2026,SSL+Traditional,Mel-spectrogram; Time-frequency (generic); Other SSL,Heart,NR,Domain-Specific Self-Supervised Pretraining and Deep Quality-Aware Fusion for Cardiac Function Screening from Phonocardiograms,https://doi.org/10.21203/rs.3.rs-11812521/v1,121
+74,2026,SSL,Other SSL,Heart,88.7%,Leakage-Aware Self-Supervised Cross-Modal Representation Learning for Subject-Independent PCG-Based Physiological Stress Inference Under Strict LOSO Evaluation,https://doi.org/10.57647/ijm2c.2027.1703.17,122
+75,2025,SSL+Traditional,Time-frequency (generic); Other SSL,Heart,NR,SS-DPPN: A self-supervised dual-path foundation model for the generalizable cardiac audio representation,arXiv:2510.10719,123
+76,2025,SSL,wav2vec 2.0; HuBERT; WavLM; Other SSL,Heart,NR,Foundation Model Hidden Representations for Heart Rate Estimation from Auscultation,https://doi.org/10.21437/interspeech.2025-1376,124
+77,2025,SSL,Other SSL,Lung,NR,Deep Learning for Tuberculosis Screening in a High-burden Setting using Cough Analysis and Speech Foundation Models,arXiv:2509.09746,125
+78,2022,SSL+Traditional,Mel-spectrogram; Time-frequency (generic); Other SSL,Lung,NR,Analysis of Cough Sound Classification Model based on Contrastive Learning,https://doi.org/10.5626/ktcp.2022.28.10.505,126
+79,2026,SSL,Other SSL,Lung,NR,CoughPhase-CLR: Designing an acoustics-informed foundation model for coughing sound classification,arXiv:2606.21411,127
+80,2026,SSL+Traditional,MFCC; Mel-spectrogram; Cepstral variants; Other SSL,Lung,88%,Multi-Class Lung Disease Classification Using Google's HeAR Foundation Model and MFCC Features: A Comparative Study of Performance and Data Efficiency,https://doi.org/10.30574/wjarr.2026.30.2.1459,128
+81,2024,Codec+Traditional,Raw waveform; Neural codec,Heart,NR,Time-Domain Heart Sound Classification Using Neural Audio Codecs,https://doi.org/10.1109/icaicta63815.2024.10763239,138

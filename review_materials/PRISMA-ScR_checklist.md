@@ -11,15 +11,15 @@ This scoping review follows the PRISMA extension for Scoping Reviews (PRISMA-ScR
 | Rationale | The need to map audio representation methods and the confounds in existing comparisons |
 | Objectives | To map deep-learning studies that propose or compare audio representations for biomedical audio (heart, respiratory, cough) and to benchmark eight representations under a common protocol |
 | Protocol | Not prospectively registered |
-| Eligibility criteria | Included: deep-learning studies of biomedical audio classification that propose or compare a representation method. Excluded: reviews without quantitative results, non-deep-learning studies, animal/non-physiological audio, hardware-only systems, non-disease tasks, speech-only signals, non-peer-reviewed theses, and studies unrelated to representation |
+| Eligibility criteria | Included: human biomedical audio (heart, respiratory, or cough sounds); a deep-learning classification study; proposes or compares an audio representation method. Excluded: reviews without quantitative results; not deep learning; animal-only/non-physiological audio; speech- or voice-only audio; non-disease tasks; hardware-only systems; non-peer-reviewed theses; out-of-scope audio (e.g., general audio pre-training); not addressing audio representation |
 | Information sources | Web of Science, IEEE Xplore, PubMed, OpenAlex, arXiv, CNKI (searched 11 December 2026); backward and forward citation chasing from the 73 studies cited in an earlier narrative version of the review |
 | Search | Full Boolean search strings in `search_log.md` (reproduced below) |
-| Selection of sources | Title/abstract screening, full-text eligibility assessment, and data charting by a single reviewer (M.L.); see manuscript Section 2 and Section 4.5 (Limitations) |
+| Selection of sources | Keyword-assisted title/abstract screening, full-text eligibility assessment, and data charting by a single reviewer (M.L.); see manuscript Section 2 and Section 4.5 (Limitations) |
 | Data charting | Standardized evidence table (`S4_evidence_table.csv`; Supplementary Table S4) |
-| Data items | Representation family, specific representation, task, reported performance |
+| Data items | Representation family, specific representation, task, reported performance, reference number |
 | Critical appraisal | Not performed (scoping review) |
 | Synthesis | Narrative synthesis by family; counts by family, representation, and task (Table 4) |
-| Flow of sources | Figure 1 (PRISMA-ScR flow diagram: 4305 identified, 1411 duplicates removed, 2894 screened, 2798 excluded, 96 database reports plus 19 citation-chasing records assessed for eligibility, 30 excluded, 85 included [72 database + 13 citation chasing]) |
+| Flow of sources | Figure 1 (PRISMA-ScR flow diagram: 4305 identified, 1411 duplicates removed, 2894 screened, 2798 excluded, 96 database reports plus 19 citation-chasing records assessed for eligibility, 34 excluded, 81 included [68 database + 13 citation chasing]) |
 | Characteristics of sources | Table 4 and Table S4 |
 | Results of individual sources | Table S4 |
 | Synthesis of results | Section 3 |
@@ -40,7 +40,7 @@ This scoping review follows the PRISMA extension for Scoping Reviews (PRISMA-ScR
 | arXiv | Preprints; no lower date limit | 11 December 2026 | 240 |
 | **Total** | | | **4305** |
 
-Duplicates removed: 1411. Unique records screened: 2894. Full-text eligibility: 96 database reports + 19 citation-chasing records = 115; excluded 30; included 85 (72 database + 13 citation chasing).
+Duplicates removed: 1411. Unique records screened: 2894. Full-text eligibility: 96 database reports + 19 citation-chasing records = 115; excluded 34; included 81 (68 database + 13 citation chasing).
 
 ### Search strings
 

@@ -2,19 +2,20 @@
 
 Search date: 11 December 2026. All counts are the numbers of records exported by each database.
 
-| Database | Scope | Records | Export file |
+| Database | Scope | Records | Export file (in `raw_exports/`) |
 |---|---|---|---|
-| Web of Science | English; 2015–2026 | 645 | `wos.ris` |
-| IEEE Xplore | English; 2015–2026 | 856 | `IEEE Xplore*.ris` |
-| CNKI | Chinese-language; 2015–2026 | 509 | `CNKI-*.enw` |
-| PubMed | English; no lower date limit | 398 | `pubmed_focused.csv` |
-| OpenAlex | English; title/abstract; no lower date limit | 1657 | `openalex_focused.csv` |
-| arXiv | Preprints; no lower date limit | 240 | `arxiv_focused.csv` |
+| Web of Science | English; 2015–2026 | 645 | `Web_of_Science_645.ris` |
+| IEEE Xplore | English; 2015–2026 | 856 | `IEEE_Xplore_856_part1..9.ris` |
+| CNKI | Chinese-language; 2015–2026 | 509 | `CNKI_509_part1.enw`, `CNKI_509_part2.enw` |
+| PubMed | English; no lower date limit | 398 | `PubMed_398.csv` |
+| OpenAlex | English; title/abstract; no lower date limit | 1657 | `OpenAlex_1657.csv` |
+| arXiv | Preprints; no lower date limit | 240 | `arXiv_240.csv` |
 | **Total identified** | | **4305** | |
 | Duplicates removed | | 1411 | |
-| Unique records screened | | 2894 | |
+| Unique records screened | | 2894 | `records_identified_all_sources.csv` |
 
-Record-level data (all six databases, before deduplication) are provided in `records_identified_all_sources.csv`.
-The title/abstract screening sheet is `screening_triage_sheet.xlsx`.
-The data-charting table of the 85 included studies is `S4_evidence_table.csv`.
+Screening and eligibility decisions:
+- Title/abstract: `screening_triage_sheet.xlsx` (tiers) and `screening_decisions.csv` (96 included, 2798 excluded).
+- Full text: `fulltext_decisions.csv` (115 assessed = 96 database + 19 citation chasing; 81 included, 34 excluded with reasons).
+- Data charting of the 81 included studies: `S4_evidence_table.csv`.
 Full Boolean search strings are reproduced in `PRISMA-ScR_checklist.md`.

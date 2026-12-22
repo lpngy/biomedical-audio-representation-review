@@ -1,0 +1,1913 @@
+TY  - CONF
+TI  - A Modern Approach to AI Assistant for Heart Disease Detection by Heart Sound through created e-Stethoscope
+T2  - 2022 25th International Conference on Computer and Information Technology (ICCIT)
+SP  - 669
+EP  - 674
+AU  - S. Jahin
+AU  - M. Moniruzzaman
+AU  - F. M. Alvee
+AU  - I. Ul Haque
+AU  - K. A. Kalpoma
+PY  - 2022
+KW  - Heart
+KW  - Support vector machines
+KW  - Costs
+KW  - Telemedicine
+KW  - Stethoscope
+KW  - Recording
+KW  - Visual databases
+KW  - Introduction
+KW  - Related Works
+KW  - Our Proposed System
+KW  - Experimental Results
+KW  - Conclusion
+DO  - 10.1109/ICCIT57492.2022.10055366
+JO  - 2022 25th International Conference on Computer and Information Technology (ICCIT)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2022 25th International Conference on Computer and Information Technology (ICCIT)
+Y1  - 17-19 Dec. 2022
+AB  - In this work, first, we created an electronic stethoscope (e-Stethoscope) of very low cost that converts the acoustic sound waves obtained through the chest piece into electrical signals and can amplify heart murmurs and noises created by the heart valves. This paper presents an effective way of predicting heart diseases based on heart sounds produced by this e-stethoscope. Our prediction system collects heart sounds from patients using this e-stethoscope and then analyzes them to predict the disease by running various Machine-learning and Deep-learning models like KNN, SVM, Decision Tree, Random Forest, MLP Classifier, ANN, 1D CNN, 2D CNN, etc. We analyzed the results through the 3 datasets, Physionet, Pascal, and Our Collected Heart Dataset. MLP classifier and ANN both performed well on our dataset. A modern heart sound database platform is developed to impact the telemedicine sector worldwide. This telemedicine service may help to cut costs and travel time massively.
+ER  - 
+
+TY  - JOUR
+TI  - Enhancing Lung Acoustic Signals Classification With Eigenvectors-Based and Traditional Augmentation Methods
+T2  - IEEE Access
+SP  - 87691
+EP  - 87700
+AU  - N. Babu
+AU  - D. Pruthviraja
+AU  - J. Mathew
+PY  - 2024
+KW  - Pulmonary diseases
+KW  - Feature extraction
+KW  - Lung
+KW  - Spectrogram
+KW  - Hidden Markov models
+KW  - Time-frequency analysis
+KW  - Mel frequency cepstral coefficient
+KW  - Eigenvalues and eigenfunctions
+KW  - Classification algorithms
+KW  - Pulmonary diseases
+KW  - Respiratory system
+KW  - Lung sound signals
+KW  - classification
+KW  - eigenvectors
+KW  - classifier models
+KW  - respiratory disease
+KW  - feature extraction
+DO  - 10.1109/ACCESS.2024.3417183
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 12
+VL  - 12
+JA  - IEEE Access
+Y1  - 2024
+AB  - Identifying lung sound signal patterns is essential for detecting and monitoring respiratory diseases. Existing approaches for analyzing respiratory sounds need domain specialists. Therefore, an accurate and automated lung sound classification tool is required. In this paper, we have developed an automatic diagnostic system to classify these signals. It can support healthcare systems in low-resource environments with limited resources and a shortage of qualified medical professionals. This paper presents an eigenvectors-based data augmentation method to enhance the detection rate of automatic diagnostic systems. This proposed method provides noise-free data samples with the principal components that capture the most significant variations in the data. In the classification process, various machine learning-based classifiers are employed along with spectrogram-based features.
+ER  - 
+
+TY  - JOUR
+TI  - Increasing the Energy Efficiency of Wearables Using Low-Precision Posit Arithmetic With PHEE
+T2  - IEEE Transactions on Circuits and Systems for Artificial Intelligence
+SP  - 142
+EP  - 151
+AU  - D. Mallasén
+AU  - P. D. Schiavone
+AU  - A. A. Del Barrio
+AU  - M. Prieto-Matias
+AU  - D. Atienza
+PY  - 2026
+KW  - Dynamic range
+KW  - Wearable devices
+KW  - Hardware
+KW  - Energy efficiency
+KW  - Edge AI
+KW  - Biomedical monitoring
+KW  - Energy efficiency
+KW  - Floating-point arithmetic
+KW  - Reduced instruction set computing
+KW  - Medical devices
+KW  - Energy efficiency
+KW  - cough detection
+KW  - R peak detection
+KW  - wearable
+KW  - arithmetic
+KW  - posit
+KW  - IEEE 754
+KW  - floating point
+KW  - RISC-V
+DO  - 10.1109/TCASAI.2026.3652126
+JO  - IEEE Transactions on Circuits and Systems for Artificial Intelligence
+IS  - 2
+SN  - 2996-6647
+VO  - 3
+VL  - 3
+JA  - IEEE Transactions on Circuits and Systems for Artificial Intelligence
+Y1  - April 2026
+AB  - Wearable edge AI biomedical devices are increasingly being used for continuous patient health monitoring, enabling real-time insights and extended data collection without the need for prolonged hospital stays. These devices must be energy efficient to minimize battery size, improve comfort, and reduce recharging intervals. This paper investigates the use of specialized low-precision arithmetic formats to enhance the energy efficiency of edge AI biomedical wearables. Specifically, we explore posit arithmetic, a floating-point-like representation, in two biomedical applications that leverage supervised and unsupervised learning algorithms: cough detection for chronic cough monitoring and R peak detection in ECG analysis. Our results reveal that 16-bit posits can replace 32-bit IEEE 754 floating point numbers with minimal accuracy loss in cough detection. For R peak detection, posit arithmetic achieves satisfactory accuracy with as few as 10 or 8 bits, compared to the 16-bit requirement for floating-point formats. To validate these findings beyond algorithm-level simulations, we introduce PHEE, a modular and extensible architecture that integrates the Coprosit posit coprocessor within a RISC-V-based system. Using the X-HEEP framework, PHEE serves as a proof-of-concept platform to quantify the practical energy benefits of low-precision posits in edge AI systems. Post-synthesis results targeting 16 nm TSMC technology show that the posit hardware targeting these ML-based biomedical applications can be 38% smaller and consume up to 42.3% less power at the functional unit level, with no performance compromise. These findings establish the potential of low-precision posit arithmetic to significantly improve the energy efficiency of edge AI biomedical devices.
+ER  - 
+
+TY  - CONF
+TI  - A Hybrid Ensemble Framework for Multi-Modal Pneumonia Diagnosis Using Chest X-Rays and Lung Sounds
+T2  - 2026 Fourth International Conference on Secure Cyber Computing and Communications (ICSCCC)
+SP  - 255
+EP  - 260
+AU  - G. M
+AU  - G. R
+AU  - A. S
+AU  - A. Sasikumar
+PY  - 2026
+KW  - Modeling
+KW  - Lungs
+KW  - Pneumonia
+KW  - Convolutional neural networks
+KW  - Printing
+KW  - X-rays
+KW  - Accuracy
+KW  - Pulmonary diseases
+KW  - COVID-19
+KW  - Deep learning
+KW  - Pneumonia
+KW  - multi-modal
+KW  - chest X-rays
+KW  - lung sounds
+KW  - ensemble learning
+KW  - meta-learner
+KW  - SVM
+DO  - 10.1109/ICSCCC69031.2026.11600198
+JO  - 2026 Fourth International Conference on Secure Cyber Computing and Communications (ICSCCC)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 Fourth International Conference on Secure Cyber Computing and Communications (ICSCCC)
+Y1  - 29-31 May 2026
+AB  - The rapid escalation of COVID-19 worldwide has become an important driver in finding effective and automated diagnostic systems. Most traditional testing methods, such as RT-PCR, suffer from disadvantages like high costs and long processing times; hence, alternative approaches using artificial intelligence are necessary. This paper proposes an ensemble learning-based multimodal framework that classifies Pneumonia and normal respiratory conditions by fusing lung sound with chest X-ray modalities. Lung sounds are transformed into scalograms using both Empirical Mode Decomposition (EMD) and Continuous Wavelet Transform (CWT) to get informative spectrograms, which then pass through a custom Convolutional Neural Network (CNN). Similarly, chest X-ray images will be processed using the same custom CNN architecture to extract spatial features. The predictions from the CNN models are then passed through a Support Vector Machine (SVM)-based meta-learner. The predictions from the meta-learner are then taken as the final output. Ensemble learning strategies, including weighted averaging, fuse the features from both modalities and enhance diagnostic accuracy and robustness. Experimental results showed that the proposed multimodal ensemble model achieved better performance than single-modality methods and provided a non-invasive, cost-effective, and computationally efficient approach for automated respiratory disease screening.
+ER  - 
+
+TY  - JOUR
+TI  - Enabling Passive User Authentication via Heart Sounds on In-Ear Microphones
+T2  - IEEE Transactions on Dependable and Secure Computing
+SP  - 1195
+EP  - 1209
+AU  - Y. Cao
+AU  - C. Cai
+AU  - F. Li
+AU  - Z. Chen
+AU  - J. Luo
+PY  - 2025
+KW  - Heart
+KW  - Authentication
+KW  - Ear
+KW  - Biometrics (access control)
+KW  - Phonocardiography
+KW  - Headphones
+KW  - Bones
+KW  - Passive authentication
+KW  - in-ear microphones
+KW  - ANC earphones
+KW  - neural network
+DO  - 10.1109/TDSC.2024.3429574
+JO  - IEEE Transactions on Dependable and Secure Computing
+IS  - 2
+SN  - 1941-0018
+VO  - 22
+VL  - 22
+JA  - IEEE Transactions on Dependable and Secure Computing
+Y1  - March-April 2025
+AB  - Biometrics has been increasingly integrated into wearables for enhanced data security in recent years. Meanwhile, wearable popularity offers a unique chance to capture novel biometrics via embedded sensors. In this article, we study new intracorporal biometrics combining the uniqueness of heart motion, bone conduction, and body asymmetry. Specifically, we introduce HeartPrint, a passive yet secure user authentication system exploiting the bone-conducted heart sounds captured by (widely available) dual in-ear microphones (IEMs). To eliminate interference, we devise a novel method combining modified non-negative matrix factorization and adaptive filtering. This extracts clean heart sounds while addressing interference of body sounds and audio produced by the earphones. We further explore the uniqueness of IEM-recorded heart sounds in three aspects to extract a novel biometric representation, based on which HeartPrint leverages a convolutional neural model equipped with a continual learning method to achieve accurate authentication under drifting body conditions. Furthermore, user-friendly registration and energy-effective authentication are facilitated by a data augmentation method using transformer-based GAN and an authentication interval control method. Extensive experiments with 45 participants confirm that HeartPrint can achieve 1.6% FAR and 1.8% FRR, while effectively coping with major attacks, complicated interference, and hardware diversity, while exhibiting robustness in real-world environments.
+ER  - 
+
+TY  - CONF
+TI  - Phonocardiography Signal Classification by Applying Feature Space Transformations
+T2  - 2018 9th International Symposium on Telecommunications (IST)
+SP  - 118
+EP  - 122
+AU  - M. Imani
+AU  - H. Ghassemian
+PY  - 2018
+KW  - Feature extraction
+KW  - Phonocardiography
+KW  - Redundancy
+KW  - Heart
+KW  - Training
+KW  - Mel frequency cepstral coefficient
+KW  - Filter banks
+KW  - PCG Classification
+KW  - Clustering
+KW  - Attraction Points
+KW  - Discriminant Analysis
+DO  - 10.1109/ISTEL.2018.8660982
+JO  - 2018 9th International Symposium on Telecommunications (IST)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2018 9th International Symposium on Telecommunications (IST)
+Y1  - 17-19 Dec. 2018
+AB  - Four feature extraction methods recently proposed for feature reduction and classification of high dimensional data (especially hyperspectral images), are assessed for applying to cardiac phonocardiography (PCG) signal for the first time in this paper. Clustering based feature extraction (CBFE), feature extraction using attraction points (FEUAP), feature space discriminant analysis (FSDA) and double discriminant embedding (DDE) methods are used for feature extraction from the PCG signal before applying the nearest neighbor classifier. The experiments demonstrate the good efficiency of these methods with respect to some other feature extraction ones used for PCG classification.
+ER  - 
+
+TY  - CONF
+TI  - Convolutional Dense Neural Network Based Spirometry Variable FVC Prediction Using Sustained Phonations
+T2  - 2021 IEEE 31st International Workshop on Machine Learning for Signal Processing (MLSP)
+SP  - 1
+EP  - 6
+AU  - S. Yadav
+AU  - D. Gope
+AU  - U. M. Krishnaswamy
+AU  - P. K. Ghosh
+PY  - 2021
+KW  - Training
+KW  - Convolution
+KW  - Pulmonary diseases
+KW  - Volume measurement
+KW  - Neural networks
+KW  - Lung
+KW  - Standardization
+KW  - Asthma
+KW  - sustained phonations
+KW  - CDNN
+KW  - Spirometry
+DO  - 10.1109/MLSP52302.2021.9596159
+JO  - 2021 IEEE 31st International Workshop on Machine Learning for Signal Processing (MLSP)
+IS  - 
+SN  - 1551-2541
+VO  - 
+VL  - 
+JA  - 2021 IEEE 31st International Workshop on Machine Learning for Signal Processing (MLSP)
+Y1  - 25-28 Oct. 2021
+AB  - Spirometry is a lung function test used to diagnose and monitor lung diseases like asthma, pneumonia, chronic obstructive pulmonary disease, etc. Spirometry measures forced vital capacity (FVC), forced expiratory volume in 1 sec (FEV1), and their ratio to determine lung health. Spirometry is very time-consuming, strenuous, and requires proper training. Alternate methods based on voice for diagnosis and monitoring of lung health are promising because they are faster, easy to do, and require minimal training. Non-speech sounds, namely, cough and wheeze, have been used to predict spirometry variables, but the role of speech sounds that occur in natural speaking for a similar task has not been explored. In this work, the spirometry variable, FVC has been predicted from sustained phonations of vowel sounds using a convolutional dense neural network (CDNN). Mel-spectrogram has been used as a feature. An experiment conducted using 160 subjects indicates, /i/ is the best sound and /u:/ is worst for the prediction task with an average Mean Absolute Error of 0.67l(±. 07l) and 0.70l(± 0.13l) among all sustained phonations of vowels sounds considered in this work.
+ER  - 
+
+TY  - CONF
+TI  - Gammatonegram based Pulmonary Pathologies Classification using Convolutional Neural Networks
+T2  - 2022 19th International Multi-Conference on Systems, Signals & Devices (SSD)
+SP  - 1112
+EP  - 1118
+AU  - Z. Neili
+AU  - K. Sundaraj
+PY  - 2022
+KW  - Deep learning
+KW  - Training
+KW  - Performance evaluation
+KW  - Pathology
+KW  - Time-frequency analysis
+KW  - Pulmonary diseases
+KW  - Neural networks
+KW  - pulmonary diseases detection
+KW  - ResNet-50/101/152
+KW  - deep neural learning
+KW  - gammatonegrams
+DO  - 10.1109/SSD54932.2022.9955783
+JO  - 2022 19th International Multi-Conference on Systems, Signals & Devices (SSD)
+IS  - 
+SN  - 2474-0446
+VO  - 
+VL  - 
+JA  - 2022 19th International Multi-Conference on Systems, Signals & Devices (SSD)
+Y1  - 6-10 May 2022
+AB  - Many classification algorithms have been implemented to differentiate between different pulmonary diseases. Recently, machine learning techniques have used for lung sound classification, and have particularly focused on deep neural networks, which appear advantageous with large training datasets. In this paper, intending to provide a fully automatic classification system, we propose an alternative representation of input data called Gammatonegrams. Our approach was implemented on two different deep neural network architectures - VGG16 and ResNets for pulmonary pathologies classification. The ICBHI database was chosen as input for pulmonary conditions classification into- healthy, chronic and non-chronic. The results show that the two architectures gave an accuracy of 67.97% and 60.80% for VGG16 and ResNet-50 respectively. Our results provide initial evidence that in the gammatonegram based classification of pulmonary conditions, the deep neural networks, can achieve significant accuracy.
+ER  - 
+
+TY  - CONF
+TI  - Review of Acoustic Features and Computational Models in Lung Disease Diagnosis
+T2  - 2024 4th International Conference on Sustainable Expert Systems (ICSES)
+SP  - 1145
+EP  - 1150
+AU  - A. Pandey
+AU  - M. S. Shaikh
+AU  - P. Patel
+PY  - 2024
+KW  - Machine learning algorithms
+KW  - Reviews
+KW  - Lungs
+KW  - Pulmonary diseases
+KW  - Medical services
+KW  - Signal processing
+KW  - Acoustics
+KW  - Object recognition
+KW  - Prognostics and health management
+KW  - Expert systems
+KW  - Lung Illness
+KW  - Spectrogram
+KW  - Machine Learning
+KW  - Deep Learning
+KW  - Fine-tune
+KW  - Transfer Learning
+DO  - 10.1109/ICSES63445.2024.10763243
+JO  - 2024 4th International Conference on Sustainable Expert Systems (ICSES)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2024 4th International Conference on Sustainable Expert Systems (ICSES)
+Y1  - 15-17 Oct. 2024
+AB  - Respiratory diseases are increasingly prevalent, necessitating efficient diagnostic methods for healthcare providers to manage patient care effectively. This review addresses the growing need for non-invasive, cost-effective diagnostic techniques focused on acoustic properties of lung sounds. The primary objective is to explore contemporary methodologies and models used in the acoustic analysis of lung sounds for disease identification and characterization. The review examines and contrasts current signal processing techniques and machine learning algorithms applied to lung sound analysis, highlighting their strengths and limitations. By evaluating these methods, the review aims to identify promising applications for clinical settings and provide insights into how these technologies can be optimized. Additionally, the review offers recommendations for future research and practical applications of lung sound analysis to enhance differential diagnosis and prognosis of respiratory disorders. This work aims to contribute to the development of advanced, accessible diagnostic tools that can improve patient outcomes and streamline respiratory disease management.
+ER  - 
+
+TY  - CONF
+TI  - Analysis and Detection of Lung Sounds Anomalies Based on NMA-RNN
+T2  - 2020 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+SP  - 2498
+EP  - 2504
+AU  - A. Manzoor
+AU  - Q. Pan
+AU  - H. J. Khan
+AU  - S. Siddeeq
+AU  - H. M. A. Bhatti
+AU  - M. A. Wedagu
+PY  - 2020
+KW  - Lung
+KW  - Hidden Markov models
+KW  - Mel frequency cepstral coefficient
+KW  - Feature extraction
+KW  - Diseases
+KW  - Databases
+KW  - Noise reduction
+KW  - Lungs Diseases
+KW  - Unsupervised
+KW  - Spectral Features
+KW  - MFCC
+KW  - DAE
+KW  - BSLTM
+KW  - ICBHI
+DO  - 10.1109/BIBM49941.2020.9313197
+JO  - 2020 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2020 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)
+Y1  - 16-19 Dec. 2020
+AB  - Lung diseases are among the most widely recognized reasons for serious disease and passing around the world. The timely analysis is crucial to lessen the risk of any disease and if any disease is diagnosed, then precautions or medicines are immediately given. Therefore, for the diagnosis of lung sound auscultation, progressive computational tools are established and play a very vital role in the detection of disease-related anomalies. The aim of this study is the joint learning of the model that only extracts important breathing samples without generating redundant noise, and then uses this information to train lung sounds into four categories: normal, wheezes, crackles, and wheezes and crackles. This paper signified an unsupervised approach that depends on a Denoising Auto-Encoder (DAE). It utilizes the rebuild errors between the input and the output of the Auto-encoder as an activation audio signal to identify noisiness. A novel design of Recurrent Neural Network (RNN) called noise-masking anomalies recurrent neural network (NMA-RNN) for lung sound order is projected. ICBHI database used in this paper and some results of previous models were compared and achieved 95% accuracy.
+ER  - 
+
+TY  - CONF
+TI  - An Effective Respiratory Disease Diagnosis System Based on Dynamic Ratio Oversampling
+T2  - 2024 International Conference on Consumer Electronics - Taiwan (ICCE-Taiwan)
+SP  - 41
+EP  - 42
+AU  - X. -Y. Deng
+AU  - W. -C. Fang
+PY  - 2024
+KW  - Databases
+KW  - Pulmonary diseases
+KW  - System performance
+KW  - Lung
+KW  - Reproducibility of results
+KW  - Consumer electronics
+KW  - Respiratory disease
+KW  - Oversampling
+KW  - Mel-spectrogram
+KW  - Deep Learning
+KW  - ResNet-18
+DO  - 10.1109/ICCE-Taiwan62264.2024.10674310
+JO  - 2024 International Conference on Consumer Electronics - Taiwan (ICCE-Taiwan)
+IS  - 
+SN  - 2575-8284
+VO  - 
+VL  - 
+JA  - 2024 International Conference on Consumer Electronics - Taiwan (ICCE-Taiwan)
+Y1  - 9-11 July 2024
+AB  - Lung auscultation’s interpretational variability prompts the need for consistency. We propose a deep learning-based classification system to address this issue. This study introduces a ResNet18 model with novel techniques like frequency clipping, focal loss, and dynamic ratio oversampling. Particularly, dynamic ratio oversampling enhances performance by addressing imbalanced data in the SPRSound database 2022. Our system surpasses other respiratory disease diagnosis systems, achieving scores of 0.8630 and 0.7910 for binary and seven-class classification.
+ER  - 
+
+TY  - CONF
+TI  - Different Transfer Learning Approaches for Recognition of Lung Sounds: Review
+T2  - 2022 Second International Conference on Artificial Intelligence and Smart Energy (ICAIS)
+SP  - 738
+EP  - 742
+AU  - J. A. Patel
+AU  - M. Patel
+PY  - 2022
+KW  - Support vector machines
+KW  - Technological innovation
+KW  - Pulmonary diseases
+KW  - Transfer learning
+KW  - Neural networks
+KW  - Lung
+KW  - Medical services
+KW  - AlexNet
+KW  - VGGNet
+KW  - Random Forest
+KW  - Naïve bayes
+KW  - Support Vector Machine
+KW  - MobileNet
+KW  - Decision Tree
+KW  - Artificial neural network and RESNET
+DO  - 10.1109/ICAIS53314.2022.9742754
+JO  - 2022 Second International Conference on Artificial Intelligence and Smart Energy (ICAIS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2022 Second International Conference on Artificial Intelligence and Smart Energy (ICAIS)
+Y1  - 23-25 Feb. 2022
+AB  - Lung disorders are currently the leading cause of mortality in the world. The majority of instances of lung illness are discovered after the condition worsens to an advanced level; however, early diagnosis of lung disease may assist in the treatment of the condition. In today’s world, technology innovations play an essential part in the delivery of healthcare services. The aim of this study in the healthcare arena is focused on the necessity for diagnosing lung disease via lung sounds, which is a current research subject. In the medical system, transfer learning is essential for success. This review provides a variety of Transfer learning techniques for the categorization of lung sounds, including ALEXNET, MOBILENET, VGGNET, and RESNET, amongst others, in this paper. The classification will also be performed using the Modified RESNET with Mel spectrogram of lung sound signals in the Transfer learning model, in addition to the aforementioned methods. These transfer learning models exhibit great accuracy in lung sound categorization, and they have the potential to be utilized in the future to identify lung disorders. This review will address several Transfer Learning Approaches, as well as their advantages and disadvantages. There are other disadvantages. In order to recognize four different classes of lung sounds. Additionally, provide future study directions on the recognition of lung sounds.
+ER  - 
+
+TY  - JOUR
+TI  - An Energy-Efficient Haar Wavelet Transform Architecture for Respiratory Signal Processing
+T2  - IEEE Transactions on Circuits and Systems II: Express Briefs
+SP  - 597
+EP  - 601
+AU  - M. M. da Rosa
+AU  - H. B. Seidel
+AU  - G. Paim
+AU  - E. A. C. da Costa
+AU  - S. Almeida
+AU  - S. Bampi
+PY  - 2021
+KW  - Computer architecture
+KW  - Hardware
+KW  - Lung
+KW  - Pathology
+KW  - Circuits and systems
+KW  - Tools
+KW  - Databases
+KW  - Haar
+KW  - respiratory signal
+KW  - architectures
+DO  - 10.1109/TCSII.2020.3046919
+JO  - IEEE Transactions on Circuits and Systems II: Express Briefs
+IS  - 2
+SN  - 1558-3791
+VO  - 68
+VL  - 68
+JA  - IEEE Transactions on Circuits and Systems II: Express Briefs
+Y1  - Feb. 2021
+AB  - This brief proposes an energy-efficient Haar wavelet transform for respiratory signal processing. We analyze and develop a Haar level 5 (Haar-5) transform architecture for separating the frequency bands of respiratory signals. The fixed-point Haar-5 transform herein proposed employs multi-level  $M=1$ ,  $M=2$ , and  $M=3$  Haar transforms for the composition of five resolution levels. The architectures were described in VHDL and synthesized in hardware targeting a 65nm CMOS standard cell library. Our investigation results show that most area- and energy-efficient Haar architecture (i.e., version H-IV) employs one  $M=1$  block and two  $M=2$  blocks. Hardware synthesis results show that the H-IV architecture proposal saves 38.19% of circuit area and 38.26% of power dissipation and energy per operation, compared among the other architectures herein investigated. Our H-IV hardware architecture proposal shows more than 1150 times of energy reduction than state of the art.
+ER  - 
+
+TY  - JOUR
+TI  - Texture Map-Augmented Attention Networks for MEMS-Based Multimodal PCG–ECG Signal Analysis in CAD Diagnosis
+T2  - IEEE Sensors Journal
+SP  - 13878
+EP  - 13888
+AU  - F. Chen
+AU  - J. Cui
+AU  - R. Wang
+AU  - X. Wang
+AU  - P. Shi
+AU  - G. Wang
+AU  - G. Zhang
+AU  - W. Zhang
+PY  - 2026
+KW  - Electrocardiography
+KW  - Phonocardiography
+KW  - Sensors
+KW  - Noise
+KW  - Intelligent sensors
+KW  - Solid modeling
+KW  - Medical diagnostic imaging
+KW  - Filtering
+KW  - Artificial intelligence
+KW  - Accuracy
+KW  - Electrocardiogram (ECG)
+KW  - micro-electro-mechanical system (MEMS)
+KW  - multimodal early fusion
+KW  - phonocardiogram (PCG)
+DO  - 10.1109/JSEN.2026.3675901
+JO  - IEEE Sensors Journal
+IS  - 9
+SN  - 1558-1748
+VO  - 26
+VL  - 26
+JA  - IEEE Sensors Journal
+Y1  - 1 May1, 2026
+AB  - With the advancement of science and technology, health issues have increasingly gained attention. Coronary artery disease (CAD) is a leading cause of death worldwide. Timely and accurate detection is crucial for reducing CAD-related mortality. This study employs a high-sensitivity micro-electro-mechanical systems (MEMSs)-based system to collect synchronous phonocardiogram (PCG) and electrocardiogram (ECG) signals. For the collected data, we designed a multimodal early fusion signal classification method based on Gramian angular field (GAF), recurrence plot (RP), and Markov transition field (MTF) texture images. This approach can simultaneously capture the terminal temporal dependencies, abrupt changes, and transition probabilities in synchronized PCG and ECG signals. These images were then fed into an improved ResNet18-global channel space attention (GCSA) model for feature learning. The proposed method achieves average accuracy, specificity, and sensitivity of 98.49%, 98.35%, and 98.63%, respectively, on our private dataset. Validation on a public dataset yields average accuracy, specificity, and sensitivity of 97.01%, 97.50%, and 96.42%, demonstrating excellent performance. This approach offers a new possibility for timely screening and improved diagnostic efficiency of CAD.
+ER  - 
+
+TY  - CONF
+TI  - Automatic Identification of Snoring and Groaning Segments in Acoustic Recordings
+T2  - 2022 44th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)
+SP  - 1993
+EP  - 1996
+AU  - X. H. Kok
+AU  - S. A. Imtiaz
+AU  - E. Rodriguez-Villegas
+PY  - 2022
+KW  - Databases
+KW  - Biological system modeling
+KW  - Sensitivity and specificity
+KW  - Feature extraction
+KW  - Sleep apnea
+KW  - Recording
+KW  - Classification algorithms
+DO  - 10.1109/EMBC48229.2022.9871863
+JO  - 2022 44th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)
+IS  - 
+SN  - 2694-0604
+VO  - 
+VL  - 
+JA  - 2022 44th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)
+Y1  - 11-15 July 2022
+AB  - Sleep-related breathing disorders have severe impact on the quality of lives of those suffering from them. These disorders present with a variety of symptoms, out of which snoring and groaning are very common. This paper presents an algorithm to identify and classify segments of acoustic respiratory sound recordings that contain both groaning and snoring events. The recordings were obtained from a database containing 20 subjects from which features based on the Mel-frequency cepstral coefficients (MFCC) were extracted. In the first stage of the algorithm, segments of recordings consisting of either snoring or groaning episodes - without classifying them - were identified. In the second stage, these segments were further differentiated into individual groaning or snoring events. The algorithm in the first stage achieved a sensitivity and specificity of $90.5\% \pm 2.9\%$ and $90.0\% \pm 1.6\%$ respectively, using a RUSBoost model. In the second stage, a random forest classifier was used, and the accuracies for groan and snore events were $78.1\% \pm 4.7\%$ and $78.4\% \pm 4.7\%$ respectively.
+ER  - 
+
+TY  - CONF
+TI  - An Adaptive Method for Classification of Noisy Respiratory Sounds
+T2  - 2021 8th NAFOSTED Conference on Information and Computer Science (NICS)
+SP  - 6
+EP  - 11
+AU  - K. Nguyen-Trong
+PY  - 2021
+KW  - Support vector machines
+KW  - Performance evaluation
+KW  - Pathology
+KW  - Filtering algorithms
+KW  - Feature extraction
+KW  - Physiology
+KW  - Kalman filters
+KW  - Respiratory
+KW  - breath denoising
+KW  - classification
+KW  - SVM
+KW  - MFCC
+KW  - Kalman
+KW  - RLS
+KW  - LMS
+KW  - NLMS
+DO  - 10.1109/NICS54270.2021.9701460
+JO  - 2021 8th NAFOSTED Conference on Information and Computer Science (NICS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2021 8th NAFOSTED Conference on Information and Computer Science (NICS)
+Y1  - 21-22 Dec. 2021
+AB  - Respiratory sounds (RSs) contain essential information about the physiology and pathology of lungs and airways obstruction. Therefore, RS understanding has a critical role in diagnosing respiratory patients. However, the external noise in the respiratory sound signal is a large restriction for this study. In this paper, we propose a method to classify noisy respiratory signals. Firstly, four adaptive filtering algorithms (RLS, LMS, NLMS, and Kalman) are applied and evaluated for noise reduction. Then, we extract features of filtered sounds, using Mel Frequency Cepstral Coefficient. Finally, the SVM method is used to classify respiratory sounds. We also conducted experiments on a dataset consisting of 1980 breath events, collected from 16 healthy volunteers. The obtained results show that, the investigated methods, SVM and Kalman achieves the highest accuracy of 95.5%.
+ER  - 
+
+TY  - CONF
+TI  - HeartPrint: Passive Heart Sounds Authentication Exploiting In-Ear Microphones
+T2  - IEEE INFOCOM 2023 - IEEE Conference on Computer Communications
+SP  - 1
+EP  - 10
+AU  - Y. Cao
+AU  - C. Cai
+AU  - F. Li
+AU  - Z. Chen
+AU  - J. Luo
+PY  - 2023
+KW  - Headphones
+KW  - Heart
+KW  - Learning systems
+KW  - Biological system modeling
+KW  - Interference elimination
+KW  - Biometrics
+KW  - Wearable devices
+DO  - 10.1109/INFOCOM53939.2023.10228921
+JO  - IEEE INFOCOM 2023 - IEEE Conference on Computer Communications
+IS  - 
+SN  - 2641-9874
+VO  - 
+VL  - 
+JA  - IEEE INFOCOM 2023 - IEEE Conference on Computer Communications
+Y1  - 17-20 May 2023
+AB  - Biometrics has been increasingly integrated into wearable devices to enhance data privacy and security in recent years. Meanwhile, the popularity of wearables in turn creates a unique opportunity for capturing novel biometrics leveraging various embedded sensing modalities. In this paper, we study a new intracorporal biometrics combining the uniqueness of i) heart motion, ii) bone conduction, and iii) body asymmetry. Specifically, we design HeartPrint as a passive yet secure user authentication system: it exploits the bone-conducted heart sounds captured by (widely available) dual in-ear microphones (IEMs) to authenticate users, while neatly leveraging IEMs renders itself transparent to users without impairing the normal functions of earphones. To suppress the interference from other body sounds and audio produced by the earphones, we develop a novel interference elimination method using modified non-negative matrix factorization to separate clean heart sounds from background interference. We further explore the uniqueness of IEM-recorded heart sounds in three aspects to extract a novel biometric representation, based on which HeartPrint leverages a convolutional neural model equipped with a continual learning method to achieve accurate authentication under drifting body conditions. Extensive experiments with 18 pairs of commercial earphones on 45 participants confirm that HeartPrint can achieve 1.6% FAR and 1.8% FRR, while effectively coping with major attacks, complicated interference, and hardware diversity.
+ER  - 
+
+TY  - CONF
+TI  - Always-on Hyperdimensional Heartbeats
+T2  - 2025 IEEE 68th International Midwest Symposium on Circuits and Systems (MWSCAS)
+SP  - 764
+EP  - 768
+AU  - T. Mergist
+AU  - S. Aygun
+PY  - 2025
+KW  - Performance evaluation
+KW  - Accuracy
+KW  - Cepstral analysis
+KW  - Computational modeling
+KW  - Pattern classification
+KW  - Feature extraction
+KW  - Real-time systems
+KW  - Encoding
+KW  - Heart rate variability
+KW  - Phonocardiography
+KW  - Heartbeat classification
+KW  - hyperdimensional computing
+KW  - PCG signal classification
+KW  - real-time diagnostics
+DO  - 10.1109/MWSCAS53549.2025.11244520
+JO  - 2025 IEEE 68th International Midwest Symposium on Circuits and Systems (MWSCAS)
+IS  - 
+SN  - 1558-3899
+VO  - 
+VL  - 
+JA  - 2025 IEEE 68th International Midwest Symposium on Circuits and Systems (MWSCAS)
+Y1  - 10-13 Aug. 2025
+AB  - This study presents a novel approach to phonocardiogram (PCG) signal classification using hyperdimensional computing (HDC) with hybrid feature extraction and Sobol-based hypervector encoding. Our method transforms heart sound signals into high-dimensional hypervectors by extracting key audio features, such as Mel-frequency cepstral coefficients (MFCCs), zero-crossing rate (ZCR), spectral contrast, and chroma features, followed by quantization and encoding into highdimensional space. The resulting hypervectors are then classified using multi-centroid class representations, generated via k-means clustering, and evaluated through cosine similarity. Our approach achieves rapid inference, robust noise tolerance, and lower computational complexity compared to traditional machine learning methods. The hybrid feature encoding technique effectively captures both spectral and temporal characteristics of PCG signals, enhancing classification accuracy and consistency. We evaluate our model's performance using confusion matrices, inference time analysis, and energy efficiency estimation on a 3W TinyML embedded device. Our refined classifier demonstrates an overall accuracy of 83%, with an average inference time of 1.15 ms per sample, and energy consumption as low as 0.0035 Joules per classification. These results emphasize the potential of our HDC-based approach for reliable, real-time, and low-power diagnostic applications in embedded and wearable biomedical devices.
+ER  - 
+
+TY  - JOUR
+TI  - An Adaptive Seismocardiography (SCG)-ECG Multimodal Framework for Cardiac Gating Using Artificial Neural Networks
+T2  - IEEE Journal of Translational Engineering in Health and Medicine
+SP  - 1
+EP  - 11
+AU  - J. Yao
+AU  - S. Tridandapani
+AU  - W. F. Auffermann
+AU  - C. A. Wick
+AU  - P. T. Bhatti
+PY  - 2018
+KW  - Electrocardiography
+KW  - Heart
+KW  - Echocardiography
+KW  - Data acquisition
+KW  - Neural networks
+KW  - Angiography
+KW  - Accelerometers
+KW  - Artificial neural networks
+KW  - cardiac gating
+KW  - cardiac quiescence
+KW  - computed tomography angiography
+KW  - coronary angiography
+KW  - echocardiography
+KW  - electrocardiography
+KW  - multimodal gating
+KW  - seismocardiography
+DO  - 10.1109/JTEHM.2018.2869141
+JO  - IEEE Journal of Translational Engineering in Health and Medicine
+IS  - 
+SN  - 2168-2372
+VO  - 6
+VL  - 6
+JA  - IEEE Journal of Translational Engineering in Health and Medicine
+Y1  - 2018
+AB  - To more accurately trigger data acquisition and reduce radiation exposure of coronary computed tomography angiography (CCTA), a multimodal framework utilizing both electrocardiography (ECG) and seismocardiography (SCG) for CCTA prospective gating is presented. Relying upon a three-layer artificial neural network that adaptively fuses individual ECGand SCG-based quiescence predictions on a beat-by-beat basis, this framework yields a personalized quiescence prediction for each cardiac cycle. This framework was tested on seven healthy subjects (age: 22-48; m/f: 4/3) and eleven cardiac patients (age: 31-78; m/f: 6/5). Seventeen out of 18 benefited from the fusion-based prediction as compared to the ECG-only-based prediction, the traditional prospective gating method. Only one patient whose SCG was compromised by noise was more suitable for ECG-only-based prediction. On average, our fused ECGSCG-based method improves cardiac quiescence prediction by 47% over ECG-only-based method; with both compared against the gold standard, B-mode echocardiography. Fusion-based prediction is also more resistant to heart rate variability than ECG-onlyor SCG-only-based prediction. To assess the clinical value, the diagnostic quality of the CCTA reconstructed volumes from the quiescence derived from ECG-, SCGand fusion-based predictions were graded by a board-certified radiologist using a Likert response format. Grading results indicated the fusion-based prediction improved diagnostic quality. ECG may be a sub-optimal modality for quiescence prediction and can be enhanced by the multimodal framework. The combination of ECG and SCG signals for quiescence prediction bears promise for a more personalized and reliable approach than ECG-only-based method to predict cardiac quiescence for prospective CCTA gating.
+ER  - 
+
+TY  - CONF
+TI  - COVID-19 Prediction using Linear Regression and Discrete Wavelet Transform
+T2  - 2024 1st International Conference on Advanced Computing and Emerging Technologies (ACET)
+SP  - 1
+EP  - 8
+AU  - S. Y. Ilu
+AU  - K. Mohan Pandey
+AU  - M. Kumar
+AU  - Y. N. Prajapati
+PY  - 2024
+KW  - COVID-19
+KW  - Pandemics
+KW  - Linear regression
+KW  - Influenza
+KW  - Transforms
+KW  - Predictive models
+KW  - Prediction algorithms
+KW  - Market research
+KW  - Data models
+KW  - Discrete wavelet transforms
+KW  - virus
+KW  - oversampling
+KW  - machine learning
+KW  - prediction
+KW  - feature selection
+KW  - and data balancing
+DO  - 10.1109/ACET61898.2024.10730083
+JO  - 2024 1st International Conference on Advanced Computing and Emerging Technologies (ACET)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2024 1st International Conference on Advanced Computing and Emerging Technologies (ACET)
+Y1  - 23-24 Aug. 2024
+AB  - Corona virus illness (COVID-19), a respiratory condition affecting people in many countries, has swiftly spread to pandemic levels. A respiratory infection (like influenza) is the outcome of the condition, and signs and symptoms include breathing difficulty, cough, cold, and fever. The prediction of new COVID-19 occurrences is not an easy task. This work aims to improve the time-series prediction model based on linear regression by balancing the dataset through oversampling and choosing features using the discrete wavelet transform. Using WHO official data on the COVID-19 pandemic globally, the revised model (ELR) was evaluated and compared with numerous cutting-edge, contemporary algorithms. The ELR model surpassed the current Linear regression model (accuracy=94.7%, MAPE=0.052, MPE=0.486, MAE=0.029, and RMSE=8.383) with accuracy=98.4%, MAPE=0.016, MPE=0.308, MAE=0.016, and RMSE=3.383. ELR model is an effective, quick and easy method to predict COVID-19 trends using open-access data. Our research provides a workable solution for imbalanced Covid-19 data classification with limited sample numbers and high-dimensional characteristics. The suggested method may offer a theoretical foundation for computer-assisted diagnostics and allow for the prediction of any illness that may affect patients during upcoming pandemics.
+ER  - 
+
+TY  - CONF
+TI  - Time-Frequency Parametrization of Multichannel Pulmonary Acoustic Information in Healthy Subjects and Patients with Diffuse Interstitial Pneumonia
+T2  - 2018 IEEE International Autumn Meeting on Power, Electronics and Computing (ROPEC)
+SP  - 1
+EP  - 4
+AU  - A. del-Río
+AU  - B. A. Reyes
+AU  - S. Charleston-Villalobos
+AU  - R. González-Camarena
+AU  - M. Mejía-Ávila
+AU  - T. Aljama-Corrales
+PY  - 2018
+KW  - Time-frequency analysis
+KW  - Artificial neural networks
+KW  - Lung
+KW  - Feature extraction
+KW  - Electronics packaging
+KW  - Diseases
+KW  - Acoustics
+KW  - Lung Sounds
+KW  - Multichannel Acquisition
+KW  - joint Time-Frequency Representation
+KW  - Gray Level Co-occurrence Matrix
+KW  - Artificial Neural Networks
+DO  - 10.1109/ROPEC.2018.8661356
+JO  - 2018 IEEE International Autumn Meeting on Power, Electronics and Computing (ROPEC)
+IS  - 
+SN  - 2573-0770
+VO  - 
+VL  - 
+JA  - 2018 IEEE International Autumn Meeting on Power, Electronics and Computing (ROPEC)
+Y1  - 14-16 Nov. 2018
+AB  - Lung sounds represent a relevant source of information about the state of the lung parenchyma. Accordingly, several efforts have been made to obtain a quantitative characterization as well as a classification of respiratory information. This paper proposes a methodology for the characterization of multichannel lung sounds (LS), based on the feature extraction from the joint time-frequency domain through the short-time Fourier transform to contend with the non-stationary nature of LS. Subsequently the classification into two classes, healthy and sick, was performed by an artificial neural network (ANN). The average percentage of correct classification for new subjects, whose information was not used in ANN design, was 79.68% for healthy subjects and 81.88% for patients diagnosed with diffuse interstitial pneumonia. Results indicate that the average percentage of correct classification for healthy subject improved when compared to results obtained in previous efforts of our research group where other techniques, such as univariate and multivariate techniques, that assumed stationarity of data were used.
+ER  - 
+
+TY  - CONF
+TI  - Real-Time Pig Vocal Analysis for Early Respiratory Infection Study
+T2  - 2023 IEEE 20th India Council International Conference (INDICON)
+SP  - 630
+EP  - 635
+AU  - S. R
+AU  - N. R. Nalla
+AU  - A. L. R
+AU  - M. M
+PY  - 2023
+KW  - Training
+KW  - Signal processing algorithms
+KW  - Production
+KW  - Feature extraction
+KW  - Real-time systems
+KW  - Spectrogram
+KW  - Farming
+KW  - TinyML
+KW  - BLE
+KW  - IOT
+KW  - MFCC
+KW  - MFE
+DO  - 10.1109/INDICON59947.2023.10440927
+JO  - 2023 IEEE 20th India Council International Conference (INDICON)
+IS  - 
+SN  - 2325-9418
+VO  - 
+VL  - 
+JA  - 2023 IEEE 20th India Council International Conference (INDICON)
+Y1  - 14-17 Dec. 2023
+AB  - Pig farming has steadily advanced to rank among the top agricultural efforts. Their health and nutrition determine financial success in pig farming for weaning and pork production. Respiratory diseases are a significant cause of economic losses and animal welfare concerns in the pig industry. The ability to quickly intervene, improve treatment outcomes, lessen disease effects, and support long-term pig production depends on the early detection and diagnosis of respiratory infections in pigs of industrial farms. Vocalizations made by sick pigs may be an indication of respiratory illness. The proposed work uses the best performing MFE features trained model deployed to Arduino Nano, for real-time classification of pig vocals. The vocals are preprocessed using three signal processing algorithms: MFE, MFCC, and spectrogram. This research uses an Arduino Nano 33 BLE sensing development board and a mobile phone. The Edge Impulse studio receives the pig’s cough samples from Arduino, and the Mel cepstral features are extracted from the pig's sound signals and fed to neural network classifiers for training the CNN model. The model that used the MFE features extracted from pig vocals generated the best results, with a maximum accuracy of 99%.
+ER  - 
+
+TY  - CONF
+TI  - AI-Enhanced Smart Textile System for the Monitoring of Cardiovascular Insufficiency
+T2  - 2024 International Conference on the Challenges, Opportunities, Innovations and Applications in Electronic Textiles (E-Textiles)
+SP  - 46
+EP  - 57
+AU  - B. Adams
+AU  - C. Dils
+AU  - T. Kühne
+AU  - L. Kretzler
+PY  - 2024
+KW  - Smart textiles
+KW  - Electrodes
+KW  - Spectroscopy
+KW  - Medical services
+KW  - Sensor fusion
+KW  - Electrocardiography
+KW  - Biomedical monitoring
+KW  - Monitoring
+KW  - Phonocardiography
+KW  - Textiles
+KW  - Bio-Impedance Spectroscopy
+KW  - Bio-Monitoring
+KW  - Smart Textile
+KW  - Sensor Fusion
+KW  - Textile Semi-Dry Electrodes
+KW  - Machine Learning
+DO  - 10.23919/E-Textiles63767.2024.10914344
+JO  - 2024 International Conference on the Challenges, Opportunities, Innovations and Applications in Electronic Textiles (E-Textiles)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2024 International Conference on the Challenges, Opportunities, Innovations and Applications in Electronic Textiles (E-Textiles)
+Y1  - 19-21 Nov. 2024
+AB  - This study explores the integration of artificial intelligence (AI) and sensor fusion in wearable technology for early cardiac emergency detection and improved non-invasive cardiac diagnostics. Developed as part of a doctoral thesis within the Maia project in collaboration with Fraunhofer IZM and Charité Berlin, the system combines bioimpedance spectroscopy (BIS) with complementary sensor technologies, enabling synchronous monitoring of over 110 cardiac parameters at high data rates. Clinically relevant parameters were selected with input from Charité clinicians, ensuring precision. The system employs biocompatible silicone-based sensors and optimized semi-dry textile electrodes embedded in a smart textile vest, allowing continuous, non-invasive cardiac monitoring. By integrating BIS with electrocardiography (ECG), seismocardiography (SCG), phonocardiography (PCG), and photoplethysmography (PPG), this comprehensive system supports in-depth cardiac health assessment. Advanced deep learning and statistical machine learning algorithms enhance diagnostic accuracy, with models trained on clinical and patient-specific data, showing high sensitivity, specificity, and accuracy in detecting cardiovascular conditions. Validation with data from the PhysioNet database underpins this foundational design and development study.
+ER  - 
+
+TY  - CONF
+TI  - A Comparative Analysis of Machine Learning Classifiers for Audio-Based Disease Classification
+T2  - 2024 15th International Conference on Computing Communication and Networking Technologies (ICCCNT)
+SP  - 1
+EP  - 7
+AU  - B. P. Sai Varun
+AU  - I. Jonnalagadda
+AU  - C. Vishnu Vardhan
+AU  - M. Srinivas
+AU  - S. Ullas
+PY  - 2024
+KW  - Support vector machines
+KW  - Training
+KW  - Accuracy
+KW  - Machine learning algorithms
+KW  - Pulmonary diseases
+KW  - Nearest neighbor methods
+KW  - Feature extraction
+KW  - Reliability
+KW  - Monitoring
+KW  - Random forests
+KW  - MFCC
+KW  - SVM
+KW  - XG Boost
+KW  - Random Forest
+DO  - 10.1109/ICCCNT61001.2024.10724370
+JO  - 2024 15th International Conference on Computing Communication and Networking Technologies (ICCCNT)
+IS  - 
+SN  - 2473-7674
+VO  - 
+VL  - 
+JA  - 2024 15th International Conference on Computing Communication and Networking Technologies (ICCCNT)
+Y1  - 24-28 June 2024
+AB  - In order to address the increasingly significant role played by the monitoring of health issues during the times of growing healthcare challenges, this research paper will discuss more about the use of audio signals for diagnosing respiratory diseases by the means of analyzing of cough sounds, breathing patterns, and other audio cues. However, the vision of this work comes from the desire to make a non-invasive and efficient diagnostic process to overcome the difficulty of the traditional invasive ways of imageries. Combining the machine learning techniques using Mel-Frequency Cepstral Coefficients (MFCC) for feature extraction we aimed to construct a powerful tool that can do health state labels using the audio signals with accuracy. In the end, our multi-classifier approach in conjunction with accuracy measurements reveal the promising applications of machine learning algorithms to accurately differentiate between various respiratory diseases, thereby opening the avenue for more robust health monitoring systems.
+ER  - 
+
+TY  - JOUR
+TI  - Camera-Based Respiratory Imaging for Intelligent Rehabilitation Assessment of Thoracic Surgery Patients
+T2  - IEEE Internet of Things Journal
+SP  - 26253
+EP  - 26265
+AU  - D. Huang
+AU  - X. Tao
+AU  - Y. Huang
+AU  - Y. Wang
+AU  - Y. Zhu
+AU  - K. Qiao
+AU  - H. Lu
+AU  - W. Wang
+PY  - 2024
+KW  - Surgery
+KW  - Monitoring
+KW  - Cameras
+KW  - Lungs
+KW  - Biomedical imaging
+KW  - Lesions
+KW  - Clinical trials
+KW  - Respiratory system
+KW  - Biomedical imaging
+KW  - Patient rehabilitation
+KW  - Respiratory imaging
+KW  - rehabilitation assessment
+KW  - camera
+KW  - thoracic patient
+DO  - 10.1109/JIOT.2024.3395364
+JO  - IEEE Internet of Things Journal
+IS  - 15
+SN  - 2327-4662
+VO  - 11
+VL  - 11
+JA  - IEEE Internet of Things Journal
+Y1  - 1 Aug.1, 2024
+AB  - Camera-based respiration monitoring is currently focused on the continuous measurement of respiratory rate, overlooking its potential in lung health assessment. Inspired by auscultation and palpation that use respiratory symmetry to assess the lung rehabilitation of thoracic surgery patients, we exploit the advantage of spatial redundancy of a camera sensor to replicate this clinical routine. In particular, we propose a camera-based respiratory imaging (CRI) system that leverages optical flow and deep learning algorithms to analyze the symmetric/asymmetric patterns of chest respiratory motion, and classify the subject as the health, the left lesion, or the right lesion. To mitigate the issues of sample scarcity and subject variance, we introduce a novel multiple-prototype contrastive model (MPCM) that uses the symmetric respiration hypothesis to generate more training data, and produces multiple deep prototypes to enhance the consistency of deep representation of samples from different subjects. The clinical validation involving 45 subjects demonstrates the feasibility of CRI for lung rehabilitation assessment, where MPCM achieves above 70% in the used evaluation indices (e.g., accuracy, sensitivity, and specificity). This study demonstrates a new value stream in video health monitoring that uses CRI for the lung rehabilitation assessment of thoracic patients after surgery.
+ER  - 
+
+TY  - JOUR
+TI  - Fog-Edge Enabled Internet of Sound Framework for Integrated Consumer Healthcare Systems
+T2  - IEEE Transactions on Consumer Electronics
+SP  - 11376
+EP  - 11384
+AU  - S. R. Hassan
+AU  - K. Lee
+PY  - 2026
+KW  - Modeling
+KW  - Heart
+KW  - Medical services
+KW  - Algorithms
+KW  - Timing
+KW  - Internet of Things
+KW  - Clouds
+KW  - Real-time systems
+KW  - Image sensors
+KW  - Optimization
+KW  - Fog computing
+KW  - consumer healthcare systems
+KW  - Internet of Sound
+KW  - real-time monitoring
+DO  - 10.1109/TCE.2026.3700205
+JO  - IEEE Transactions on Consumer Electronics
+IS  - 4
+SN  - 1558-4127
+VO  - 72
+VL  - 72
+JA  - IEEE Transactions on Consumer Electronics
+Y1  - Nov. 2026
+AB  - The Internet of Sound (IoS) paradigm enables networking of sound devices for sensing, processing, and transmission of acoustic information. Integrating advanced acoustic sensor technologies and signal processing techniques can provide a suitable platform for implementing advanced applications. The phonocardiogram (PCG) has been extensively utilized in the diagnosis of coronary heart disease (CHD), one of the major causes of death. This research presents a novel Fog computing-enabled IoS-based (FIoS) framework that processes patients’ heart sounds (HS) for real-time cardiac disease diagnosis. Furthermore, this research proposes a rate-aware node selection algorithm (RANSA) that accounts for edge nodes’ sensing rates when connecting to fog devices. Finally, an adaptive resource-based clustering algorithm (ARBCA) is designed to provide efficient resource utilization in dynamic computing environments. Evaluations performed against the traditional FIoS baseline demonstrate that the proposed RANSA reduces latency by 7.22%, energy consumption by 0.82%, network consumption by 26.44%, and computational cost by 32.64%, while ARBCA reduces latency by 95.0%, energy consumption by 11.54%, network consumption by 78.69%, and computational cost by 77.4%, highlighting its optimum performance.
+ER  - 
+
+TY  - CONF
+TI  - AeroOncoNet: A Multimodal Acoustic Framework for Non-Invasive Pre-Screening and Oncology-Oriented Referral Support
+T2  - 2026 6th International Conference on Computer Vision, Application and Algorithm (CVAA)
+SP  - 428
+EP  - 433
+AU  - R. Lawhakanjanasiri
+AU  - A. Aueawatthanaphisut
+PY  - 2026
+KW  - Biomarkers
+KW  - Cancer
+KW  - Modeling
+KW  - Equations
+KW  - Speech
+KW  - Recording
+KW  - Printing
+KW  - Labeling
+KW  - Oncology
+KW  - Probability
+KW  - acoustic biomarkers
+KW  - cancer risk screening
+KW  - cough analysis
+KW  - explainable artificial intelligence
+KW  - foundation audio models
+KW  - laryngeal cancer
+KW  - respiratory sounds
+KW  - speech processing
+DO  - 10.1109/CVAA71532.2026.11782318
+JO  - 2026 6th International Conference on Computer Vision, Application and Algorithm (CVAA)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 6th International Conference on Computer Vision, Application and Algorithm (CVAA)
+Y1  - 18-20 Sept. 2026
+AB  - Early identification of individuals requiring further evaluation for laryngeal, upper-airway, and lung abnormalities remains challenging because conventional pathways depend on specialist examination, imaging, endoscopy, or biopsy. AeroOncoNet is proposed as a non-invasive multimodal acoustic prescreening and referral-support framework using speech, sustained vowels, cough, and respiratory sounds. The framework combines interpretable acoustic biomarkers, learned audio representations, clinical metadata, explainable fusion, and biomarker-consistency regularization. The present proof-of-concept evaluates an acoustic respiratory-risk proxy rather than confirmed cancer probability. Using 14 participants and 83 usable recordings from a public Coswara subset, leave-one-participant-out validation yielded an ROC-AUC of 0.771 and average precision of 0.744 for all modalities. Cough-only analysis achieved an ROC-AUC of 0.917, balanced accuracy of 0.792, and sensitivity of 0.833. Spectral entropy, spectral flatness, periodicity irregularity, and high-frequency energy showed the largest group-level differences. These findings support the technical feasibility of interpretable respiratory-acoustic risk estimation and referral support, but do not establish cancer-specific diagnostic performance. Oncology-specific use requires validation with clinically confirmed cancer, benign-disease, and healthy-control cohorts.
+ER  - 
+
+TY  - JOUR
+TI  - Empowering Remote Healthcare With Federated Learning for Early Diagnosis of Pulmonary Disease
+T2  - IEEE Internet of Things Journal
+SP  - 23288
+EP  - 23296
+AU  - S. Kumar
+AU  - A. V. Shvetsov
+AU  - S. H. Alsamhi
+PY  - 2025
+KW  - Lungs
+KW  - Chronic obstructive pulmonary disease
+KW  - Pulmonary diseases
+KW  - Medical services
+KW  - Feature extraction
+KW  - Diseases
+KW  - Accuracy
+KW  - Training
+KW  - Spectrogram
+KW  - Recording
+KW  - COPD
+KW  - early diagnosis
+KW  - federated learning (FL)
+KW  - multivariate pulmonary disease
+KW  - smart remote healthcare
+DO  - 10.1109/JIOT.2025.3553999
+JO  - IEEE Internet of Things Journal
+IS  - 13
+SN  - 2327-4662
+VO  - 12
+VL  - 12
+JA  - IEEE Internet of Things Journal
+Y1  - 1 July1, 2025
+AB  - Recently, the field of healthcare has experienced remarkable technological advancements. However, a considerable challenge persists in providing state-of-the-art healthcare services to individuals in tribal and remote areas. To solve health issues in remote areas, this article introduces a federated learning framework for the early diagnosis of multivariate pulmonary diseases based on cough (voice) samples collected from tribal regions. The proposed framework performs model training on connected local devices, including those living in remote or tribal regions with limited connectivity to centralized servers. The proposed framework ensures the early diagnosis of multivariate lung diseases, such as chronic obstructive pulmonary disease (COPD), to obtain accurate prediction using ensemble learning techniques. The framework applies a convolutional neural network (CNN) to extract discriminatory features from generated spectrograms of cough (voice) samples to classify COPD and non-COPD (healthy) using transfer learning techniques. The proposed framework demonstrates the efficacy of our proposed framework in minimizing resource utilization and model complexity, achieving an impressive accuracy of up to 98.62% with reduced communication rounds and latency, thus facilitating the early diagnosis of COPD. The prototype model of the proposed framework offers an alternative way of a fast diagnosis of respiratory diseases based on cough samples collected from tribal people, which is used with the support of pulmonary and tuberculosis experts (doctors and professionals) for statistical analysis of critical cases of COPD for early diagnosis.
+ER  - 
+
+TY  - CONF
+TI  - COVID-19 Detection System: A Comparative Analysis of System Performance Based on Acoustic Features of Cough Audio Signals
+T2  - 2023 IEEE 22nd International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)
+SP  - 2706
+EP  - 2713
+AU  - A. Shati
+AU  - G. M. Hassan
+AU  - A. Datta
+PY  - 2023
+KW  - COVID-19
+KW  - Support vector machines
+KW  - Training
+KW  - Computational modeling
+KW  - System performance
+KW  - Machine learning
+KW  - Feature extraction
+KW  - machine learning
+KW  - signal processing
+KW  - feature extraction
+KW  - COVID-19
+DO  - 10.1109/TrustCom60117.2023.00377
+JO  - 2023 IEEE 22nd International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)
+IS  - 
+SN  - 2324-9013
+VO  - 
+VL  - 
+JA  - 2023 IEEE 22nd International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)
+Y1  - 1-3 Nov. 2023
+AB  - A wide range of respiratory diseases, such as cold and flu, asthma, and COVID-19, affect people’s daily lives worldwide. In medical practice, respiratory sounds are widely used in medical services to diagnose various respiratory illnesses and lung disorders. The traditional diagnosis of such sounds requires specialized knowledge, which can be costly and reliant on human expertise. Recently, cough audio recordings have been used to automate the process of detecting respiratory conditions. This research aims to examine various acoustic features that enhance the performance of machine learning (ML) models in detecting COVID-19 from cough signals. This study investigates the efficacy of three feature extraction techniques, including Mel Frequency Cepstral Coefficients (MFCC), Chroma, and Spectral Contrast features, on two ML algorithms, Support Vector Machine (SVM) and Multilayer Perceptron (MLP), and thus proposes an efficient COVID-19 detection system. The proposed system produces a practical solution and demonstrates higher state-of-the-art classification performance with an AUC of 0.843 on the COUGHVID dataset and 0.953 on the Virufy dataset for COVID-19 detection.
+ER  - 
+
+TY  - JOUR
+TI  - Language Models as Semantic Teachers: Post-Training Alignment for Medical Audio Understanding
+T2  - IEEE Transactions on Audio, Speech and Language Processing
+SP  - 2972
+EP  - 2985
+AU  - T. -N. Wang
+AU  - L. -L. Chen
+AU  - N. Zeghidour
+AU  - A. Saeed
+PY  - 2026
+KW  - Modeling
+KW  - Training
+KW  - Lungs
+KW  - Labeling
+KW  - Printing
+KW  - Large language models
+KW  - Chronic obstructive pulmonary disease
+KW  - Learning (artificial intelligence)
+KW  - Metadata
+KW  - Occupational health
+KW  - Audio understanding
+KW  - large language models
+KW  - cross-modal alignment
+KW  - knowledge distillation
+DO  - 10.1109/TASLPRO.2026.3685879
+JO  - IEEE Transactions on Audio, Speech and Language Processing
+IS  - 
+SN  - 2998-4173
+VO  - 34
+VL  - 34
+JA  - IEEE Transactions on Audio, Speech and Language Processing
+Y1  - 2026
+AB  - Pre-trained audio models excel at detecting acoustic patterns in auscultation sounds but often fail to grasp their clinical significance, limiting their use and performance in diagnostic tasks. To bridge this gap, we introduce AcuLa (Audio–Clinical Understanding via Language Alignment), a lightweight post-training framework that instills semantic understanding into any audio encoder by aligning it with a medical language model, which acts as a “semantic teacher.” To enable alignment at scale, we construct a large-scale dataset by leveraging off-the-shelf large language models to translate the rich, structured metadata accompanying existing audio recordings into coherent clinical reports. Our alignment strategy combines a representation-level contrastive objective with a self-supervised modeling, ensuring that the model learns clinical semantics while preserving fine-grained temporal cues. AcuLa achieves state-of-the-art results across 18 diverse cardio-respiratory tasks from 10 different datasets, improving the mean AUROC on classification benchmarks from 0.68 to 0.79 and, on the most challenging COVID-19 cough detection task, boosting the AUROC from 0.55 to 0.89. Our work demonstrates that this audio-language alignment transforms purely acoustic models into clinically-aware diagnostic tools, establishing a new paradigm for infusing clinical-language semantics into audio representations for audio-based health monitoring.
+ER  - 
+
+TY  - CONF
+TI  - Weighted Cross-Entropy Loss Based Respiratory Diseases Classification
+T2  - 2025 7th International Conference on Electrical Information and Communication Technology (EICT)
+SP  - 1
+EP  - 6
+AU  - K. Fatema
+AU  - M. A. Habib
+PY  - 2025
+KW  - Adaptation models
+KW  - Visualization
+KW  - Pandemics
+KW  - Lungs
+KW  - Pulmonary diseases
+KW  - Stethoscope
+KW  - Transformers
+KW  - Time-domain analysis
+KW  - Medical diagnostic imaging
+KW  - Spectrogram
+KW  - ICBHI
+KW  - AST
+KW  - Customized Loss
+KW  - Spectrogram
+KW  - Augmentation
+DO  - 10.1109/EICT68394.2025.11355630
+JO  - 2025 7th International Conference on Electrical Information and Communication Technology (EICT)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 7th International Conference on Electrical Information and Communication Technology (EICT)
+Y1  - 18-20 Dec. 2025
+AB  - I. Respiratory sounds contain critical diagnostic information for the early identification of severe lung diseases. The COVID-19 pandemic has amplified the demand for contactless healthcare solutions enabled by electronic stethoscopes. Consequently, advanced deep-learning models have been developed to aid in diagnosing lung conditions. However, these efforts face challenges due to the limited availability of medical data. In this research, we show that pre-trained models on extensive visual and audio datasets can be effectively adapted for respiratory sound classification. We have employed labelaware concatenation in this task effectively to address class imbalance. We further applied a customized loss function to effectively distinguish between all classes. Additionally, to address the class imbalance present in the ICBHI 2017 [1] dataset, data augmentation techniques are employed in both time and frequency domain. Our method achieves 92.78% score that outperforms all the previous work.
+ER  - 
+
+TY  - CONF
+TI  - Breathing Sound Segmentation and Detection Using Transfer Learning Techniques on an Attention-Based Encoder-Decoder Architecture
+T2  - 2020 42nd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)
+SP  - 754
+EP  - 759
+AU  - C. -H. Hsiao
+AU  - T. -W. Lin
+AU  - C. -W. Lin
+AU  - F. -S. Hsu
+AU  - F. Y. -S. Lin
+AU  - C. -W. Chen
+AU  - C. -M. Chung
+PY  - 2020
+KW  - Lung
+KW  - Diseases
+KW  - Task analysis
+KW  - Spectrogram
+KW  - Decoding
+KW  - Image segmentation
+DO  - 10.1109/EMBC44109.2020.9176226
+JO  - 2020 42nd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)
+IS  - 
+SN  - 2694-0604
+VO  - 
+VL  - 
+JA  - 2020 42nd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)
+Y1  - 20-24 July 2020
+AB  - This paper focuses on the use of an attention-based encoder-decoder model for the task of breathing sound segmentation and detection. This study aims to accurately segment the inspiration and expiration of patients with pulmonary diseases using the proposed model. Spectrograms of the lung sound signals and labels for every time segment were used to train the model. The model would first encode the spectrogram and then detect inspiratory or expiratory sounds using the encoded image on an attention-based decoder. Physicians would be able to make a more precise diagnosis based on the more interpretable outputs with the assistance of the attention mechanism. The respiratory sounds used for training and testing were recorded from 22 participants using digital stethoscopes or anti-noising microphone sets. Experimental results showed a high 92.006% accuracy when applied 0.5 second time segments and ResNet101 as encoder. Consistent performance of the proposed method can be observed from ten-fold cross-validation experiments.
+ER  - 
+
+TY  - JOUR
+TI  - Algorithms for Automatic Analysis and Classification of Heart Sounds–A Systematic Review
+T2  - IEEE Access
+SP  - 8316
+EP  - 8345
+AU  - A. K. Dwivedi
+AU  - S. A. Imtiaz
+AU  - E. Rodriguez-Villegas
+PY  - 2019
+KW  - Heart
+KW  - Systematics
+KW  - Feature extraction
+KW  - Databases
+KW  - Biomedical monitoring
+KW  - Monitoring
+KW  - Classification algorithms
+KW  - Segmentation
+KW  - feature extraction
+KW  - classification
+KW  - heart sounds databases
+KW  - wearable cardiac monitoring
+KW  - heart sounds analysis
+DO  - 10.1109/ACCESS.2018.2889437
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 7
+VL  - 7
+JA  - IEEE Access
+Y1  - 2019
+AB  - Cardiovascular diseases currently pose the highest threat to human health around the world. Proper investigation of the abnormalities in heart sounds is known to provide vital clinical information that can assist in the diagnosis and management of cardiac conditions. However, despite significant advances in the development of algorithms for automated classification and analysis of heart sounds, the validity of different approaches has not been systematically reviewed. This paper provides an in-depth systematic review and critical analysis of all the existing approaches for automatic identification and classification of the heart sounds. All statements on the Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2009 Checklist were followed and addressed thoroughly to maintain the quality of the accounted systematic review. Out of 1347 research articles available in the academic databases from 1963 to 2018, 117 peer-reviewed articles were found to fall under the search and selection criteria of this paper. Amongst them: 53 articles are focused on segmentation, 72 of the studies are related to the feature extraction approaches and 88 to classification, and 56 reported on the databases and heart sounds acquisition. From this review, it is clear that, although a lot of research has been done in the field of automated analysis, there is still some work to be done to develop robust methods for identification and classification of various events in the cardiac cycle so that this could be effectively used to improve the diagnosis and management of cardiovascular diseases in combination with the wearable mobile technologies.
+ER  - 
+
+TY  - CONF
+TI  - Comparative Analysis of Sampling Rate and Bandpass Filtering on STFT-Based Pneumonia Classification Using Fine-Tuned ResNet50 and VGG16
+T2  - 2026 13th International Conference on Information Technology, Computer, and Electrical Engineering (ICITACEE)
+SP  - 88
+EP  - 93
+AU  - K. T. Agustina
+AU  - O. S. Souraya
+AU  - D. Zulherman
+PY  - 2026
+KW  - Modeling
+KW  - Pneumonia
+KW  - Lungs
+KW  - Printing
+KW  - Accuracy
+KW  - Recording
+KW  - Filtering
+KW  - Timing
+KW  - Band-pass filters
+KW  - Convolutional neural networks
+KW  - convolutional neural network
+KW  - fine-tuning
+KW  - lung sounds
+KW  - pneumonia detection
+KW  - ResNet50
+KW  - short-time Fourier transform
+KW  - transfer learning
+KW  - VGG16
+DO  - 10.1109/ICITACEE71297.2026.11792428
+JO  - 2026 13th International Conference on Information Technology, Computer, and Electrical Engineering (ICITACEE)
+IS  - 
+SN  - 2996-1300
+VO  - 
+VL  - 
+JA  - 2026 13th International Conference on Information Technology, Computer, and Electrical Engineering (ICITACEE)
+Y1  - 9-11 Sept. 2026
+AB  - Automated pneumonia detection from lung sounds has attracted growing interest as a potential aid for clinical settings with limited diagnostic infrastructure. This study evaluates 28 experimental configurations combining seven preprocessing setups that vary in sampling rate (2,000-16,000 Hz) and bandpass filter bandwidth (100-900 Hz and 100-2,000 Hz), with Short-Time Fourier Transform (STFT) spectrograms and a two-phase transfer learning strategy applied to ResNet50 and VGG16. On a public dataset of 1,555 lung sound samples, wideband filtering (100-2,000 Hz) consistently outperformed narrowband filtering (100-900 Hz) by up to 3.21% in classification accuracy, suggesting that critical diagnostic features reside within the 900-2,000 Hz range. A sampling rate of 8,000 Hz achieved performance comparable to 16,000 Hz at lower computational cost, and Phase 2 fine-tuning improved accuracy in most configurations by up to +5.47%, with one exception showing a marginal decrease. The optimal configuration, E4-ResNet50-Phase 2 (8,000 Hz sampling rate, 100-2,000 Hz bandpass), achieved a peak accuracy of 98.39% and an AUC-ROC of 99.45% on this dataset, indicating potential for further development toward non-invasive pneumonia screening.
+ER  - 
+
+TY  - CONF
+TI  - Evaluation of Mel-Frequency Cepstrum for Wheeze Analysis
+T2  - 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+SP  - 4686
+EP  - 4689
+AU  - R. X. A. Pramono
+AU  - S. A. Imtiaz
+AU  - E. Rodriguez-Villegas
+PY  - 2019
+KW  - Mel frequency cepstral coefficient
+KW  - Histograms
+KW  - Sensitivity
+KW  - Respiratory system
+KW  - Diseases
+KW  - Training
+KW  - Monitoring
+KW  - Lung sound
+KW  - wheeze
+KW  - Mel-frequency cepstral coefficient
+KW  - classification
+KW  - low-complexity
+DO  - 10.1109/EMBC.2019.8857848
+JO  - 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+IS  - 
+SN  - 1558-4615
+VO  - 
+VL  - 
+JA  - 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+Y1  - 23-27 July 2019
+AB  - Monitoring of wheezes is an integral part of managing Chronic Respiratory Diseases such as asthma and Chronic Obstructive Pulmonary Disease (COPD). Recently, there is a growing interest in automatic detection of wheezes and the use of Mel-Frequency Cepstral Coefficients (MFCC) have been shown to achieve encouraging detection performance. While the successful use of MFCC for identifying wheezes has been demonstrated, it is not clear which MFCC coefficients are actually useful for detecting wheezes. The objective of this paper is to characterize and study the effectiveness of individual coefficients in discriminating between wheezes and normal respiratory sounds. The coefficients have been evaluated in terms of histogram dissimilarity and linear separability. Further, a comparison between the use of single coefficient against other combinations of coefficients is also presented. The results demonstrate MFCC-2 coefficient to be significantly more effective than all the other coefficients in discriminating between wheezes and normal respiratory sounds sampled at 8000 Hz.
+ER  - 
+
+TY  - CONF
+TI  - The Use of ANN in the Sound Detection of Lung Diseases: Example of COPD, Asthma, Pneumonia
+T2  - 2023 31st Signal Processing and Communications Applications Conference (SIU)
+SP  - 1
+EP  - 4
+AU  - A. Ö. Türkçetin
+AU  - T. Koç
+AU  - Ş. Çilekar
+PY  - 2023
+KW  - Artificial neural networks
+KW  - Spectrogram
+KW  - Mel frequency cepstral coefficient
+KW  - Feature extraction
+KW  - COVID-19
+KW  - Heart
+KW  - Training
+KW  - Artificial Neural Network (ANN)
+KW  - Sound Signal
+KW  - Lung Diseases
+DO  - 10.1109/SIU59756.2023.10223781
+JO  - 2023 31st Signal Processing and Communications Applications Conference (SIU)
+IS  - 
+SN  - 2165-0608
+VO  - 
+VL  - 
+JA  - 2023 31st Signal Processing and Communications Applications Conference (SIU)
+Y1  - 5-8 July 2023
+AB  - In the age of digital technology, there is a great interest in artificial intelligence-based disease diagnosis algorithms. There are many image-based studies, especially for lung diseases. Cardiovascular and respiratory diseases are the world's top two causes of death according to the World Health Organization. For this reason, for the diagnosis of these diseases, there is a need for systems with a high accuracy rate, as well as reliable and fast-responding systems. In addition to image-based diagnoses, it is possible to diagnose diseases with audio signals. In the study, three data sets, cough, breath, and /a/ sound, were collected from patients hospitalized in the ward who was diagnosed with Asthma, COPD, and Pneumonia, the characteristics of the sound signals were extracted and then a spectrogram image was created. Artificial neural network (ANN) model training was performed on the sound signals whose features were extracted. As a result of the ANN model training, it has been verified with the graphics that any user gives high accuracy in detecting the disease with cough, breath, and /a/ sound.
+ER  - 
+
+TY  - CONF
+TI  - SpiroConfidence: Determining the Validity of Smartphone Based Spirometry Using Machine Learning
+T2  - 2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+SP  - 5499
+EP  - 5502
+AU  - V. Viswanath
+AU  - J. Garrison
+AU  - S. Patel
+PY  - 2018
+KW  - Logic gates
+KW  - Neural networks
+KW  - Convolution
+KW  - Boosting
+KW  - Computational modeling
+KW  - Forestry
+DO  - 10.1109/EMBC.2018.8513516
+JO  - 2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+IS  - 
+SN  - 1558-4615
+VO  - 
+VL  - 
+JA  - 2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+Y1  - 18-21 July 2018
+AB  - Prior work has shown that smartphone spirometry can effectively measure lung function using the phone’s built-in microphone and could one day play a critical role in making spirometry more usable, accessible, and cost-effective. Although traditional spirometry is performed with the guidance of a medical expert, smartphone spirometry lacks the ability to provide the patient feedback or guarantee the quality of a patient’s spirometry efforts. Smartphone spirometry is particularly susceptible to poorly performed efforts because any sounds in the environment (e.g., a person’s voice) or mistakes in the effort (e.g., coughs or short breaths) can invalidate the results. We introduce two approaches to analyze and estimate the quality of smartphone spirometry efforts. A gradient boosting model achieves 98.2% precision and 86.6% recall identifying invalid efforts when given expert tuned audio features, while a Gated-Convolutional Recurrent Neural Network achieves 98.3% precision and 88.0% recall and automatically develops patterns from a Mel-spectrogram, a more general audio feature.
+ER  - 
+
+TY  - JOUR
+TI  - Prediction of Larynx Function Using Multichannel Surface EMG Classification
+T2  - IEEE Transactions on Medical Robotics and Bionics
+SP  - 1032
+EP  - 1039
+AU  - J. McNulty
+AU  - K. de Jager
+AU  - H. T. Lancashire
+AU  - J. Graveston
+AU  - M. Birchall
+AU  - A. Vanhoestenberghe
+PY  - 2021
+KW  - Larynx
+KW  - Muscles
+KW  - Electromyography
+KW  - Pattern recognition
+KW  - Speech
+KW  - Artificial larynx
+KW  - coughing
+KW  - total laryngectomy
+KW  - pattern recognition
+KW  - speech
+KW  - surface electromyography (sEMG)
+KW  - swallowing
+DO  - 10.1109/TMRB.2021.3122966
+JO  - IEEE Transactions on Medical Robotics and Bionics
+IS  - 4
+SN  - 2576-3202
+VO  - 3
+VL  - 3
+JA  - IEEE Transactions on Medical Robotics and Bionics
+Y1  - Nov. 2021
+AB  - Total laryngectomy (TL) affects critical functions such as swallowing, coughing and speaking. An artificial, bioengineered larynx (ABL), operated via myoelectric signals, may improve quality of life for TL patients. To evaluate the efficacy of using surface electromyography (sEMG) as a control signal to predict instances of swallowing, coughing and speaking, sEMG was recorded from submental, intercostal and diaphragm muscles. The cohort included TL and control participants. Swallowing, coughing, speaking and movement actions were recorded, and a range of classifiers were investigated for prediction of these actions. Our algorithm achieved F1-scores of 76.0 ± 4.4% (swallows), 93.8 ± 2.8% (coughs) and 70.5 ± 5.4% (speech) for controls, and 67.7 ± 4.4% (swallows), 71.0 ± 9.1% (coughs) and 78.0 ± 3.8% (speech) for TLs, using a random forest (RF) classifier. 75.1 ± 6.9% of swallows were detected within 500 ms of onset in the controls, and 63.1 ± 6.1% in TLs. sEMG can be used to predict critical larynx movements, although a viable ABL requires improvements. Results are particularly encouraging as they encompass a TL cohort. An ABL could alleviate many challenges faced by laryngectomees. This study represents a promising step toward realising such a device.
+ER  - 
+
+TY  - CONF
+TI  - Adventitious Pulmonary Sound Detection: Leveraging SHAP Explanations and Gradient Boosting Insights
+T2  - 2024 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+SP  - 1
+EP  - 4
+AU  - S. Shokouhmand
+AU  - M. M. Rahman
+AU  - M. Faezipour
+AU  - S. Bhatt
+PY  - 2024
+KW  - Sensitivity
+KW  - Lungs
+KW  - Telemedicine
+KW  - Pulmonary diseases
+KW  - Stethoscope
+KW  - Feature extraction
+KW  - Boosting
+KW  - Recording
+KW  - Mel frequency cepstral coefficient
+KW  - Monitoring
+KW  - Pulmonary sounds
+KW  - Gradient Boosting
+KW  - SHAP values
+KW  - signal features
+DO  - 10.1109/EMBC53108.2024.10782292
+JO  - 2024 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+IS  - 
+SN  - 2694-0604
+VO  - 
+VL  - 
+JA  - 2024 46th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)
+Y1  - 15-19 July 2024
+AB  - Pulmonary illnesses are annually reported as highly prevalent. Patient outcomes can, however, be improved through the aid of automated processes for early diagnoses. This study aims to develop an automated method with a comprehensive explanation for diagnosing underlying adventitious sounds in respiratory diseases. For this purpose, stethoscope audio signal recordings are initially segmented to merely include either normal or adventitious sounds such as wheezing and crackling. A comprehensive feature set representing the temporal and spectral dynamics in the respiratory events is extracted to identify the respiratory condition. An extreme gradient-based boosting (XGBoost) model is used and evaluated on the ICBHI 2017 dataset recordings based on a five-fold cross-validation approach. To further increase the model explainability, shapley values are calculated and analyzed. Our predictive method suggests specificity, sensitivity, and ICBHI scores of 94.57%, 77.96%, and 86.27%, respectively, demonstrating superior results, outperforming the state-of-the-art techniques. It is also concluded that Mel-frequency cepstral coefficients (MFCC), spectral centroid, zero crossing rate, and signal intensity are the most consistent discriminating features within the adventitious sounds. Clinical relevance— This work contributes to the development of advanced smart digital stethoscopes and respiratory monitoring systems that can be used in clinical, telemedicine and personalized healthcare settings for early detection of breathing disorders or pulmonary conditions.
+ER  - 
+
+TY  - CONF
+TI  - SynergyNet: A Personalized Multimodal and Edge-Enabled System for Home-Based Sleep Apnea Screening
+T2  - 2026 International Conference on Data Science and Business Systems (ICDSBS)
+SP  - 1
+EP  - 7
+AU  - R. Swathika
+AU  - N. Radha
+AU  - S. J
+AU  - P. R
+PY  - 2026
+KW  - Modeling
+KW  - Triples (Data structure)
+KW  - Sleep apnea
+KW  - Printing
+KW  - Windows
+KW  - Equations
+KW  - Wearable devices
+KW  - Signal detection
+KW  - Feature extraction
+KW  - Recording
+KW  - Sleep Apnea Detection
+KW  - Multimodal Deep Learning
+KW  - Respiratory Sound Analysis
+KW  - SpO2 Monitoring
+KW  - Personalized Machine Learning
+KW  - Edge Computing
+KW  - ESP32
+KW  - On-Device Feature Extraction
+KW  - Wearable Health Monitoring
+KW  - Apnea–Hypopnea Index (AHI)
+DO  - 10.1109/ICDSBS69077.2026.11634773
+JO  - 2026 International Conference on Data Science and Business Systems (ICDSBS)
+IS  - 
+SN  - 
+VO  - 3
+VL  - 3
+JA  - 2026 International Conference on Data Science and Business Systems (ICDSBS)
+Y1  - 5-6 May 2026
+AB  - Sleep apnea is a common sleep disorder characterized by recurrent interruptions in breathing during sleep, which may lead to severe cardiovascular and neurological complications if left untreated. Conventional diagnosis using in-lab polysomnography (PSG) is accurate but expensive, intrusive, and unsuitable for large-scale screening. This work proposes a multimodal sleep apnea detection framework that combines respiratory audio and peripheral oxygen saturation (SpO2) signals with a personalized deep learning architecture and an energy-efficient edge device. The proposed model, SynergyNet, employs dedicated encoders for respiratory sounds and SpO2 signals followed by multimodal feature fusion and an auxiliary reconstruction branch to enhance physiologically meaningful representations. A personalization strategy based on Leave-One-Subject-Out evaluation adapts the population model to individual subjects using baseline recordings, while a contamination-aware gating mechanism prevents unsafe adaptation when baseline data contain pathological events. In addition, a wearable edge device built around an ESP32 microcontroller enables synchronized acquisition of respiratory audio and SpO2 signals with on-device feature extraction. On APSAA (n=32), safe personalization reduces per-subject AHI estimation error relative to a population-only model, while the edge implementation supports efficient long-duration monitoring suitable for home-based screening, not diagnostic replacement of PSG.
+ER  - 
+
+TY  - JOUR
+TI  - REM-Net: MEMS-Based Synchronized PCG-ECG Analysis Framework for High-Precision CAD Diagnosis
+T2  - IEEE Transactions on Instrumentation and Measurement
+SP  - 1
+EP  - 12
+AU  - F. Chen
+AU  - R. Wang
+AU  - P. Shi
+AU  - C. Ma
+AU  - G. Wang
+AU  - X. Wang
+AU  - G. Zhang
+AU  - J. Cui
+PY  - 2025
+KW  - Phonocardiography
+KW  - Electrocardiography
+KW  - Synchronization
+KW  - Diseases
+KW  - Arteries
+KW  - Recording
+KW  - Stethoscope
+KW  - Solid modeling
+KW  - Sensors
+KW  - Micromechanical devices
+KW  - Coronary artery disease (CAD)
+KW  - early detection
+KW  - high-precision signal acquisition
+KW  - micro-electromechanical system (MEMS)
+KW  - multimodal deep learning
+KW  - synchronized phonocardiogram–electrocardiogram (PCG-ECG) analysis
+DO  - 10.1109/TIM.2025.3588969
+JO  - IEEE Transactions on Instrumentation and Measurement
+IS  - 
+SN  - 1557-9662
+VO  - 74
+VL  - 74
+JA  - IEEE Transactions on Instrumentation and Measurement
+Y1  - 2025
+AB  - Early detection of coronary artery disease (CAD) demands both high-fidelity signal acquisition and sophisticated analysis methods to capture subtle cardiac abnormalities. Traditional approaches face challenges in achieving precise synchronization and maintaining signal quality across different modalities. We address these limitations by introducing a high-sensitivity micro-electromechanical systems (MEMSs)-based synchronous auscultation system that enables unprecedented precision in simultaneous phonocardiogram–electrocardiogram (PCG-ECG). The MEMS sensors, featuring superior sensitivity, low noise floor, and excellent frequency response, capture detailed cardiac acoustic and electrical signals with minimal distortion and precise temporal alignment. Building upon this high-quality signal acquisition foundation, we propose ResNet18-Encoder-MCA (REM-Net), an innovative deep-learning framework that integrates ResNet18-based feature extraction with a mutual-cross-attention (MCA) mechanism to fully exploit the rich, synchronized cardiac information. Extensive experiments demonstrate that our MEMS-enabled approach achieves exceptional performance, with 98.81% accuracy (Acc) and 98.83% F1 Score on our collected data. The framework’s robustness is further validated on the 2016 PhysioNet/CinC Challenge dataset, achieving 99.05% Acc and 98.79% F1 Score. These results demonstrate that the combination of high-precision MEMS-based signal acquisition and advanced deep-learning analytics not only advances the state-of-the-art (SOTA) in CAD diagnosis but also provides a reliable, noninvasive, and cost-effective solution for clinical applications. Our approach represents a significant step forward in early CAD screening, where the superior signal quality enabled by MEMS technology proves crucial for accurate diagnosis.
+ER  - 
+
+TY  - CONF
+TI  - Respiratory Disease Classification Using Audio Data: A Multi-Model Machine Learning Approach
+T2  - 2025 6th International Conference on Computers and Artificial Intelligence Technology (CAIT)
+SP  - 45
+EP  - 50
+AU  - H. Li
+AU  - W. Feng
+AU  - L. Zhao
+AU  - F. Gu
+PY  - 2025
+KW  - Accuracy
+KW  - Pneumonia
+KW  - Databases
+KW  - Pulmonary diseases
+KW  - Computer architecture
+KW  - Transformers
+KW  - Acoustics
+KW  - Recording
+KW  - Random forests
+KW  - Long short term memory
+KW  - Machine Learning
+KW  - Respiratory Disease
+KW  - Audio Classification
+KW  - Artificial Intelligence
+DO  - 10.1109/CAIT68620.2025.11424755
+JO  - 2025 6th International Conference on Computers and Artificial Intelligence Technology (CAIT)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 6th International Conference on Computers and Artificial Intelligence Technology (CAIT)
+Y1  - 12-14 Dec. 2025
+AB  - Respiratory disease presents major global health challenges, and its early detection could save numerous lives, prompting the demand for accurate and non-intrusive diagnostic methods. This study presents a multi-model machine learning framework for classifying respiratory diseases (COPD, Bronchiolitis, Pneumonia, URTI, and Healthy) using audio data from the Respiratory Sound Database. We extract Mel frequency cepstral coefficients (MFCCs) and apply data augmentation to address class imbalance. We propose a novel hybrid model, ConvMambda, and compare its performance against other popular classification models, including 1D CNN, random forest, SVM, and LSTM. The ConvMamba model achieves the highest test accuracy (90.77%) and macro F1-score (0.8932), outperforming 1D-CNN (90% accuracy) and random forest (82% accuracy), SVM (68% accuracy), and LSTM (68% accuracy). We analyze the performance across classes, highlighting challenges with minority classes (Bronchiolitis, URTI) and propose strategies to mitigate imbalance. Our findings demonstrate the potential of audio-based diagnostics, with the ConvMamba model offering the superior performance for respiratory diseases classification.
+ER  - 
+
+TY  - CONF
+TI  - Heart and lung sounds based events classification
+T2  - 2016 Global Medical Engineering Physics Exchanges/Pan American Health Care Exchanges (GMEPE/PAHCE)
+SP  - 1
+EP  - 6
+AU  - P. Mayorga
+AU  - J. Valdez
+AU  - C. Druzgalski
+AU  - V. Zeljkovic
+PY  - 2016
+KW  - Hidden Markov models
+KW  - Principal component analysis
+KW  - Mel frequency cepstral coefficient
+KW  - Heart
+KW  - Lungs
+KW  - Medical services
+KW  - bioacoustics
+KW  - cardiopulmonary
+KW  - diagnosis
+KW  - heart sounds
+KW  - lung sounds
+DO  - 10.1109/GMEPE-PAHCE.2016.7504614
+JO  - 2016 Global Medical Engineering Physics Exchanges/Pan American Health Care Exchanges (GMEPE/PAHCE)
+IS  - 
+SN  - 2327-817X
+VO  - 
+VL  - 
+JA  - 2016 Global Medical Engineering Physics Exchanges/Pan American Health Care Exchanges (GMEPE/PAHCE)
+Y1  - 4-9 April 2016
+AB  - The acoustic signatures reflecting cardiopulmonary system operation contain complex but quantifiable essential diagnostic signs. Overall, these indicators encompass inspiratory and expiratory lung sounds, S1, S2, and other heart sounds with embedded peculiar signals of diverse disease conditions. Therefore, different pattern recognition techniques including among them Gaussian Mixed Models (GMM) and Hidden Markov Models (HMM), and representation of the data in terms of acoustic features vectors, which were utilized in this project, offer useful tool for these events classification. In particular, this paper demonstrates a set of classification schemes for lung and heart sounds with the aim of increasing recognition efficiency. The results achieved in the events classification (inspiration, expiration) with HMM models were 65%, and further improved by applying Principal Component Analysis (PCA) on Mel Frequency Cepstral Coefficients (MFCC), up to 88%. In Quartiles case, the results were improved from 78% to 82%. Thus, PCA improves the results when the noise is present, but Linear Discriminant Analysis (LDA) did not show this advantage. These classification outcomes drive the implementation of events quantification techniques, and also the implementation of automated auscultation for enhanced medical diagnosis.
+ER  - 
+
+TY  - CONF
+TI  - Retracted: Transfer Learning Aided Classification of Lung Sounds-Wheezes and Crackles
+T2  - 2021 5th International Conference on Computing Methodologies and Communication (ICCMC)
+SP  - 1260
+EP  - 1266
+AU  - R. Shethwala
+AU  - S. Pathar
+AU  - T. Patel
+AU  - P. Barot
+PY  - 2021
+DO  - 10.1109/ICCMC51019.2021.9418310
+JO  - 2021 5th International Conference on Computing Methodologies and Communication (ICCMC)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2021 5th International Conference on Computing Methodologies and Communication (ICCMC)
+Y1  - 8-10 April 2021
+AB  - Nowadays, Lung diseases are the most life-threatening disease. In maximum belongings of lung disease are noticed once the illness is in the progressive stage, detection of lung disease can be supportive in to cure in early stages. Nowadays, advancement in technology plays an important role in healthcare. By using electronic stethoscopes, the lung sounds of the patients are recorded. Lung sounds carry important information related to lung diagnosis. The need for identifying lung disease using lung sounds is an active research area in the field of the healthcare domain. Transfer learning plays an important role in the medical system. Here, research paper represents various Machine Learning and Transfer learning approaches for the lung sounds classification. Further, Transfer learning model, the classification will be done on the basis of the RESNET-50 deep network and Mel spectrogram of lung sound signals. These classification models achieve 80% accuracy in lung sounds-wheezes and crackles classification which can be use lung disease diagnosis for future research.
+ER  - 
+
+TY  - CONF
+TI  - Detecting Patient and Healthy People’s Personalized Breathing Patterns with Few-Shot Learning
+T2  - 2025 International Conference on Machine Learning and Applications (ICMLA)
+SP  - 1080
+EP  - 1085
+AU  - M. V. Shetty
+AU  - J. Springer
+AU  - S. Vhaduri
+AU  - Z. Hass
+AU  - J. Huber
+AU  - B. H. Rosen
+AU  - J. A. Coddington
+PY  - 2025
+KW  - Internet of Things
+KW  - Communication systems
+KW  - Internet
+KW  - Protocols
+KW  - HTTP
+KW  - Wireless sensor networks
+KW  - Body sensor networks
+KW  - High frequency
+KW  - Mobile communication
+KW  - Pixel
+KW  - Audio
+KW  - Breathing
+KW  - COPD
+KW  - COVID-19
+KW  - Episodic Learning
+KW  - Few-Shot Learning
+KW  - Healthy
+KW  - Personalized
+KW  - Prototypical Networks
+KW  - Spectrogram Analysis
+DO  - 10.1109/ICMLA66185.2025.00166
+JO  - 2025 International Conference on Machine Learning and Applications (ICMLA)
+IS  - 
+SN  - 1946-0759
+VO  - 
+VL  - 
+JA  - 2025 International Conference on Machine Learning and Applications (ICMLA)
+Y1  - 3-5 Dec. 2025
+AB  - Analysis of respiratory sounds, such as coughing and breathing, has emerged as a promising non-invasive approach for the early detection of pulmonary conditions, including COVID-19 and chronic obstructive pulmonary disease (COPD), as well as for managing treatment plans. In this work, we explore audio-based classification of respiratory conditions in terms of breathing patterns using the few-shot learning approach that requires only a few samples to develop models. We experimented with three publicly available datasets of audio recordings of breathing patterns of healthy people and patients with COVID-19 or COPD. Through a detailed evaluation using three types of audio features commonly employed for audio event classification, with varying embedding dimensions and shot numbers, we found that Mel-Frequency Cepstral Coefficients (MFCCs) with 20 embedding dimensions can achieve an average accuracy of around 85% using only 10 shots when classifying the breathing patterns obtained from the three datasets. These findings highlight the potential for developing audio-based screening tools that require only a few samples, which can be utilized for public health diagnostics.
+ER  - 
+
+TY  - CONF
+TI  - Spectral Analysis of AVF Signals for Early Dysfunction Detection: Towards AI-Based Home Monitoring
+T2  - 2025 International Workshop on Biomedical Applications, Technologies and Sensors (BATS)
+SP  - 64
+EP  - 68
+AU  - R. Liguori
+AU  - G. Longo
+AU  - L. Di Benedetto
+AU  - G. D. Licciardo
+AU  - J. Centracchio
+AU  - S. Parlato
+AU  - E. Cinotti
+AU  - E. Andreozzi
+AU  - F. Bonavolontà
+AU  - A. Liccardo
+AU  - P. Zamboli
+AU  - M. Punzi
+AU  - G. Capolongo
+PY  - 2025
+KW  - Vibrations
+KW  - Time-frequency analysis
+KW  - Fast Fourier transforms
+KW  - Signal processing algorithms
+KW  - Feature extraction
+KW  - Real-time systems
+KW  - Biomedical monitoring
+KW  - Spectral analysis
+KW  - Monitoring
+KW  - Spectrogram
+KW  - AI-based diagnosis
+KW  - AVF stenosis
+KW  - real-time monitoring
+KW  - signal processing
+KW  - time-frequency analysis
+DO  - 10.1109/BATS67559.2025.11336165
+JO  - 2025 International Workshop on Biomedical Applications, Technologies and Sensors (BATS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 International Workshop on Biomedical Applications, Technologies and Sensors (BATS)
+Y1  - 27-28 Oct. 2025
+AB  - Arteriovenous fistula (AVF) dysfunction is a critical complication in hemodialysis patients, often requiring timely intervention to avoid severe clinical consequences. This work presents a signal processing pipeline based on spectral analysis for early detection of AVF dysfunction, using acoustic signals recorded via a portable, wearable acquisition system. The custom-designed sensor platform captures mechanical vibrations from the AVF site, enabling the collection of real-world vascular signals in both stenotic and non-stenotic conditions. The signals are analyzed using deterministic techniques, including Fast Fourier Transform (FFT), Short-Time Fourier Transform (STFT), and Mel spectrograms, from which twelve frequency-domain features are extracted and evaluated. Results indicate that features such as Area Under the Curve (AUC), f95, and skewness show strong discriminatory power between pathological and healthy cases. These findings demonstrate the feasibility of lightweight, embedded-compatible algorithms for future integration into AI-based, real-time monitoring platforms. The proposed approach lays the groundwork for continuous, at-home AVF monitoring through wearable biomedical technologies.
+ER  - 
+
+TY  - CONF
+TI  - Generation or Replication: Auscultating Audio Latent Diffusion Models
+T2  - ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+SP  - 1156
+EP  - 1160
+AU  - D. Bralios
+AU  - G. Wichern
+AU  - F. G. Germain
+AU  - Z. Pan
+AU  - S. Khurana
+AU  - C. Hori
+AU  - J. L. Roux
+PY  - 2024
+KW  - Training
+KW  - Measurement
+KW  - Analytical models
+KW  - Databases
+KW  - Training data
+KW  - Medical services
+KW  - Vectors
+KW  - audio latent diffusion model
+KW  - audio synthesis
+KW  - memorization
+KW  - acoustic similarity
+DO  - 10.1109/ICASSP48485.2024.10447705
+JO  - ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+IS  - 
+SN  - 2379-190X
+VO  - 
+VL  - 
+JA  - ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+Y1  - 14-19 April 2024
+AB  - The introduction of audio latent diffusion models possessing the ability to generate realistic sound clips on demand from a text description has the potential to revolutionize how we work with audio. In this work, we make an initial attempt at understanding the inner workings of audio latent diffusion models by investigating how their audio outputs compare with the training data, similar to how a doctor auscultates a patient by listening to the sounds of their organs. Using text-to-audio latent diffusion models trained on the AudioCaps dataset, we systematically analyze memorization behavior as a function of training set size. We also evaluate different retrieval metrics for evidence of training data memorization, finding the similarity between mel spectrograms to be more robust in detecting matches than learned embedding vectors. In the process of analyzing memorization in audio latent diffusion models, we also discover a large amount of duplicated audio clips within the AudioCaps database.
+ER  - 
+
+TY  - CONF
+TI  - Multi-Modal AI Personal Health Risk Prediction and Early Alert System
+T2  - 2025 4th International Conference on Automation, Computing and Renewable Systems (ICACRS)
+SP  - 775
+EP  - 782
+AU  - A. B. Abraham
+AU  - R. Kumar J S
+AU  - N. V. Babu
+AU  - R. Golden Nancy
+PY  - 2025
+KW  - Accuracy
+KW  - Sensitivity
+KW  - Acoustics
+KW  - Reliability
+KW  - Artificial intelligence
+KW  - Biomedical monitoring
+KW  - Stress
+KW  - Monitoring
+KW  - Spectrogram
+KW  - Diseases
+KW  - Multi-modal AI
+KW  - Health risk prediction
+KW  - Early alert system
+KW  - Medical data fusion
+KW  - Preventive healthcare
+DO  - 10.1109/ICACRS67045.2025.11324147
+JO  - 2025 4th International Conference on Automation, Computing and Renewable Systems (ICACRS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 4th International Conference on Automation, Computing and Renewable Systems (ICACRS)
+Y1  - 10-12 Dec. 2025
+AB  - The study presents a Multi-Modal AI Personal Health Risk Prediction and Early Alert System that integrates diverse health indicators to enable proactive disease management. The framework combines structured clinical data, cough acoustics, facial stress cues, and time-series wearable signals (heart-rate variability, SpO2, sleep, and activity) into a unified prediction pipeline. Each modality is processed with specialized models—ensemble methods for tabular variables, CNNs for cough spectrograms and facial imagery, and LSTM/1D-CNN architectures for wearable streams. The system targets five major health risks: heart disease, diabetes, stroke, stress, and cough-related respiratory illness. A decision module fuses per-modality outputs into personalized low, moderate, or high-risk alerts, supported by interpretability tools such as feature attribution, Grad-CAM, and temporal saliency, which are presented via a Streamlit dashboard. Experimental evaluation across all modalities demonstrates robust performance, achieving up to [94.2% accuracy / AUROC of 0.96 / sensitivity of 92.5 at fixed 5%FPR], while maintaining resilience to missing data and signal noise. The results confirm that the proposed system provides accurate, interpretable, and operationally reliable early warnings, offering a practical step toward continuous, AI-assisted personal health monitoring. The main objective of this study is to design and evaluate a unified, multi-modal AI framework that can accurately predict personal health risks by integrating clinical, acoustic, facial, and wearable data. The system aims to enhance early disease detection and promote preventive care through continuous, interpretable monitoring. Experimental findings show that the proposed model achieves up to 94.2% accuracy, an AUROC of 0.96, and a sensitivity of 92.5% at a 5% false-positive rate, confirming its potential for reliable real-world health risk prediction.
+ER  - 
+
+TY  - CONF
+TI  - Preliminary Diagnosis of COVID-19 using Speech Processing Techniques
+T2  - 2023 International Conference on Intelligent Systems for Communication, IoT and Security (ICISCoIS)
+SP  - 157
+EP  - 161
+AU  - N. Yerramsetty
+AU  - K. Deekshitha
+AU  - M. Mantrala
+AU  - Latha
+PY  - 2023
+KW  - COVID-19
+KW  - Pulmonary diseases
+KW  - Recording
+KW  - Naive Bayes methods
+KW  - Linear discriminant analysis
+KW  - Security
+KW  - Speech processing
+KW  - COVID-19
+KW  - speech samples
+KW  - MFCC
+KW  - Random Forest Classifier
+DO  - 10.1109/ICISCoIS56541.2023.10100482
+JO  - 2023 International Conference on Intelligent Systems for Communication, IoT and Security (ICISCoIS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2023 International Conference on Intelligent Systems for Communication, IoT and Security (ICISCoIS)
+Y1  - 9-11 Feb. 2023
+AB  - This project aims to devise an alternative for Coronavirus detection using various audio signals. The aim is to create a machine-learning model assisted by speech processing techniques that can be trained to distinguish symptomatic and asymptomatic Coronavirus cases. Here the features exclusive to the vocal cord of a person is used for covid detection. The procedure is to train the classifier using a data set containing data of people of various ages both infected and disease-free, including patients with comorbidities. We presented a machine learning-based Coronavirus classifier model that can separate Coronavirus positive or negative patients from cough, breathing, and speech recordings. The model was trained and evaluated using several machine learning classifiers such as Random Forest Classifier, Logistic Regression (LR), Decision Tree Classifier, k-nearest Neighbour (KNN), Naive Bayes Classifier, Linear Discriminant Analysis, and a neural network. This project helps track COVID-19 patients at a low cost using a non-contactable procedure and reduces the workload on testing centers.
+ER  - 
+
+TY  - JOUR
+TI  - Evolution of Electromyography Signal Analyses for Dysphagia Detection: Neurophysiological Foundations to AI-Driven Clinical Intelligence
+T2  - IEEE Access
+SP  - 187559
+EP  - 187581
+AU  - S. Soltany
+AU  - M. M. Khan
+AU  - N. Afsarimanesh
+AU  - S. Smart
+AU  - K. Bates
+AU  - T. Tan
+PY  - 2026
+KW  - Electromyography
+KW  - Muscles
+KW  - Surfaces
+KW  - Image sensors
+KW  - Modeling
+KW  - Reviews
+KW  - Licenses
+KW  - Monitoring
+KW  - Electrodes
+KW  - Silver
+KW  - Instrumentation and measurement
+KW  - electromyography
+KW  - surface EMG
+KW  - dysphagia
+KW  - neurorehabilitation
+KW  - medical diagnosis
+DO  - 10.1109/ACCESS.2026.3757372
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 14
+VL  - 14
+JA  - IEEE Access
+Y1  - 2026
+AB  - Electromyography (EMG) has been used in advancing the objective assessment, diagnosis, and rehabilitation of oropharyngeal dysphagia. This review provides a comprehensive, chronologically structured synthesis of EMG-based dysphagia research spanning nearly seven decades (1957–2026), documenting the evolution of EMG from an invasive neurophysiological research tool to an intelligent, AI-enabled clinical technology. Early investigations, conducted primarily before and during the 1980s, utilized intramuscular needle EMG to characterize the neurophysiological mechanisms of swallowing and elucidate the temporal coordination of pharyngeal musculature. The 1990s witnessed the integration of EMG with videofluoroscopy and manometry, facilitating the identification of clinically relevant dysphagia biomarkers, quantification of swallowing timing, and assessment of piecemeal deglutition. During the 2000s, advances in digital signal processing enabled the extraction of quantitative temporal, spectral, and time-frequency features using techniques such as Fast Fourier Transform (FFT), Root Mean Square (RMS) analysis, and wavelet-based methods. Between 2011 and 2016, multimodal sensing frameworks emerged, combining EMG with cervical auscultation, respiratory inductive plethysmography, and bioimpedance to support intelligent screening and diagnostic applications. From 2017 onward, research increasingly focused on wearable EMG systems and biofeedback-assisted rehabilitation platforms, enabling continuous monitoring and personalized neuroplasticity-based therapy. More recently, the period from 2020 to 2026 has been characterized by the emergence of disease-specific AI models that leverage deep learning, transformer architectures, explainable artificial intelligence (XAI), and Internet of Things (IoT) technologies to facilitate remote and home-based dysphagia management. By critically reviewing nearly 70 years of innovation, this survey identifies persistent challenges related to signal variability, inter-subject generalizability, limited data availability, and the lack of standardized evaluation frameworks. Finally, a roadmap is proposed to guide the development of standardized, interpretable, and clinically translatable AI-enhanced EMG systems for next-generation dysphagia diagnosis, monitoring, and autonomous rehabilitation.
+ER  - 
+
+TY  - CONF
+TI  - Breathing Pattern Recognition By the Fusion of EMG and Acceleration Signals
+T2  - 2022 IEEE International Conference on Robotics and Biomimetics (ROBIO)
+SP  - 877
+EP  - 882
+AU  - D. Xiong
+AU  - D. Zhang
+AU  - X. Zhao
+AU  - Y. Chu
+AU  - Y. Zhao
+PY  - 2022
+KW  - Support vector machines
+KW  - Deep learning
+KW  - Electric potential
+KW  - Machine learning algorithms
+KW  - Feature extraction
+KW  - Electromyography
+KW  - Data mining
+KW  - EMG
+KW  - Acceleration
+KW  - Breathing pattern recognition
+KW  - feature extraction
+DO  - 10.1109/ROBIO55434.2022.10012002
+JO  - 2022 IEEE International Conference on Robotics and Biomimetics (ROBIO)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2022 IEEE International Conference on Robotics and Biomimetics (ROBIO)
+Y1  - 5-9 Dec. 2022
+AB  - Breathing plays an important part for human beings in our daily life. Besides physical parameters like tidal volume or respiratory rate, biomedical signals like electromyography (EMG) signals can be a potential candidate for breathing activity monitoring. In this work, we propose a novel scheme for breathing activity pattern recognition by fusing features extracted from both EMG and acceleration signals. The EMG signals and acceleration signals during four breathing activities usually used in our daily life, including normal breathing, fast breathing, coughing, and deep breathing, are captured. The raw data is preprocessed, feature extracted by several hand-crafted features, and pattern classified. The performance of five EMG feature sets, five acceleration feature sets, and two machine learning algorithms are evaluated. The best result achieves an accuracy of 82.20% using an EMG feature and an acceleration feature with a support vector machine (SVM) classifier. It shows that fusing EMG and acceleration data is better than EMG signals alone or acceleration signals alone, and it also raises the problem of finding the best features to reach higher performance. To the best of our knowledge, this is the first time that EMG signals are combined with acceleration signals for human breathing activity classification. The proposed approach is effective and explores a new way of human breathing monitoring.
+ER  - 
+
+TY  - JOUR
+TI  - Multi-Modal Point-of-Care Diagnostics for COVID-19 Based on Acoustics and Symptoms
+T2  - IEEE Journal of Translational Engineering in Health and Medicine
+SP  - 199
+EP  - 210
+AU  - S. R. Chetupalli
+AU  - P. Krishnan
+AU  - N. Sharma
+AU  - A. Muguli
+AU  - R. Kumar
+AU  - V. Nanda
+AU  - L. M. Pinto
+AU  - P. K. Ghosh
+AU  - S. Ganapathy
+PY  - 2023
+KW  - COVID-19
+KW  - Support vector machines
+KW  - Time-frequency analysis
+KW  - Sensitivity
+KW  - Pulmonary diseases
+KW  - Point of care
+KW  - Predictive models
+KW  - COVID-19 diagnostics
+KW  - acoustic bio-markers
+KW  - point-of-care testing
+KW  - multi-modal classification
+DO  - 10.1109/JTEHM.2023.3250700
+JO  - IEEE Journal of Translational Engineering in Health and Medicine
+IS  - 
+SN  - 2168-2372
+VO  - 11
+VL  - 11
+JA  - IEEE Journal of Translational Engineering in Health and Medicine
+Y1  - 2023
+AB  - Background: The COVID-19 pandemic has highlighted the need to invent alternative respiratory health diagnosis methodologies which provide improvement with respect to time, cost, physical distancing and detection performance. In this context, identifying acoustic bio-markers of respiratory diseases has received renewed interest. Objective: In this paper, we aim to design COVID-19 diagnostics based on analyzing the acoustics and symptoms data. Towards this, the data is composed of cough, breathing, and speech signals, and health symptoms record, collected using a web-application over a period of twenty months. Methods: We investigate the use of time-frequency features for acoustic signals and binary features for encoding different health symptoms. We experiment with use of classifiers like logistic regression, support vector machines and long-short term memory (LSTM) network models on the acoustic data, while decision tree models are proposed for the symptoms data. Results: We show that a multi-modal integration of inference from different acoustic signal categories and symptoms achieves an area-under-curve (AUC) of 96.3%, a statistically significant improvement when compared against any individual modality ( $p < 0.05$ ). Experimentation with different feature representations suggests that the mel-spectrogram acoustic features performs relatively better across the three kinds of acoustic signals. Further, a score analysis with data recorded from newer SARS-CoV-2 variants highlights the generalization ability of the proposed diagnostic approach for COVID-19 detection. Conclusion: The proposed method shows a promising direction for COVID-19 detection using a multi-modal dataset, while generalizing to new COVID variants.
+ER  - 
+
+TY  - CONF
+TI  - Analysis of Acoustic Features for Speech Sound Based Classification of Asthmatic and Healthy Subjects
+T2  - ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+SP  - 6789
+EP  - 6793
+AU  - S. Yadav
+AU  - M. Keerthana
+AU  - D. Gope
+AU  - U. Maheswari K.
+AU  - P. Kumar Ghosh
+PY  - 2020
+KW  - Conferences
+KW  - Signal processing
+KW  - Mel frequency cepstral coefficient
+KW  - Task analysis
+KW  - Speech processing
+KW  - Asthma
+KW  - openSMILE
+KW  - Classification
+KW  - Sustained phonations
+DO  - 10.1109/ICASSP40776.2020.9054062
+JO  - ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+IS  - 
+SN  - 2379-190X
+VO  - 
+VL  - 
+JA  - ICASSP 2020 - 2020 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+Y1  - 4-8 May 2020
+AB  - Non-speech sounds (cough, wheeze) are typically known to perform better than speech sounds for asthmatic and healthy subject classification. In this work, we use sustained phonations of speech sounds, namely, /α:/, /i:/, /u:/, /eI/, /ou/, /s/, and /z/ from 47 asthmatic and 48 healthy controls. We consider INTERSPEECH 2013 Computational Paralinguistics Challenge baseline (ISCB) acoustic features for the classification task as they provide a rich set of characteristics of the speech sounds. Mel-frequency cepstral coefficients (MFCC) are used as the baseline features. The classification accuracy using ISCB improves over MFCC for all voiced speech sounds with the highest classification accuracy of 75.4% (18.28% better than baseline) for /ou/. The exhale achieves the highest classification accuracy of 77.8% (4.2% better than baseline). Comparable accuracies using speech sound /ou/ and non-speech exhale indicate the benefit of the rich acoustic features from ISCB. An analysis of 21 ISCB features groups using forward feature group selection shows that loudness and MFCC groups contribute the most in the case of /ou/, with interquartile range between 2nd and 3rd quartile of loudness feature being the best discriminator feature.
+ER  - 
+
+TY  - CONF
+TI  - Hierarchical Multimodal Fusion with Phased Training for Automated Pain Recognition in the X-ITE Challenge*
+T2  - 2025 13th International Conference on Affective Computing and Intelligent Interaction Workshops and Demos (ACIIW)
+SP  - 1
+EP  - 5
+AU  - P. S. Chary
+AU  - P. T. V. R. Kumar
+AU  - N. Ganapathy
+PY  - 2025
+KW  - Modeling
+KW  - Pain
+KW  - Training
+KW  - Videos
+KW  - Learning (artificial intelligence)
+KW  - Architecture
+KW  - Computer architecture
+KW  - Accuracy
+KW  - Streams
+KW  - Conferences
+KW  - Affective Computing
+KW  - Pain Recognition
+KW  - Multimodal Fusion
+KW  - Cross-Modal Attention
+KW  - Hierarchical Model
+DO  - 10.1109/ACIIW68946.2025.11761501
+JO  - 2025 13th International Conference on Affective Computing and Intelligent Interaction Workshops and Demos (ACIIW)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 13th International Conference on Affective Computing and Intelligent Interaction Workshops and Demos (ACIIW)
+Y1  - 11-11 Oct. 2025
+AB  - The objective assessment of pain is a critical challenge in clinical care, particularly for non-verbal individuals. The “X-ITE Pain” Challenge 2025 provides a benchmark for developing machine learning models to address this problem using a rich, multimodal dataset. This paper introduces a novel hierarchical fusion model designed to effectively recognize pain by integrating physiological, audio, and diverse video signals. Our approach employs memory-efficient unimodal processors, including a 1D CNN-LSTM for physiological data, a 2D CNN for audio spectrograms, and a MobileNetV3-based architecture with gradient checkpointing for multiple video streams. We propose a hierarchical fusion mechanism that combines unimodal, pairwise, and full-modality predictions through cross-modal attention and a learnable ensemble. To stabilize training and enhance representation learning, we utilize a three-phase training strategy, starting with unimodal backbones and progressively fine-tuning fused components. The model is optimized with a composite loss function, combining Focal Loss to handle class imbalance and a hierarchical contrastive loss to improve feature discriminability. Our subject-independent evaluation protocol ensures the model’s generalizability. This work details our comprehensive methodology and presents a robust framework for multimodal affective computing.
+ER  - 
+
+TY  - JOUR
+TI  - COVID-19 Sensing: Negative Sentiment Analysis on Social Media in China via BERT Model
+T2  - IEEE Access
+SP  - 138162
+EP  - 138169
+AU  - T. Wang
+AU  - K. Lu
+AU  - K. P. Chow
+AU  - Q. Zhu
+PY  - 2020
+KW  - Bit error rate
+KW  - Public healthcare
+KW  - Social network services
+KW  - Sentiment analysis
+KW  - Analytical models
+KW  - Diseases
+KW  - Market research
+KW  - COVID-19 sensing
+KW  - public health
+KW  - sentiment classification
+KW  - social media in China
+DO  - 10.1109/ACCESS.2020.3012595
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 8
+VL  - 8
+JA  - IEEE Access
+Y1  - 2020
+AB  - Coronavirus disease 2019 (COVID-19) poses massive challenges for the world. Public sentiment analysis during the outbreak provides insightful information in making appropriate public health responses. On Sina Weibo, a popular Chinese social media, posts with negative sentiment are valuable in analyzing public concerns. 999,978 randomly selected COVID-19 related Weibo posts from 1 January 2020 to 18 February 2020 are analyzed. Specifically, the unsupervised BERT (Bidirectional Encoder Representations from Transformers) model is adopted to classify sentiment categories (positive, neutral, and negative) and TF-IDF (term frequency-inverse document frequency) model is used to summarize the topics of posts. Trend analysis and thematic analysis are conducted to identify characteristics of negative sentiment. In general, the fine-tuned BERT conducts sentiment classification with considerable accuracy. Besides, topics extracted by TF-IDF precisely convey characteristics of posts regarding COVID-19. As a result, we observed that people concern four aspects regarding COVID-19, the virus Origin (Gamey Food, 3.08%; Bat, 2.70%; Conspiracy Theory, 1.43%), Symptom (Fever, 2.13%; Cough, 1.19%), Production Activity (Go to Work, 1.94%; Resume Work, 1.12%; School New Semester Beginning, 1.06%) and Public Health Control (Temperature Taking, 1.39%; Coronavirus Cover-up, 1.26%; City Shutdown, 1.09%). Results from Weibo posts provide constructive instructions on public health responses, that transparent information sharing and scientific guidance might help alleviate public concerns.
+ER  - 
+
+TY  - CONF
+TI  - [Copyright notice]
+T2  - 2016 IEEE 12th International Colloquium on Signal Processing & Its Applications (CSPA)
+SP  - ii
+EP  - ii
+PY  - 2016
+DO  - 10.1109/CSPA.2016.7515768
+JO  - 2016 IEEE 12th International Colloquium on Signal Processing & Its Applications (CSPA)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2016 IEEE 12th International Colloquium on Signal Processing & Its Applications (CSPA)
+Y1  - 4-6 March 2016
+AB  - The following topics are dealt with: template-based search; scene analysis; deceptive speech detection; sparse representations; Wingler method; multicomponent exponential analysis; nonequispaced data; current waveform extraction; low-complexity CORDIC-based VLSI design; FPGA prototype; CI-OFDMA; particle filter; least square fitting prediction; spatial relationship based multiview elimination; 3D volleyball players tracking; visible light beacon-based positioning systems; smartphone; hesitant dynamic postural control detection; DVT cuffs monitoring; long-term operation; fuzzy approach; content based mode; depth skipping; sharp edges; directional edges; screen content coding intraprediction; fast enhancement layer intracoding; interchannel correlations; TU depth correlation; SHVC; feature level fusion; biometric verification; two-lead ECG signals; model-following servo controller design; integral-type state equation; visual anomaly analysis; ST-based multiresolution VEP decomposition; disturbance removal controller design; active disturbance rejection control; PID controller design; reset compensator; Clegg integrator; model-following control design ; controller inversion technique; respiratory sound analysis; continuous positive airway pressure machines; PZT driver development; acoustic energy transfer applications; nonparametric Bayesian models; ARX identification; predictive models construction; bicycle riding comfort evaluation; electromyogram; electroencephalogram; multiple-input-multiple-output systems; automatic alignment method; projection mapping waveform optimization techniques; bistatic cognitive radars; multiutility-meter; load profiling; waveform capture logger applications; capacitive power transfer; impedance matching network; file transfer system; hidden ID signaling; camera; computer-smart devices file sharing; accompaniment signal extraction method; stereo type noise suppression method; hybrid TOA; RSS-based factor graph; wireless geolocation technique; FWM based optical delay performance enhancement; FWM based optical delay optimization; perturbation signal comparison; ill-conditioned systems; system characteristics; source characteristics; speaker verification; limited abnormal sound analytical surveillance system; microcontroller; noise reduction methods; terrain phase estimation; inSAR images; path loss model; outdoor environment; single image superresolution; no-reference image quality index optimization; PCA subspace; visual based trespasser; faint detection; human silhouette integration; posture recognition; ultrawideband propagation; narrow band propagation; indoor positioning; square-root-free QR-based adaptive filtering algorithms; LS performance analysis; MMSE; channel estimation; VLC systems; UAV onboard positioning; ground control point establishment; object classification; object recognition; bows model; local binary pattern; LBP; variant object detection; vulnerability map visualization; dengue incidences; CORDIC-based FFT real-time processing design; power-throughput Blowfish algorithm development; abdominal aortic aneurysm automatic detection; abdominal aortic aneurysm segmentation; abdominal aortic aneurysm classification; orthogonal matching pursuit; fuzzy fractional-order PI-PD controller design; automatic fire detection; warning system; home video surveillance; flood prediction modelling; NNARX structure; sound amplitude characterization; force feedback; tele-haptic operation; Arabic phonemes acoustic analysis; model predictive control; pneumatic actuator system; direct thermal desorption extraction; DTD; agarwood incense analysis; Sabah electricity Sdn Bhd; SESB; route transmission line; AHP; ARX model parameters; vertical position electro-hydraulic actuator; near infrared spectroscopy applications; NIRS; noninvasive leukemia screening; raw broiler shear force prediction; visible near infrared spectroscopy; short wave near infrared spectroscopy; verification test; tree height quantification; mangrove forest; bioshield; Malaysia; steam distillation system nonlinear modeling; high dimensional data; hidden neuron variation; multilayer perceptron; flood water level prediction; Kusial station; embedded force sensor calibration and robotic hand manipulation.
+ER  - 
+
+
